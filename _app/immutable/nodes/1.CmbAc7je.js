@@ -1,0 +1,1 @@
+import{D as e,I as t,L as n,R as r,T as i,U as a,X as o,Y as s,k as c}from"../chunks/BtQmpleg.js";import{n as l}from"../chunks/mzBNzMg4.js";var u=c(`<h1> </h1> <p> </p>`,1);function d(c,d){o(d,!0);var f=u(),p=t(f),m=n(p,!0),h=r(p,2),g=n(h,!0);a(()=>{i(m,l.status),i(g,l.error?.message)}),e(c,f),s()}export{d as component};
