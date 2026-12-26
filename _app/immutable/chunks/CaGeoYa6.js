@@ -1,1 +1,0 @@
-export{x as JSONLoader}from"./Bk0CiZfT.js";
