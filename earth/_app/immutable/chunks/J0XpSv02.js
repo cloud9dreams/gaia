@@ -1,0 +1,1 @@
+export{x as JSONLoader}from"./DHkjc6uv.js";

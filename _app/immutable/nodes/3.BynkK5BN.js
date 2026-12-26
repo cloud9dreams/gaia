@@ -1,0 +1,1 @@
+import{Y as e,a as t,lt as n,ot as r,ut as i}from"../chunks/_2QAePIB.js";import{r as a,t as o,y as s}from"../chunks/BnF5ns8p.js";function c(c,l){i(l,!1),t();{let t=r(()=>s(o));a(c,{get hexMap(){return e(t)}})}n()}export{c as component};
