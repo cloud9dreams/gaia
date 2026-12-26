@@ -1,0 +1,35 @@
+{"slug":"tropical","name":"Tropical","colour":"#3c6fbf"}
+{"slug":"rainforest","name":"Rainforest","parent":"tropical","colour":"#2727a9","properties":{"code":"Af"}}
+{"slug":"monsoon","name":"Monsoon","parent":"tropical","colour":"#417ec3","properties":{"code":"Am"}}
+{"slug":"savanna","name":"Savanna","parent":"tropical","colour":"#77aad3","properties":{"code":"Aw"}}
+{"slug":"dry","name":"Dry","colour":"#d8b05b"}
+{"slug":"hot-desert","name":"Hot desert","parent":"dry","colour":"#bb3838","properties":{"code":"BWh"}}
+{"slug":"cold-desert","name":"Cold desert","parent":"dry","colour":"#e1acac","properties":{"code":"BWk"}}
+{"slug":"hot-steppe","name":"Hot steppe","parent":"dry","colour":"#d8b05b","properties":{"code":"BSh"}}
+{"slug":"cold-steppe","name":"Cold steppe","parent":"dry","colour":"#efdda0","properties":{"code":"BSk"}}
+{"slug":"temperate","name":"Temperate","colour":"#8abd8a"}
+{"slug":"temperate-dry-hot-summer","name":"Temperate, dry hot summer","parent":"temperate","colour":"#f2f270","properties":{"code":"Csa"}}
+{"slug":"temperate-dry-warm-summer","name":"Temperate, dry warm summer","parent":"temperate","colour":"#c4c45e","properties":{"code":"Csb"}}
+{"slug":"temperate-dry-cool-summer","name":"Temperate, dry cool summer","parent":"temperate","colour":"#9a9a4e","properties":{"code":"Csc"}}
+{"slug":"temperate-dry-winter-hot-summer","name":"Temperate, dry winter, hot summer","parent":"temperate","colour":"#b7edb7","properties":{"code":"Cwa"}}
+{"slug":"temperate-dry-winter-warm-summer","name":"Temperate, dry winter, warm summer","parent":"temperate","colour":"#8abd8a","properties":{"code":"Cwb"}}
+{"slug":"temperate-dry-winter-cool-summer","name":"Temperate, dry winter, cool summer","parent":"temperate","colour":"#5e915e","properties":{"code":"Cwc"}}
+{"slug":"temperate-no-dry-season-hot-summer","name":"Temperate, no dry season, hot summer","parent":"temperate","colour":"#d3ef96","properties":{"code":"Cfa"}}
+{"slug":"temperate-no-dry-season-warm-summer","name":"Temperate, no dry season, warm summer","parent":"temperate","colour":"#95e48b","properties":{"code":"Cfb"}}
+{"slug":"temperate-no-dry-season-cool-summer","name":"Temperate, no dry season, cool summer","parent":"temperate","colour":"#67b34d","properties":{"code":"Cfc"}}
+{"slug":"cold","name":"Cold","colour":"#74beda"}
+{"slug":"cold-dry-hot-summer","name":"Cold, dry hot summer","parent":"cold","colour":"#c543c5","properties":{"code":"Dsa"}}
+{"slug":"cold-dry-warm-summer","name":"Cold, dry warm summer","parent":"cold","colour":"#a13ba1","properties":{"code":"Dsb"}}
+{"slug":"cold-dry-cool-summer","name":"Cold, dry cool summer","parent":"cold","colour":"#8a578a","properties":{"code":"Dsc"}}
+{"slug":"cold-dry-summer-very-cold-winter","name":"Cold, dry summer, very cold winter","parent":"cold","colour":"#957c95","properties":{"code":"Dsd"}}
+{"slug":"cold-dry-winter-hot-summer","name":"Cold, dry winter, hot summer","parent":"cold","colour":"#b6b9e2","properties":{"code":"Dwa"}}
+{"slug":"cold-dry-winter-warm-summer","name":"Cold, dry winter, warm summer","parent":"cold","colour":"#7787ba","properties":{"code":"Dwb"}}
+{"slug":"cold-dry-winter-cool-summer","name":"Cold, dry winter, cool summer","parent":"cold","colour":"#646699","properties":{"code":"Dwc"}}
+{"slug":"cold-dry-winter-very-cold-winter","name":"Cold, dry winter, very cold winter","parent":"cold","colour":"#41276c","properties":{"code":"Dwd"}}
+{"slug":"cold-no-dry-season-hot-summer","name":"Cold, no dry season, hot summer","parent":"cold","colour":"#5ee0e0","properties":{"code":"Dfa"}}
+{"slug":"cold-no-dry-season-warm-summer","name":"Cold, no dry season, warm summer","parent":"cold","colour":"#74beda","properties":{"code":"Dfb"}}
+{"slug":"cold-no-dry-season-cool-summer","name":"Cold, no dry season, cool summer","parent":"cold","colour":"#3d7c7c","properties":{"code":"Dfc"}}
+{"slug":"cold-no-dry-season-very-cold-winter","name":"Cold, no dry season, very cold winter","parent":"cold","colour":"#2f5360","properties":{"code":"Dfd"}}
+{"slug":"polar","name":"Polar","colour":"#b9b9b9"}
+{"slug":"tundra","name":"Tundra","parent":"polar","colour":"#b9b9b9","properties":{"code":"ET"}}
+{"slug":"ice-cap","name":"Ice cap","parent":"polar","colour":"#767676","properties":{"code":"EF"}}

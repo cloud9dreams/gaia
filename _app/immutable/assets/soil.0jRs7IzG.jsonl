@@ -1,0 +1,134 @@
+{"slug":"acrisols","name":"Acrisols","colour":"#b5774a","properties":{"about":"Old, washed-out acid soils with clay collected lower down.","rock":"acid rock","climate":"warm and wet","life":"forest"}}
+{"slug":"haplic-acrisols","name":"Haplic Acrisols","parent":"acrisols","colour":"#9f6941"}
+{"slug":"haplic-acrisols-ferric","name":"Haplic Acrisols (Ferric)","parent":"acrisols","colour":"#ae7247"}
+{"slug":"plinthic-acrisols","name":"Plinthic Acrisols","parent":"acrisols","colour":"#bc7c4d"}
+{"slug":"vetic-acrisols","name":"Vetic Acrisols","parent":"acrisols","colour":"#cb8553"}
+{"slug":"albeluvisols","name":"Albeluvisols","colour":"#a89a82","properties":{"about":"Pale acid soils whose bleached layer reaches down into clay.","rock":"glacial and wind deposits","climate":"cool and moist","life":"conifer forest"}}
+{"slug":"haplic-albeluvisols","name":"Haplic Albeluvisols","parent":"albeluvisols","colour":"#948872"}
+{"slug":"umbric-albeluvisols","name":"Umbric Albeluvisols","parent":"albeluvisols","colour":"#bcac92"}
+{"slug":"alisols","name":"Alisols","colour":"#a96b45","properties":{"about":"Acid clay soils rich in harmful aluminium.","rock":"weathered clayey rock","climate":"warm and wet","life":"forest"}}
+{"slug":"cutanic-alisols","name":"Cutanic Alisols","parent":"alisols","colour":"#955e3d"}
+{"slug":"haplic-alisols","name":"Haplic Alisols","parent":"alisols","colour":"#bd784d"}
+{"slug":"andosols","name":"Andosols","colour":"#3b2f2a","properties":{"about":"Young dark soils made from volcanic ash.","rock":"volcanic ash","climate":"any with rain","life":"many kinds"}}
+{"slug":"aluandic-andosols","name":"Aluandic Andosols","parent":"andosols","colour":"#342925"}
+{"slug":"haplic-andosols","name":"Haplic Andosols","parent":"andosols","colour":"#3b2f2a"}
+{"slug":"vitric-andosols","name":"Vitric Andosols","parent":"andosols","colour":"#42352f"}
+{"slug":"arenosols","name":"Arenosols","colour":"#d9c08c","properties":{"about":"Deep loose sand that holds little water.","rock":"sand","climate":"dry to wet","life":"sparse grass and scrub"}}
+{"slug":"albic-arenosols","name":"Albic Arenosols","parent":"arenosols","colour":"#bfa97b"}
+{"slug":"ferralic-arenosols","name":"Ferralic Arenosols","parent":"arenosols","colour":"#c9b282"}
+{"slug":"haplic-arenosols","name":"Haplic Arenosols","parent":"arenosols","colour":"#d4bb89"}
+{"slug":"haplic-arenosols-calcaric","name":"Haplic Arenosols (Calcaric)","parent":"arenosols","colour":"#dec58f"}
+{"slug":"hypoluvic-arenosols","name":"Hypoluvic Arenosols","parent":"arenosols","colour":"#e9ce96"}
+{"slug":"protic-arenosols","name":"Protic Arenosols","parent":"arenosols","colour":"#f3d79d"}
+{"slug":"calcisols","name":"Calcisols","colour":"#d2bd95","properties":{"about":"Dry-land soils with lime gathered in them.","rock":"lime-rich deposits","climate":"dry","life":"sparse shrubs and grass"}}
+{"slug":"haplic-calcisols","name":"Haplic Calcisols","parent":"calcisols","colour":"#b9a683"}
+{"slug":"luvic-calcisols","name":"Luvic Calcisols","parent":"calcisols","colour":"#d2bd95"}
+{"slug":"petric-calcisols","name":"Petric Calcisols","parent":"calcisols","colour":"#ebd4a7"}
+{"slug":"cambisols","name":"Cambisols","colour":"#8a6a48","properties":{"about":"Young soils just beginning to form layers.","rock":"loose weathered rock","climate":"many climates","life":"forest and grassland"}}
+{"slug":"endogleyic-cambisols","name":"Endogleyic Cambisols","parent":"cambisols","colour":"#795d3f"}
+{"slug":"ferralic-cambisols","name":"Ferralic Cambisols","parent":"cambisols","colour":"#7e6042"}
+{"slug":"haplic-cambisols","name":"Haplic Cambisols","parent":"cambisols","colour":"#826444"}
+{"slug":"haplic-cambisols-calcaric","name":"Haplic Cambisols (Calcaric)","parent":"cambisols","colour":"#866746"}
+{"slug":"haplic-cambisols-dystric","name":"Haplic Cambisols (Dystric)","parent":"cambisols","colour":"#8a6a48"}
+{"slug":"haplic-cambisols-eutric","name":"Haplic Cambisols (Eutric)","parent":"cambisols","colour":"#8e6d4a"}
+{"slug":"haplic-cambisols-sodic","name":"Haplic Cambisols (Sodic)","parent":"cambisols","colour":"#92704c"}
+{"slug":"leptic-cambisols","name":"Leptic Cambisols","parent":"cambisols","colour":"#96744e"}
+{"slug":"vertic-cambisols","name":"Vertic Cambisols","parent":"cambisols","colour":"#9b7751"}
+{"slug":"chernozems","name":"Chernozems","colour":"#2b211b","properties":{"about":"Deep black fertile soils of the steppe.","rock":"loess","climate":"cold winters, dry summers","life":"tall grass"}}
+{"slug":"calcic-chernozems","name":"Calcic Chernozems","parent":"chernozems","colour":"#261d18"}
+{"slug":"haplic-chernozems","name":"Haplic Chernozems","parent":"chernozems","colour":"#2b211b"}
+{"slug":"luvic-chernozems","name":"Luvic Chernozems","parent":"chernozems","colour":"#30251e"}
+{"slug":"cryosols","name":"Cryosols","colour":"#6e6257","properties":{"about":"Soils over ground that stays frozen.","rock":"many materials","climate":"very cold","life":"tundra"}}
+{"slug":"haplic-cryosols","name":"Haplic Cryosols","parent":"cryosols","colour":"#61564d"}
+{"slug":"turbic-cryosols","name":"Turbic Cryosols","parent":"cryosols","colour":"#6e6257"}
+{"slug":"vitric-cryosols","name":"Vitric Cryosols","parent":"cryosols","colour":"#7b6e61"}
+{"slug":"durisols","name":"Durisols","colour":"#b08a66","properties":{"about":"Dry-land soils hardened by silica.","rock":"old deposits","climate":"dry","life":"sparse shrubs"}}
+{"slug":"petric-durisols","name":"Petric Durisols","parent":"durisols","colour":"#b08a66"}
+{"slug":"ferralsols","name":"Ferralsols","colour":"#9c3d24","properties":{"about":"Deeply weathered red soils rich in iron and poor in nutrients.","rock":"long-weathered rock","climate":"hot and wet","life":"rainforest"}}
+{"slug":"acric-ferralsols","name":"Acric Ferralsols","parent":"ferralsols","colour":"#893620"}
+{"slug":"haplic-ferralsols","name":"Haplic Ferralsols","parent":"ferralsols","colour":"#963b23"}
+{"slug":"haplic-ferralsols-rhodic","name":"Haplic Ferralsols (Rhodic)","parent":"ferralsols","colour":"#a23f25"}
+{"slug":"umbric-ferralsols","name":"Umbric Ferralsols","parent":"ferralsols","colour":"#af4428"}
+{"slug":"fluvisols","name":"Fluvisols","colour":"#8f7a5e","properties":{"about":"Young soils laid down in layers by water.","rock":"river and sea deposits","climate":"any climate","life":"floodplain plants"}}
+{"slug":"haplic-fluvisols","name":"Haplic Fluvisols","parent":"fluvisols","colour":"#7e6b53"}
+{"slug":"haplic-fluvisols-calcaric","name":"Haplic Fluvisols (Calcaric)","parent":"fluvisols","colour":"#8f7a5e"}
+{"slug":"haplic-fluvisols-eutric","name":"Haplic Fluvisols (Eutric)","parent":"fluvisols","colour":"#a08969"}
+{"slug":"gleysols","name":"Gleysols","colour":"#6f706a","properties":{"about":"Waterlogged soils, grey-blue from lack of air.","rock":"loose wet deposits","climate":"any, high groundwater","life":"marsh plants"}}
+{"slug":"calcic-gleysols","name":"Calcic Gleysols","parent":"gleysols","colour":"#62635d"}
+{"slug":"haplic-gleysols","name":"Haplic Gleysols","parent":"gleysols","colour":"#686964"}
+{"slug":"haplic-gleysols-eutric","name":"Haplic Gleysols (Eutric)","parent":"gleysols","colour":"#6f706a"}
+{"slug":"mollic-gleysols","name":"Mollic Gleysols","parent":"gleysols","colour":"#767770"}
+{"slug":"umbric-gleysols","name":"Umbric Gleysols","parent":"gleysols","colour":"#7c7d77"}
+{"slug":"gypsisols","name":"Gypsisols","colour":"#d8c8aa","properties":{"about":"Desert soils with gypsum gathered in them.","rock":"gypsum-bearing deposits","climate":"very dry","life":"desert shrubs"}}
+{"slug":"calcic-gypsisols","name":"Calcic Gypsisols","parent":"gypsisols","colour":"#beb096"}
+{"slug":"haplic-gypsisols","name":"Haplic Gypsisols","parent":"gypsisols","colour":"#f2e0be"}
+{"slug":"histosols","name":"Histosols","colour":"#33241c","properties":{"about":"Peat and other soils made mostly of plant remains.","rock":"plant remains","climate":"wet and often cool","life":"mosses and swamp plants"}}
+{"slug":"calcic-histosols","name":"Calcic Histosols","parent":"histosols","colour":"#2d2019"}
+{"slug":"cryic-histosols","name":"Cryic Histosols","parent":"histosols","colour":"#30221a"}
+{"slug":"fibric-histosols","name":"Fibric Histosols","parent":"histosols","colour":"#33241c"}
+{"slug":"hemic-histosols","name":"Hemic Histosols","parent":"histosols","colour":"#36261e"}
+{"slug":"sapric-histosols","name":"Sapric Histosols","parent":"histosols","colour":"#39281f"}
+{"slug":"kastanozems","name":"Kastanozems","colour":"#5a4130","properties":{"about":"Chestnut-brown soils of the driest steppe.","rock":"loess","climate":"dry and continental","life":"short grass"}}
+{"slug":"calcic-kastanozems","name":"Calcic Kastanozems","parent":"kastanozems","colour":"#4f392a"}
+{"slug":"haplic-kastanozems","name":"Haplic Kastanozems","parent":"kastanozems","colour":"#654936"}
+{"slug":"leptosols","name":"Leptosols","colour":"#8d857a","properties":{"about":"Very thin or stony soils over hard rock.","rock":"hard or limy rock","climate":"any climate","life":"thin patchy cover"}}
+{"slug":"haplic-leptosols","name":"Haplic Leptosols","parent":"leptosols","colour":"#7c756b"}
+{"slug":"haplic-leptosols-eutric","name":"Haplic Leptosols (Eutric)","parent":"leptosols","colour":"#857d73"}
+{"slug":"lithic-leptosols","name":"Lithic Leptosols","parent":"leptosols","colour":"#8d857a"}
+{"slug":"mollic-leptosols","name":"Mollic Leptosols","parent":"leptosols","colour":"#958d81"}
+{"slug":"rendzic-leptosols","name":"Rendzic Leptosols","parent":"leptosols","colour":"#9e9589"}
+{"slug":"lixisols","name":"Lixisols","colour":"#ab6338","properties":{"about":"Red soils with clay collected lower down that keep their nutrients.","rock":"weathered clayey material","climate":"warm, dry season","life":"savanna"}}
+{"slug":"haplic-lixisols","name":"Haplic Lixisols","parent":"lixisols","colour":"#965731"}
+{"slug":"haplic-lixisols-chromic","name":"Haplic Lixisols (Chromic)","parent":"lixisols","colour":"#c06f3f"}
+{"slug":"luvisols","name":"Luvisols","colour":"#96704c","properties":{"about":"Fertile soils with clay washed down into a lower layer.","rock":"glacial or wind deposits","climate":"temperate","life":"broadleaf forest"}}
+{"slug":"albic-luvisols","name":"Albic Luvisols","parent":"luvisols","colour":"#846343"}
+{"slug":"calcic-luvisols","name":"Calcic Luvisols","parent":"luvisols","colour":"#896645"}
+{"slug":"gleyic-luvisols","name":"Gleyic Luvisols","parent":"luvisols","colour":"#8e6a48"}
+{"slug":"haplic-luvisols","name":"Haplic Luvisols","parent":"luvisols","colour":"#936e4b"}
+{"slug":"haplic-luvisols-chromic","name":"Haplic Luvisols (Chromic)","parent":"luvisols","colour":"#99724d"}
+{"slug":"leptic-luvisols","name":"Leptic Luvisols","parent":"luvisols","colour":"#9e7650"}
+{"slug":"stagnic-luvisols","name":"Stagnic Luvisols","parent":"luvisols","colour":"#a37a53"}
+{"slug":"vertic-luvisols","name":"Vertic Luvisols","parent":"luvisols","colour":"#a87d55"}
+{"slug":"nitisols","name":"Nitisols","colour":"#7a3424","properties":{"about":"Deep dark red crumbly soils, fertile for the tropics.","rock":"iron-rich basic rock","climate":"warm and wet","life":"forest and savanna"}}
+{"slug":"alic-nitisols","name":"Alic Nitisols","parent":"nitisols","colour":"#6b2e20"}
+{"slug":"haplic-nitisols-rhodic","name":"Haplic Nitisols (Rhodic)","parent":"nitisols","colour":"#893a28"}
+{"slug":"phaeozems","name":"Phaeozems","colour":"#41312a","properties":{"about":"Dark rich soils of moist prairies.","rock":"loess and glacial till","climate":"humid with warm summers","life":"tall grass and forest"}}
+{"slug":"haplic-phaeozems","name":"Haplic Phaeozems","parent":"phaeozems","colour":"#392b25"}
+{"slug":"leptic-phaeozems","name":"Leptic Phaeozems","parent":"phaeozems","colour":"#41312a"}
+{"slug":"luvic-phaeozems","name":"Luvic Phaeozems","parent":"phaeozems","colour":"#49372f"}
+{"slug":"planosols","name":"Planosols","colour":"#9d9079","properties":{"about":"Pale sandy topsoil over dense clay that holds water.","rock":"river and lake deposits","climate":"wet and dry seasons","life":"grass"}}
+{"slug":"endogleyic-planosols","name":"Endogleyic Planosols","parent":"planosols","colour":"#8a7f6a"}
+{"slug":"haplic-planosols-dystric","name":"Haplic Planosols (Dystric)","parent":"planosols","colour":"#978a74"}
+{"slug":"haplic-planosols-eutric","name":"Haplic Planosols (Eutric)","parent":"planosols","colour":"#a3967e"}
+{"slug":"solodic-planosols","name":"Solodic Planosols","parent":"planosols","colour":"#b0a188"}
+{"slug":"plinthosols","name":"Plinthosols","colour":"#99492c","properties":{"about":"Iron-mottled soils that harden like brick when dried.","rock":"old weathered material","climate":"hot, wet and dry","life":"savanna"}}
+{"slug":"acric-plinthosols","name":"Acric Plinthosols","parent":"plinthosols","colour":"#874027"}
+{"slug":"lixic-plinthosols","name":"Lixic Plinthosols","parent":"plinthosols","colour":"#ab5231"}
+{"slug":"podzols","name":"Podzols","colour":"#8b7d70","properties":{"about":"Acid sandy soils with a bleached ash-grey layer.","rock":"sand","climate":"cool and wet","life":"conifers and heath"}}
+{"slug":"gleyic-podzols","name":"Gleyic Podzols","parent":"podzols","colour":"#7a6e63"}
+{"slug":"haplic-podzols","name":"Haplic Podzols","parent":"podzols","colour":"#9c8c7d"}
+{"slug":"regosols","name":"Regosols","colour":"#a68e6c","properties":{"about":"Weakly developed soils on loose material.","rock":"loose fine material","climate":"many, often dry","life":"sparse cover"}}
+{"slug":"aric-regosols","name":"Aric Regosols","parent":"regosols","colour":"#927d5f"}
+{"slug":"calcaric-regosols","name":"Calcaric Regosols","parent":"regosols","colour":"#9a8464"}
+{"slug":"haplic-regosols-dystric","name":"Haplic Regosols (Dystric)","parent":"regosols","colour":"#a28b69"}
+{"slug":"haplic-regosols-eutric","name":"Haplic Regosols (Eutric)","parent":"regosols","colour":"#aa916f"}
+{"slug":"haplic-regosols-sodic","name":"Haplic Regosols (Sodic)","parent":"regosols","colour":"#b29874"}
+{"slug":"leptic-regosols","name":"Leptic Regosols","parent":"regosols","colour":"#ba9f79"}
+{"slug":"solonchaks","name":"Solonchaks","colour":"#cfc6b4","properties":{"about":"Salty soils.","rock":"any salty material","climate":"dry","life":"salt-loving plants"}}
+{"slug":"gypsic-solonchaks","name":"Gypsic Solonchaks","parent":"solonchaks","colour":"#b6ae9e"}
+{"slug":"haplic-solonchaks","name":"Haplic Solonchaks","parent":"solonchaks","colour":"#cfc6b4"}
+{"slug":"haplic-solonchaks-sodic","name":"Haplic Solonchaks (Sodic)","parent":"solonchaks","colour":"#e8deca"}
+{"slug":"solonetz","name":"Solonetz","colour":"#a39178","properties":{"about":"Soils with much sodium and a hard clay layer.","rock":"fine loose sediments","climate":"dry, hot summers","life":"salt-tolerant grass"}}
+{"slug":"calcic-solonetz","name":"Calcic Solonetz","parent":"solonetz","colour":"#8f806a"}
+{"slug":"gleyic-solonetz","name":"Gleyic Solonetz","parent":"solonetz","colour":"#9c8b73"}
+{"slug":"haplic-solonetz","name":"Haplic Solonetz","parent":"solonetz","colour":"#aa977d"}
+{"slug":"mollic-solonetz","name":"Mollic Solonetz","parent":"solonetz","colour":"#b7a286"}
+{"slug":"stagnosols","name":"Stagnosols","colour":"#857b69","properties":{"about":"Soils where rainwater stands, leaving them mottled.","rock":"loose clayey material","climate":"cool and moist","life":"wet forest and meadow"}}
+{"slug":"luvic-stagnosols","name":"Luvic Stagnosols","parent":"stagnosols","colour":"#857b69"}
+{"slug":"umbrisols","name":"Umbrisols","colour":"#46382c","properties":{"about":"Dark acid soils rich in organic matter.","rock":"acid rock","climate":"cool and humid","life":"forest and grassland"}}
+{"slug":"leptic-umbrisols","name":"Leptic Umbrisols","parent":"umbrisols","colour":"#46382c"}
+{"slug":"vertisols","name":"Vertisols","colour":"#3f3733","properties":{"about":"Heavy clay that swells when wet and cracks when dry.","rock":"swelling clay","climate":"wet and dry seasons","life":"savanna and grass"}}
+{"slug":"calcic-vertisols","name":"Calcic Vertisols","parent":"vertisols","colour":"#37302d"}
+{"slug":"haplic-vertisols","name":"Haplic Vertisols","parent":"vertisols","colour":"#3c3531"}
+{"slug":"haplic-vertisols-eutric","name":"Haplic Vertisols (Eutric)","parent":"vertisols","colour":"#423935"}
+{"slug":"mollic-vertisols","name":"Mollic Vertisols","parent":"vertisols","colour":"#473e39"}

@@ -1,0 +1,1012 @@
+{"slug":"african-plate","name":"African Plate","colour":"#ae8780"}
+{"slug":"antarctic-plate","name":"Antarctic Plate","colour":"#84b198"}
+{"slug":"arabian-plate","name":"Arabian Plate","colour":"#a17fad"}
+{"slug":"australian-plate","name":"Australian Plate","colour":"#b3b587"}
+{"slug":"caribbean-plate","name":"Caribbean Plate","colour":"#82a0af"}
+{"slug":"cocos-plate","name":"Cocos Plate","colour":"#ad7f90"}
+{"slug":"eurasian-plate","name":"Eurasian Plate","colour":"#87b183"}
+{"slug":"indian-plate","name":"Indian Plate","colour":"#867daa"}
+{"slug":"juan-de-fuca-plate","name":"Juan de Fuca Plate","colour":"#b19a83"}
+{"slug":"nazca-plate","name":"Nazca Plate","colour":"#84b2a9"}
+{"slug":"north-american-plate","name":"North American Plate","colour":"#ae80aa"}
+{"slug":"pacific-plate","name":"Pacific Plate","colour":"#a2b386"}
+{"slug":"philippine-plate","name":"Philippine Plate","colour":"#7f8eac"}
+{"slug":"scotia-plate","name":"Scotia Plate","colour":"#ac7f80"}
+{"slug":"somali-plate","name":"Somali Plate","colour":"#83b18f"}
+{"slug":"south-american-plate","name":"South American Plate","colour":"#977eac"}
+{"slug":"alaska-exotic-terranes","name":"Alaska Exotic Terranes","parent":"north-american-plate","colour":"#528f8b"}
+{"slug":"andean-volcanic-arc","name":"Andean Volcanic Arc","parent":"south-american-plate","colour":"#c1885b"}
+{"slug":"antarctandes","name":"Antarctandes","parent":"antarctic-plate","colour":"#cfa57d"}
+{"slug":"appalachians","name":"Appalachians","parent":"north-american-plate","colour":"#cfa87e"}
+{"slug":"apulia","name":"Apulia","parent":"eurasian-plate","colour":"#808d5a"}
+{"slug":"arabian-nubian-shield","name":"Arabian-Nubian Shield","parent":"african-plate","colour":"#c8986d"}
+{"slug":"arctic","name":"Arctic","parent":"north-american-plate","colour":"#d8ceb5"}
+{"slug":"baltic-shield","name":"Baltic Shield","parent":"eurasian-plate","colour":"#c89ea6"}
+{"slug":"basin-and-range","name":"Basin and Range","parent":"north-american-plate","colour":"#c7b663"}
+{"slug":"bear-province","name":"Bear Province","parent":"north-american-plate","colour":"#c49061"}
+{"slug":"brazil-shield","name":"Brazil Shield","parent":"south-american-plate","colour":"#81a779"}
+{"slug":"coastal-belt","name":"Coastal Belt","parent":"north-american-plate","colour":"#c59064"}
+{"slug":"columbia-snake-province","name":"Columbia/Snake Province","parent":"north-american-plate","colour":"#834b5e"}
+{"slug":"congo-craton","name":"Congo Craton","parent":"african-plate","colour":"#c89ea2"}
+{"slug":"cordillera-front-and-thrust","name":"Cordillera Front and Thrust","parent":"north-american-plate","colour":"#88a97d"}
+{"slug":"delamerian-orogen","name":"Delamerian Orogen","parent":"australian-plate","colour":"#86a97d"}
+{"slug":"dharwar-craton","name":"Dharwar Craton","parent":"indian-plate","colour":"#af7d7b"}
+{"slug":"dillinger","name":"Dillinger","parent":"north-american-plate","colour":"#d8ceb5"}
+{"slug":"east-african-rift","name":"East African Rift","parent":"somali-plate","colour":"#c99f52"}
+{"slug":"east-indian-shield","name":"East Indian Shield","parent":"indian-plate","colour":"#9e6163"}
+{"slug":"europe","name":"Europe","parent":"eurasian-plate","colour":"#945b5c"}
+{"slug":"greenland-iceland-faroe-ridge","name":"Greenland-Iceland-Faroe Ridge","parent":"north-american-plate","colour":"#cebc7a"}
+{"slug":"hearne-craton","name":"Hearne Craton","parent":"north-american-plate","colour":"#b68085"}
+{"slug":"himalayan-foreland-basin","name":"Himalayan Foreland Basin","parent":"indian-plate","colour":"#d0bda7"}
+{"slug":"innuitian-orogen","name":"Innuitian Orogen","parent":"north-american-plate","colour":"#799d6d"}
+{"slug":"insular-belt","name":"Insular Belt","parent":"north-american-plate","colour":"#bf7e56"}
+{"slug":"intermontane-belt","name":"Intermontane Belt","parent":"north-american-plate","colour":"#c07d5a"}
+{"slug":"izu-bonin-arc","name":"Izu-Bonin Arc","parent":"philippine-plate","colour":"#c1835b"}
+{"slug":"kalahari-craton","name":"Kalahari Craton","parent":"african-plate","colour":"#a6706c"}
+{"slug":"kazakh-orocline","name":"Kazakh Orocline","parent":"eurasian-plate","colour":"#c68d6b"}
+{"slug":"kunlun","name":"Kunlun","parent":"eurasian-plate","colour":"#6d9165"}
+{"slug":"kyushu-ridge","name":"Kyushu Ridge","parent":"philippine-plate","colour":"#ca9573"}
+{"slug":"lachlan-fold-belt","name":"Lachlan Fold Belt","parent":"australian-plate","colour":"#85a77a"}
+{"slug":"lhasa","name":"Lhasa","parent":"eurasian-plate","colour":"#c69168"}
+{"slug":"macquarie-arc","name":"Macquarie Arc","parent":"australian-plate","colour":"#c99771"}
+{"slug":"mantiqueira-province","name":"Mantiqueira Province","parent":"south-american-plate","colour":"#728e63"}
+{"slug":"mawson-craton","name":"Mawson Craton","parent":"antarctic-plate","colour":"#bf8f96"}
+{"slug":"mongol-orocline","name":"Mongol Orocline","parent":"eurasian-plate","colour":"#c8956d"}
+{"slug":"mozambique-belt","name":"Mozambique Belt","parent":"somali-plate","colour":"#7fa273"}
+{"slug":"mystic","name":"Mystic","parent":"north-american-plate","colour":"#bea983"}
+{"slug":"north-australian-craton","name":"North Australian Craton","parent":"australian-plate","colour":"#c3969c"}
+{"slug":"north-china-craton","name":"North China Craton","parent":"eurasian-plate","colour":"#c69aa1"}
+{"slug":"omineca-belt","name":"Omineca Belt","parent":"north-american-plate","colour":"#dcd5bd"}
+{"slug":"qiangtang","name":"Qiangtang","parent":"eurasian-plate","colour":"#c58e64"}
+{"slug":"rae-craton","name":"Rae Craton","parent":"north-american-plate","colour":"#c1939a"}
+{"slug":"rio-de-la-plata-craton","name":"Rio de la Plata Craton","parent":"south-american-plate","colour":"#a3a86b"}
+{"slug":"ross-orogen","name":"Ross Orogen","parent":"antarctic-plate","colour":"#84a576"}
+{"slug":"sahara-metacraton","name":"Sahara Metacraton","parent":"african-plate","colour":"#c1b490"}
+{"slug":"siberian-craton","name":"Siberian Craton","parent":"eurasian-plate","colour":"#a26a65"}
+{"slug":"sierran-arc","name":"Sierran Arc","parent":"north-american-plate","colour":"#cd987b"}
+{"slug":"slave-craton","name":"Slave Craton","parent":"north-american-plate","colour":"#a3686b"}
+{"slug":"south-australian-craton","name":"South Australian Craton","parent":"australian-plate","colour":"#c59a9c"}
+{"slug":"south-china-craton","name":"South China Craton","parent":"eurasian-plate","colour":"#ac7778"}
+{"slug":"southern-granulite-terrane","name":"Southern Granulite Terrane","parent":"indian-plate","colour":"#6f9165"}
+{"slug":"sri-lanka","name":"Sri Lanka","parent":"indian-plate","colour":"#79996b"}
+{"slug":"superior-craton","name":"Superior Craton","parent":"north-american-plate","colour":"#aa7375"}
+{"slug":"takaka-terrane","name":"Takaka terrane","parent":"pacific-plate","colour":"#c69465"}
+{"slug":"thompson-orogen","name":"Thompson Orogen","parent":"australian-plate","colour":"#749266"}
+{"slug":"tian-shan","name":"Tian Shan","parent":"eurasian-plate","colour":"#719567"}
+{"slug":"timan-orogen","name":"Timan Orogen","parent":"eurasian-plate","colour":"#7da476"}
+{"slug":"trans-hudson-orogen","name":"Trans Hudson Orogen","parent":"north-american-plate","colour":"#c49361"}
+{"slug":"trans-continental-province","name":"Trans-continental province","parent":"north-american-plate","colour":"#cea17d"}
+{"slug":"tuareg-shield","name":"Tuareg Shield","parent":"african-plate","colour":"#cd9d7c"}
+{"slug":"verkhoyansk-kolyma","name":"Verkhoyansk Kolyma","parent":"north-american-plate","colour":"#6d8e63"}
+{"slug":"west-african-craton","name":"West African Craton","parent":"african-plate","colour":"#b37b81"}
+{"slug":"west-antlantic-rifted-margin","name":"West Antlantic Rifted Margin","parent":"north-american-plate","colour":"#e8e3d3"}
+{"slug":"west-australian-craton","name":"West Australian Craton","parent":"australian-plate","colour":"#9b635f"}
+{"slug":"western-alaska","name":"Western Alaska","parent":"north-american-plate","colour":"#87945f"}
+{"slug":"wopmay-orogen","name":"Wopmay Orogen","parent":"north-american-plate","colour":"#c69aa0"}
+{"slug":"wopmay-province","name":"Wopmay Province","parent":"north-american-plate","colour":"#ce9f7c"}
+{"slug":"wuntho-popa-arc","name":"Wuntho-Popa Arc","parent":"eurasian-plate","colour":"#c48a63"}
+{"slug":"yukon-tanana-uplands","name":"Yukon-Tanana Uplands","parent":"north-american-plate","colour":"#e7e1d2"}
+{"slug":"zealandia-extensional-province","name":"Zealandia Extensional Province","parent":"australian-plate","colour":"#d0c17e"}
+{"slug":"gariep-belt","name":"Gariep Belt","parent":"african-plate","colour":"#729567","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"rehoboth-block","name":"Rehoboth Block","parent":"kalahari-craton","colour":"#b88387","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"okwa-terrane","name":"Okwa Terrane","parent":"kalahari-craton","colour":"#bf8f96","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"limpopo-belt","name":"Limpopo Belt","parent":"kalahari-craton","colour":"#bc8b92","properties":{"kind":"shield","built":"Limpopo","crust":"continental","age":2000}}
+{"slug":"kamanjab-inlier","name":"Kamanjab Inlier","parent":"congo-craton","colour":"#b2777c","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"usagaran-belt","name":"Usagaran Belt","parent":"congo-craton","colour":"#c59a9e","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"tanzania-craton","name":"Tanzania Craton","parent":"congo-craton","colour":"#af807b","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"south-azania","name":"South Azania","parent":"somali-plate","colour":"#80a476","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"sinai-shield","name":"Sinai Shield","parent":"arabian-nubian-shield","colour":"#c2845f","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"red-sea-rift","name":"Red Sea Rift","parent":"arabian-plate","colour":"#879aab","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"ubendian-belt","name":"Ubendian Belt","parent":"congo-craton","colour":"#b27885","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"atlas-mountains","name":"Atlas Mountains","parent":"african-plate","colour":"#7a9d6d","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"eglab-shield","name":"Eglab Shield","parent":"west-african-craton","colour":"#bf8f99","properties":{"kind":"shield","built":"Birimian–Trans-Amazonian","crust":"continental","age":2100}}
+{"slug":"anti-atlas-mountains","name":"Anti-Atlas Mountains","parent":"west-african-craton","colour":"#c59a9d","properties":{"kind":"shield","built":"Variscan","crust":"continental","age":320}}
+{"slug":"tindouf-basin","name":"Tindouf Basin","parent":"west-african-craton","colour":"#c397a0","properties":{"kind":"shield","built":"Variscan","crust":"continental","age":320}}
+{"slug":"uganda-craton","name":"Uganda Craton","parent":"congo-craton","colour":"#a6726d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"rwenzori-block","name":"Rwenzori Block","parent":"congo-craton","colour":"#b88387","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"gabon-craton","name":"Gabon Craton","parent":"congo-craton","colour":"#aa7573","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"west-congo-and-kimezian-belts","name":"West Congo and Kimezian Belts","parent":"congo-craton","colour":"#c69aa0","properties":{"kind":"shield","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"gabon-belt","name":"Gabon Belt","parent":"congo-craton","colour":"#975d5d","properties":{"kind":"craton","built":"Eburnean","crust":"continental","age":2100}}
+{"slug":"ethiopian-rift","name":"Ethiopian Rift","parent":"east-african-rift","colour":"#ceb65d","properties":{"kind":"narrow rift","built":"Afar","crust":"continental","age":15}}
+{"slug":"east-african-rift-west","name":"East African Rift-west","parent":"east-african-rift","colour":"#ccaf58","properties":{"kind":"narrow rift","built":"Afar","crust":"continental","age":15}}
+{"slug":"east-african-rift-east","name":"East African Rift-east","parent":"east-african-rift","colour":"#cba857","properties":{"kind":"narrow rift","built":"Afar","crust":"continental","age":15}}
+{"slug":"east-congo-mobile-belt","name":"East Congo Mobile Belt","parent":"congo-craton","colour":"#bf8f94","properties":{"kind":"shield","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"palmyra-fold-belt","name":"Palmyra Fold Belt","parent":"arabian-plate","colour":"#7fa476","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"zagros-foreland-basin","name":"Zagros Foreland Basin","parent":"arabian-plate","colour":"#cebca4","properties":{"kind":"foreland basin","built":"East African","crust":"continental","age":650}}
+{"slug":"mait-complex","name":"Mait Complex","parent":"somali-plate","colour":"#8eac81","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"bekilv-block","name":"Bekilv Block","parent":"somali-plate","colour":"#b8838f","properties":{"kind":"shield","built":"East African","crust":"continental","age":650}}
+{"slug":"antenanarivo-block","name":"Antenanarivo Block","parent":"somali-plate","colour":"#8aab81","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"itremo-block","name":"Itremo Block","parent":"somali-plate","colour":"#7ea272","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"bemarivo-belt","name":"Bemarivo Belt","parent":"somali-plate","colour":"#8aab80","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"antongil-block","name":"Antongil Block","parent":"somali-plate","colour":"#ad7b77","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"chad-craton","name":"Chad Craton","parent":"sahara-metacraton","colour":"#c1939d","properties":{"kind":"shield","built":"Saharide","crust":"continental","age":650}}
+{"slug":"red-sea","name":"Red Sea","parent":"arabian-plate","colour":"#c89d51","properties":{"kind":"narrow rift","built":"Afar","crust":"transitional","age":15}}
+{"slug":"reguibat-rise","name":"Reguibat Rise","parent":"west-african-craton","colour":"#a97671","properties":{"kind":"craton","built":"Variscan","crust":"continental","age":320}}
+{"slug":"angolan-shield","name":"Angolan Shield","parent":"congo-craton","colour":"#b37b81","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"central-african-margin","name":"Central African Margin","parent":"african-plate","colour":"#e1d9c7","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"somali-margin","name":"Somali Margin","parent":"somali-plate","colour":"#ded9c0","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"west-african-rifted-margin","name":"West African Rifted Margin","parent":"african-plate","colour":"#e4dfcb","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"west-nile-terrane","name":"West Nile Terrane","parent":"congo-craton","colour":"#b68088","properties":{"kind":"shield","built":"Saharide","crust":"continental","age":650}}
+{"slug":"damara-orogenic-belt","name":"Damara Orogenic Belt","parent":"african-plate","colour":"#7a996b","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"kaoka-belt","name":"Kaoka Belt","parent":"african-plate","colour":"#7ea476","properties":{"kind":"mountain belt","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"namaqua-natal-belt","name":"Namaqua-Natal Belt","parent":"african-plate","colour":"#729265","properties":{"kind":"mountain belt","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"south-african-rifted-margin","name":"South African Rifted Margin","parent":"african-plate","colour":"#e1d9c7","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"cape-fold-belt","name":"Cape Fold Belt","parent":"african-plate","colour":"#86a77a","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"north-azania","name":"North Azania","parent":"arabian-plate","colour":"#8baa7d","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"midyan-terrane","name":"Midyan Terrane","parent":"arabian-nubian-shield","colour":"#cfa67e","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"asir-terrane","name":"Asir Terrane","parent":"arabian-nubian-shield","colour":"#c59165","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"ar-rayn-terrane","name":"Ar Rayn Terrane","parent":"arabian-nubian-shield","colour":"#c89170","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"ad-dawadimi-terrane","name":"Ad Dawadimi Terrane","parent":"arabian-nubian-shield","colour":"#c2845f","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"al-madinah-terrane","name":"Al Madinah Terrane","parent":"arabian-nubian-shield","colour":"#cea57a","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"jeddah-terrane","name":"Jeddah Terrane","parent":"arabian-nubian-shield","colour":"#cc9878","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"afif-terrane","name":"Afif Terrane","parent":"arabian-nubian-shield","colour":"#cfa67e","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"hulayfah-terrane","name":"Hulayfah Terrane","parent":"arabian-nubian-shield","colour":"#c7906c","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"gabgaba-and-gebeit-terranes","name":"Gabgaba and Gebeit Terranes","parent":"arabian-nubian-shield","colour":"#c89370","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"east-desert-terrane","name":"East Desert Terrane","parent":"arabian-nubian-shield","colour":"#c89869","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"east-arabian-platform","name":"East Arabian Platform","parent":"arabian-plate","colour":"#dcd6bd","properties":{"kind":"passive margin","built":"East African","crust":"continental","age":650}}
+{"slug":"ha-il-terrane","name":"Ha'il Terrane","parent":"arabian-nubian-shield","colour":"#cea07d","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"semail-ophilite","name":"Semail Ophilite","parent":"arabian-plate","colour":"#4e877f","properties":{"kind":"ophiolite","built":"East African","crust":"continental","age":650}}
+{"slug":"israel-accretionary-complex","name":"Israel Accretionary complex","parent":"african-plate","colour":"#8c955f","properties":{"kind":"accretionary complex","built":"East African","crust":"continental","age":650}}
+{"slug":"palmyrides","name":"Palmyrides","parent":"arabian-plate","colour":"#72996a","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"mozambique-belt-block","name":"Mozambique Belt","parent":"mozambique-belt","colour":"#7b9d6d","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"mauritius-remnant","name":"Mauritius Remnant","parent":"somali-plate","colour":"#af8c47","properties":{"kind":"narrow rift","built":"East African","crust":"transitional","age":650}}
+{"slug":"seychelle-remnant","name":"Seychelle Remnant","parent":"somali-plate","colour":"#c89a51","properties":{"kind":"narrow rift","built":"East African","crust":"transitional","age":650}}
+{"slug":"arabian-platform","name":"Arabian Platform","parent":"arabian-plate","colour":"#dbceb9","properties":{"kind":"basin","built":"East African","crust":"continental","age":650}}
+{"slug":"north-african-margin","name":"North African Margin","parent":"african-plate","colour":"#dcd7bd","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"levantine-basin","name":"Levantine Basin","parent":"african-plate","colour":"#95a4b4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"ionian-abyssal-plain","name":"Ionian Abyssal Plain","parent":"african-plate","colour":"#9cadba","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"kasai-craton","name":"Kasai Craton","parent":"congo-craton","colour":"#ad7b77","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"kibaran-belt-north","name":"Kibaran Belt (north)","parent":"congo-craton","colour":"#c3969e","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"embomou-craton","name":"Embomou Craton","parent":"congo-craton","colour":"#c1939b","properties":{"kind":"shield","built":"Saharide","crust":"continental","age":650}}
+{"slug":"cuvette-centrale","name":"Cuvette Centrale","parent":"congo-craton","colour":"#a87170","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"kibaran-belt-south","name":"Kibaran Belt (south)","parent":"congo-craton","colour":"#bf8f99","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"north-africa-belt","name":"North Africa Belt","parent":"african-plate","colour":"#87a97d","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"murzuq-craton","name":"Murzuq Craton","parent":"sahara-metacraton","colour":"#b8838a","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"nakfa-terrane","name":"Nakfa Terrane","parent":"arabian-nubian-shield","colour":"#cda279","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"eastern-hoggar-belt","name":"Eastern Hoggar Belt","parent":"tuareg-shield","colour":"#d0a581","properties":{"kind":"volcanic arc","built":"Saharide","crust":"continental","age":650}}
+{"slug":"al-kufrah-craton","name":"Al Kufrah Craton","parent":"sahara-metacraton","colour":"#bf8f97","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"bayuda-terrane","name":"Bayuda Terrane","parent":"arabian-nubian-shield","colour":"#d0a982","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"central-sahara-province","name":"Central Sahara Province","parent":"sahara-metacraton","colour":"#85a97d","properties":{"kind":"mountain belt","built":"Saharide","crust":"continental","age":650}}
+{"slug":"kenema-man-craton","name":"Kenema-Man Craton","parent":"west-african-craton","colour":"#a66e6c","properties":{"kind":"craton","built":"Birimian–Trans-Amazonian","crust":"continental","age":2100}}
+{"slug":"rockelides","name":"Rockelides","parent":"african-plate","colour":"#8bab81","properties":{"kind":"mountain belt","built":"Saharide","crust":"continental","age":650}}
+{"slug":"mauritanides","name":"Mauritanides","parent":"african-plate","colour":"#83a779","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"leo-rise","name":"Leo Rise","parent":"west-african-craton","colour":"#c89ea6","properties":{"kind":"shield","built":"Birimian–Trans-Amazonian","crust":"continental","age":2100}}
+{"slug":"mali-basin","name":"Mali Basin","parent":"west-african-craton","colour":"#c1939b","properties":{"kind":"shield","built":"Birimian–Trans-Amazonian","crust":"continental","age":2100}}
+{"slug":"pharusian-belt","name":"Pharusian Belt","parent":"tuareg-shield","colour":"#c1835b","properties":{"kind":"volcanic arc","built":"Saharide","crust":"continental","age":650}}
+{"slug":"tshiluba-province","name":"Tshiluba Province","parent":"sahara-metacraton","colour":"#c8bc9e","properties":{"kind":"back-arc basin on continent","built":"Saharide","crust":"continental","age":650}}
+{"slug":"latea-metacraton","name":"LATEA Metacraton","parent":"tuareg-shield","colour":"#c68d68","properties":{"kind":"volcanic arc","built":"Saharide","crust":"continental","age":650}}
+{"slug":"central-african-orogen","name":"Central African Orogen","parent":"african-plate","colour":"#7a9d6d","properties":{"kind":"mountain belt","built":"Saharide","crust":"continental","age":650}}
+{"slug":"haya-terrane","name":"Haya Terrane","parent":"arabian-nubian-shield","colour":"#c68d68","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"benin-niger-shield","name":"Benin-Niger Shield","parent":"tuareg-shield","colour":"#bf7c56","properties":{"kind":"volcanic arc","built":"Saharide","crust":"continental","age":650}}
+{"slug":"amudsen-fold-system","name":"Amudsen Fold System","parent":"antarctic-plate","colour":"#949962","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"napier-complex","name":"Napier Complex","parent":"antarctic-plate","colour":"#a7736d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"lambert-rift-north","name":"Lambert Rift (north)","parent":"antarctic-plate","colour":"#c2a14f","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"south-polar-basin","name":"South Polar Basin","parent":"antarctic-plate","colour":"#d0c0a8","properties":{"kind":"foreland basin","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"ruker-rift","name":"Ruker Rift","parent":"antarctic-plate","colour":"#cbab57","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"robertson-bay-terrane","name":"Robertson Bay Terrane","parent":"antarctic-plate","colour":"#8eac81","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"ellsworth-province","name":"Ellsworth Province","parent":"antarctandes","colour":"#c2875f","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"west-antarctic-rift","name":"West Antarctic Rift","parent":"antarctic-plate","colour":"#bfaa58","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"south-shetland-arc","name":"South Shetland Arc","parent":"antarctic-plate","colour":"#c79469","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"bransfield-strait-basin","name":"Bransfield Strait Basin","parent":"antarctic-plate","colour":"#c9bca1","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"south-shetland-forearc","name":"South Shetland Forearc","parent":"antarctic-plate","colour":"#909c63","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"elan-bank","name":"Elan Bank","parent":"antarctic-plate","colour":"#e9e5d6","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"ronne-basin","name":"Ronne Basin","parent":"antarctic-plate","colour":"#c6a664","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"south-kerguelen-plateau","name":"South Kerguelen Plateau","parent":"antarctic-plate","colour":"#e5e0ce","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"bowers-terrane","name":"Bowers Terrane","parent":"antarctic-plate","colour":"#c1865b","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"banzare-province","name":"Banzare Province","parent":"mawson-craton","colour":"#c89ea6","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"southern-transantarctic-mountains","name":"Southern Transantarctic Mountains","parent":"ross-orogen","colour":"#74996a","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"erebus-volcanic-province","name":"Erebus Volcanic Province","parent":"antarctic-plate","colour":"#714158","properties":{"kind":"magmatic province","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"south-victoria-land","name":"South Victoria Land","parent":"ross-orogen","colour":"#80a273","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"central-transantarctic-mountains","name":"Central Transantarctic Mountains","parent":"ross-orogen","colour":"#729265","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"vostok-rift","name":"Vostok Rift","parent":"antarctic-plate","colour":"#b19749","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"discovery-and-jane-banks","name":"Discovery and Jane Banks","parent":"antarctandes","colour":"#c48b64","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"ross-rift","name":"Ross Rift","parent":"antarctic-plate","colour":"#c4a660","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"valkyrie-craton","name":"Valkyrie Craton","parent":"antarctic-plate","colour":"#b47b87","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"nuyina-province","name":"Nuyina Province","parent":"mawson-craton","colour":"#b47b88","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"east-antarctica-rifted-margin","name":"East Antarctica Rifted Margin","parent":"antarctic-plate","colour":"#dad1b9","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"napier-complex-reworked","name":"Napier Complex (reworked)","parent":"antarctic-plate","colour":"#76996b","properties":{"kind":"mountain belt","built":"Rayner-Ghats","crust":"continental","age":950}}
+{"slug":"recovery-province-south","name":"Recovery Province (south)","parent":"antarctic-plate","colour":"#b8838d","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"cook-province","name":"Cook Province","parent":"mawson-craton","colour":"#b27885","properties":{"kind":"shield","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"lambert-rift-south","name":"Lambert Rift (south)","parent":"antarctic-plate","colour":"#b19b49","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"tarim-basin","name":"Tarim Basin","parent":"eurasian-plate","colour":"#a16464","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"north-japan-arc","name":"North Japan Arc","parent":"north-american-plate","colour":"#c88e6f","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"south-japan-arc","name":"South Japan Arc","parent":"eurasian-plate","colour":"#cb9a74","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"karakoram-province","name":"Karakoram Province","parent":"lhasa","colour":"#cd9e79","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"qiangtang-terrane","name":"Qiangtang Terrane","parent":"eurasian-plate","colour":"#88945f","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"irtysh-zaisan-fold-belt","name":"Irtysh-Zaisan Fold Belt","parent":"kazakh-orocline","colour":"#6b8e63","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"yenisei-sayan-orogen","name":"Yenisei-Sayan Orogen","parent":"siberian-craton","colour":"#82a373","properties":{"kind":"mountain belt","built":"Yenisey","crust":"continental","age":750}}
+{"slug":"tungus-province","name":"Tungus Province","parent":"siberian-craton","colour":"#9e6162","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"daldyn-terrane-north","name":"Daldyn Terrane (north)","parent":"siberian-craton","colour":"#c19395","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"anabar-shield","name":"Anabar Shield","parent":"siberian-craton","colour":"#c19395","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"markha-terrane","name":"Markha Terrane","parent":"siberian-craton","colour":"#c89ea4","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"olenek-province","name":"Olenek Province","parent":"siberian-craton","colour":"#b47b88","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"baikal-rift","name":"Baikal Rift","parent":"eurasian-plate","colour":"#bd9c4d","properties":{"kind":"narrow rift","built":"Baikal","crust":"continental","age":600}}
+{"slug":"muya-terrane","name":"Muya Terrane","parent":"siberian-craton","colour":"#8caa7d","properties":{"kind":"mountain belt","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"kular-nera-polousnyi-fold-belt","name":"Kular-Nera-Polousnyi Fold Belt","parent":"verkhoyansk-kolyma","colour":"#dcd6bd","properties":{"kind":"passive margin","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"omulevka-terrane","name":"Omulevka Terrane","parent":"verkhoyansk-kolyma","colour":"#bf8f91","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"kolyma-accretionary-prism","name":"Kolyma Accretionary Prism","parent":"verkhoyansk-kolyma","colour":"#8d915d","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"oloi-yarakvaam-terrane","name":"Oloi-Yarakvaam Terrane","parent":"verkhoyansk-kolyma","colour":"#c69665","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"ryukyu-kyushu-volcanic-arc","name":"Ryukyu-Kyushu Volcanic Arc","parent":"eurasian-plate","colour":"#ce9d80","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"okinawa-trough","name":"Okinawa Trough","parent":"eurasian-plate","colour":"#cec2a9","properties":{"kind":"back-arc basin on continent","crust":"transitional"}}
+{"slug":"yinshan-block","name":"Yinshan Block","parent":"north-china-craton","colour":"#b27882","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"yanshan-fold-belt","name":"Yanshan Fold Belt","parent":"north-china-craton","colour":"#718e63","properties":{"kind":"mountain belt","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"ordos-block","name":"Ordos Block","parent":"north-china-craton","colour":"#ba878c","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"khondalite-belt","name":"Khondalite Belt","parent":"north-china-craton","colour":"#b47b87","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"sibumasu-terrane","name":"Sibumasu Terrane","parent":"eurasian-plate","colour":"#ddd4c0","properties":{"kind":"passive margin","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"banda-forearc","name":"Banda Forearc","parent":"eurasian-plate","colour":"#89945f","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"katha-gangaw-range","name":"Katha-Gangaw Range","parent":"eurasian-plate","colour":"#528f86","properties":{"kind":"ophiolite","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"adaman-sea","name":"Adaman Sea","parent":"eurasian-plate","colour":"#a9bbc5","properties":{"kind":"back-arc ocean floor","crust":"transitional"}}
+{"slug":"sula-spur","name":"Sula Spur","parent":"eurasian-plate","colour":"#94a066","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"banda-volcanic-arc","name":"Banda Volcanic Arc","parent":"eurasian-plate","colour":"#c1885b","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"southern-japan-forearc","name":"Southern Japan Forearc","parent":"eurasian-plate","colour":"#9aa066","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"northern-japan-forearc","name":"Northern Japan Forearc","parent":"north-american-plate","colour":"#848a58","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"ryukyu-kyushu-forearc","name":"Ryukyu-Kyushu Forearc","parent":"eurasian-plate","colour":"#7e8154","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"papuan-fold-and-trust-belt","name":"Papuan Fold and Trust Belt","parent":"australian-plate","colour":"#84a576","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sugoi-zone","name":"Sugoi Zone","parent":"verkhoyansk-kolyma","colour":"#ba878a","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"in-yali-debi-fold-belt","name":"In'yali-Debi Fold Belt","parent":"verkhoyansk-kolyma","colour":"#c5bc98","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sulu-volcanic-arc","name":"Sulu Volcanic Arc","parent":"eurasian-plate","colour":"#c38f60","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"novosibirsk-chukhi-fold-belt","name":"Novosibirsk-Chukhi Fold Belt","parent":"verkhoyansk-kolyma","colour":"#8aab80","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"lhasa-terrane","name":"Lhasa Terrane","parent":"eurasian-plate","colour":"#c08557","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"kohistan-arc","name":"Kohistan Arc","parent":"eurasian-plate","colour":"#c7926c","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"ladakh-arc","name":"Ladakh Arc","parent":"eurasian-plate","colour":"#cea57a","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"yidun-arc","name":"Yidun Arc","parent":"eurasian-plate","colour":"#c8946c","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"sichuan-basin","name":"Sichuan Basin","parent":"eurasian-plate","colour":"#975d5f","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"dabie-orogen","name":"Dabie Orogen","parent":"eurasian-plate","colour":"#86a576","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"east-cathaysia","name":"East Cathaysia","parent":"eurasian-plate","colour":"#7ea06f","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"angara-belt","name":"Angara Belt","parent":"siberian-craton","colour":"#6f9567","properties":{"kind":"mountain belt","built":"Yenisey","crust":"continental","age":750}}
+{"slug":"scythian-platform","name":"Scythian Platform","parent":"eurasian-plate","colour":"#7e8958","properties":{"kind":"accretionary complex","built":"Variscan","crust":"continental","age":320}}
+{"slug":"sakhalin-arc","name":"Sakhalin Arc","parent":"north-american-plate","colour":"#c48a63","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"debin-terrane","name":"Debin Terrane","parent":"verkhoyansk-kolyma","colour":"#4e8782","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"java-forearc","name":"Java Forearc","parent":"eurasian-plate","colour":"#89915d","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"java-volcanic-arc","name":"Java Volcanic Arc","parent":"eurasian-plate","colour":"#c38f60","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"sumatran-forearc","name":"Sumatran Forearc","parent":"eurasian-plate","colour":"#98a368","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"halmahera-volcanic-arc","name":"Halmahera Volcanic Arc","parent":"eurasian-plate","colour":"#ca9173","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"luzon-forearc","name":"Luzon Forearc","parent":"eurasian-plate","colour":"#798556","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"sulawesi-ophiolite-complex","name":"Sulawesi Ophiolite complex","parent":"eurasian-plate","colour":"#5a9e95","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"balkhash-yili-fold-belt","name":"Balkhash-Yili Fold Belt","parent":"kazakh-orocline","colour":"#6f9165","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"northern-tian-shan","name":"Northern Tian Shan","parent":"kazakh-orocline","colour":"#c18958","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"karakum-craton","name":"Karakum Craton","parent":"eurasian-plate","colour":"#c89ea2","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"gurvansayhan-volcanic-arc","name":"Gurvansayhan volcanic arc","parent":"mongol-orocline","colour":"#cb9a74","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"onon-basin","name":"Onon Basin","parent":"mongol-orocline","colour":"#84905c","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"bayangol-island-arc","name":"Bayangol Island Arc","parent":"mongol-orocline","colour":"#cda376","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"haraa-basin","name":"Haraa Basin","parent":"mongol-orocline","colour":"#929f66","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"zag-passive-margin","name":"Zag Passive Margin","parent":"mongol-orocline","colour":"#e0d8c3","properties":{"kind":"passive margin","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"baydrag-block","name":"Baydrag Block","parent":"mongol-orocline","colour":"#83a476","properties":{"kind":"mountain belt","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"sangelin-metamorphic-belt","name":"Sangelin Metamorphic Belt","parent":"mongol-orocline","colour":"#739266","properties":{"kind":"mountain belt","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"hamardavaa-metamorphic-belt","name":"Hamardavaa Metamorphic Belt","parent":"mongol-orocline","colour":"#74996a","properties":{"kind":"mountain belt","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"zharma-saur-fold-belt","name":"Zharma-Saur Fold Belt","parent":"kazakh-orocline","colour":"#c38462","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"aktau-microcontinent-west","name":"Aktau Microcontinent (west)","parent":"kazakh-orocline","colour":"#718e63","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"zhaman-sarysu-fold-belt","name":"Zhaman-Sarysu Fold Belt","parent":"kazakh-orocline","colour":"#8aab81","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"naryn-sedimentary-basin","name":"Naryn Sedimentary Basin","parent":"kazakh-orocline","colour":"#cfc4a1","properties":{"kind":"basin","crust":"continental","age":2700}}
+{"slug":"ferghana-basin","name":"Ferghana Basin","parent":"kazakh-orocline","colour":"#caba99","properties":{"kind":"basin","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"chu-yili-microcontinent","name":"Chu-Yili Microcontinent","parent":"kazakh-orocline","colour":"#7ba272","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"erementau-yili-arc","name":"Erementau-Yili Arc","parent":"kazakh-orocline","colour":"#c2845f","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"arkalyk-arc","name":"Arkalyk Arc","parent":"kazakh-orocline","colour":"#c18d59","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"baidaulet-akbastau-volcanic-arc","name":"Baidaulet-Akbastau Volcanic Arc","parent":"kazakh-orocline","colour":"#c48863","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"boshchekul-chingiz-volcanic-arc","name":"Boshchekul-Chingiz Volcanic Arc","parent":"kazakh-orocline","colour":"#c2895f","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"aktau-microcontinent-east","name":"Aktau Microcontinent (east)","parent":"kazakh-orocline","colour":"#8c915d","properties":{"kind":"accretionary complex","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"north-balkhash-basin","name":"North Balkhash Basin","parent":"kazakh-orocline","colour":"#8d9c63","properties":{"kind":"accretionary complex","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"kirgiz-terskey-arc","name":"Kirgiz-Terskey Arc","parent":"kazakh-orocline","colour":"#bf7c56","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"selety-arc","name":"Selety Arc","parent":"kazakh-orocline","colour":"#c1835b","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"teniz-basin","name":"Teniz Basin","parent":"kazakh-orocline","colour":"#d6c7ae","properties":{"kind":"basin","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"chu-saryu-basin","name":"Chu-Saryu Basin","parent":"kazakh-orocline","colour":"#d7c9b2","properties":{"kind":"basin","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"ishim-middle-tien-shan-microcontinent","name":"Ishim-Middle Tien Shan Microcontinent","parent":"kazakh-orocline","colour":"#89a97d","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"stepnyak-northern-tien-shan","name":"Stepnyak-Northern Tien Shan","parent":"kazakh-orocline","colour":"#c68d6b","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"junggar-balkhash-wedge","name":"Junggar-Balkhash Wedge","parent":"kazakh-orocline","colour":"#9aa066","properties":{"kind":"accretionary complex","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"karamai-basin","name":"Karamai Basin","parent":"kazakh-orocline","colour":"#949c64","properties":{"kind":"accretionary complex","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"devonian-continental-arc","name":"Devonian Continental Arc","parent":"kazakh-orocline","colour":"#ca9373","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"qilian-shan","name":"Qilian Shan","parent":"eurasian-plate","colour":"#c8c09e","properties":{"kind":"back-arc basin on continent","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"tourgai-karatau-basin","name":"Tourgai-Karatau Basin","parent":"kazakh-orocline","colour":"#dbd0ba","properties":{"kind":"basin","crust":"continental","age":2700}}
+{"slug":"south-tian-shan","name":"South Tian Shan","parent":"tian-shan","colour":"#718e63","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"bainaimiao-ondor-sum-belt","name":"Bainaimiao-Ondor Sum Belt","parent":"eurasian-plate","colour":"#83a476","properties":{"kind":"mountain belt","built":"Solonker","crust":"continental","age":260}}
+{"slug":"erdaojing-subduction-complex","name":"Erdaojing subduction complex","parent":"eurasian-plate","colour":"#9aa066","properties":{"kind":"accretionary complex","built":"Solonker","crust":"continental","age":260}}
+{"slug":"henegshan-baolidao-accretionary-complex","name":"Henegshan-Baolidao Accretionary Complex","parent":"eurasian-plate","colour":"#c1885b","properties":{"kind":"volcanic arc","built":"Solonker","crust":"continental","age":260}}
+{"slug":"junggar-basin","name":"Junggar Basin","parent":"kazakh-orocline","colour":"#e7e1d2","properties":{"kind":"passive margin","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"gorny-altai","name":"Gorny Altai","parent":"mongol-orocline","colour":"#8d955f","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"eravna-arc","name":"Eravna Arc","parent":"mongol-orocline","colour":"#ca9173","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"idermeg-terrane","name":"Idermeg Terrane","parent":"mongol-orocline","colour":"#c59064","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"miri-zone","name":"Miri Zone","parent":"eurasian-plate","colour":"#719567","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"sibu-zone","name":"Sibu Zone","parent":"eurasian-plate","colour":"#80a273","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"kuching-zone","name":"Kuching Zone","parent":"eurasian-plate","colour":"#82a373","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"sabah-zone","name":"Sabah Zone","parent":"eurasian-plate","colour":"#4e877c","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"lancangjiang-belt","name":"Lancangjiang Belt","parent":"eurasian-plate","colour":"#5da3a0","properties":{"kind":"ophiolite","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"sukhothai-block","name":"Sukhothai Block","parent":"eurasian-plate","colour":"#c58e64","properties":{"kind":"volcanic arc","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"indochina-terrane","name":"Indochina Terrane","parent":"eurasian-plate","colour":"#74996a","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"loei-petchabun-foldbelt","name":"Loei-Petchabun Foldbelt","parent":"eurasian-plate","colour":"#cca175","properties":{"kind":"volcanic arc","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"ailaoshan-terrane","name":"Ailaoshan Terrane","parent":"eurasian-plate","colour":"#54938f","properties":{"kind":"ophiolite","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"song-da-terrane","name":"Song Da Terrane","parent":"eurasian-plate","colour":"#85a97d","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"truongson-terrane","name":"Truongson Terrane","parent":"eurasian-plate","colour":"#c68f68","properties":{"kind":"volcanic arc","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"papuan-arc","name":"Papuan Arc","parent":"australian-plate","colour":"#c7906c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"bismarck-volcanic-arc","name":"Bismarck Volcanic Arc","parent":"pacific-plate","colour":"#c2845f","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"western-sumatra","name":"Western Sumatra","parent":"eurasian-plate","colour":"#d0a982","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"west-cathaysia","name":"West Cathaysia","parent":"eurasian-plate","colour":"#78996b","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"gobi-altai-zone","name":"Gobi-Altai Zone","parent":"mongol-orocline","colour":"#99a368","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"rudny-altai-terrane","name":"Rudny Altai Terrane","parent":"mongol-orocline","colour":"#c68d6b","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"kuznetsk-basin","name":"Kuznetsk Basin","parent":"mongol-orocline","colour":"#8d955f","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"altai-mongolia-terrane","name":"Altai-Mongolia Terrane","parent":"mongol-orocline","colour":"#98a066","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"zavhan-basin","name":"Zavhan Basin","parent":"mongol-orocline","colour":"#c58967","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"lake-zone","name":"Lake Zone","parent":"mongol-orocline","colour":"#8d9861","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"west-sayan-terrane","name":"West Sayan Terrane","parent":"mongol-orocline","colour":"#909c64","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"north-tian-shan","name":"North Tian Shan","parent":"tian-shan","colour":"#87ab80","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"central-pamir","name":"Central Pamir","parent":"qiangtang","colour":"#ca9b71","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"songpan-ganzi-hoh-xil-terrane","name":"Songpan-Ganzi Hoh-Xil Terrane","parent":"eurasian-plate","colour":"#84a77a","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"kunlun-south-qilian-fold-belt","name":"Kunlun/South Qilian Fold Belt","parent":"eurasian-plate","colour":"#c99771","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"san-christobal-arc","name":"San Christobal Arc","parent":"pacific-plate","colour":"#ce9e80","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"mamberamo-thrust-belt","name":"Mamberamo Thrust Belt","parent":"australian-plate","colour":"#cea47a","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"bicol-volcanic-arc","name":"Bicol Volcanic Arc","parent":"eurasian-plate","colour":"#c99971","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"andaman-arc","name":"Andaman Arc","parent":"eurasian-plate","colour":"#cfa381","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"indo-burmese-ranges","name":"Indo-Burmese Ranges","parent":"eurasian-plate","colour":"#858a59","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"west-burma-block","name":"West Burma Block","parent":"wuntho-popa-arc","colour":"#c49561","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"andaman-forearc","name":"Andaman Forearc","parent":"eurasian-plate","colour":"#8a915d","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"sumatran-volcanic-arc","name":"Sumatran Volcanic Arc","parent":"eurasian-plate","colour":"#c08557","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"verkhoyansk-fold-belt","name":"Verkhoyansk Fold Belt","parent":"verkhoyansk-kolyma","colour":"#7aa06f","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"avan-yuryakh-anticlinorium","name":"Avan Yuryakh Anticlinorium","parent":"verkhoyansk-kolyma","colour":"#cbc3a2","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"balygychan-terrane","name":"Balygychan Terrane","parent":"verkhoyansk-kolyma","colour":"#cabea1","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"okhotsk-microcontinent","name":"Okhotsk Microcontinent","parent":"verkhoyansk-kolyma","colour":"#c69aa3","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"alazeya-arc","name":"Alazeya Arc","parent":"verkhoyansk-kolyma","colour":"#c07d5a","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"prikolyma-terrane","name":"Prikolyma Terrane","parent":"verkhoyansk-kolyma","colour":"#c69aa3","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"omolon-terrane","name":"Omolon Terrane","parent":"verkhoyansk-kolyma","colour":"#bf8f99","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"gizhiga-zone","name":"Gizhiga Zone","parent":"verkhoyansk-kolyma","colour":"#b6808a","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"koryak-fold-belt","name":"Koryak Fold Belt","parent":"north-american-plate","colour":"#6f9165","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"kamchatka-volcanic-arc","name":"Kamchatka Volcanic Arc","parent":"north-american-plate","colour":"#ca9573","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"taigonos-arc","name":"Taigonos Arc","parent":"verkhoyansk-kolyma","colour":"#c3925d","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"bennett-borrovia-block","name":"Bennett-Borrovia Block","parent":"north-american-plate","colour":"#c89ea0","properties":{"kind":"shield","built":"Caledonian","crust":"transitional","age":430}}
+{"slug":"south-anyui-oloi-zone","name":"South Anyui-Oloi Zone","parent":"verkhoyansk-kolyma","colour":"#80a273","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"north-chuchi-basin","name":"North Chuchi Basin","parent":"north-american-plate","colour":"#d8cfb3","properties":{"kind":"basin","crust":"transitional"}}
+{"slug":"yellow-sea","name":"Yellow Sea","parent":"eurasian-plate","colour":"#d4cab3","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"western-tian-shan","name":"Western Tian Shan","parent":"tian-shan","colour":"#6d9165","properties":{"kind":"mountain belt","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"zavhan-block","name":"Zavhan Block","parent":"mongol-orocline","colour":"#739266","properties":{"kind":"mountain belt","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"hangay-hentey-basin","name":"Hangay-Hentey Basin","parent":"mongol-orocline","colour":"#989d64","properties":{"kind":"accretionary complex","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"dzhida-arc","name":"Dzhida Arc","parent":"mongol-orocline","colour":"#c7926c","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"tarvagatay-igneous-belt-west","name":"Tarvagatay Igneous Belt (west)","parent":"mongol-orocline","colour":"#c49561","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"sea-of-okhotsk-north","name":"Sea of Okhotsk (north)","parent":"north-american-plate","colour":"#d0c8ad","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"pearl-river-mouth-basin","name":"Pearl River Mouth Basin","parent":"eurasian-plate","colour":"#e9e4d6","properties":{"kind":"passive margin","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"south-china-sea-basins","name":"South China Sea Basins","parent":"eurasian-plate","colour":"#ccc0a5","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"south-china-sea-rift","name":"South China Sea Rift","parent":"eurasian-plate","colour":"#a6b9c3","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"sunda-shelf","name":"Sunda Shelf","parent":"eurasian-plate","colour":"#7ca06f","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"transitional","age":230}}
+{"slug":"molucca-wedge","name":"Molucca Wedge","parent":"eurasian-plate","colour":"#9baab9","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"celebes-sea","name":"Celebes Sea","parent":"eurasian-plate","colour":"#90a5b4","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"sulu-sea","name":"Sulu Sea","parent":"eurasian-plate","colour":"#a2b5c0","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"sulu-forearc","name":"Sulu Forearc","parent":"eurasian-plate","colour":"#919862","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"halmahera-backarc","name":"Halmahera Backarc","parent":"eurasian-plate","colour":"#8d915d","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"manus-basin","name":"Manus Basin","parent":"pacific-plate","colour":"#9fb2be","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"japan-sea","name":"Japan Sea","parent":"eurasian-plate","colour":"#8ea7b3","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"shirshov-ridge","name":"Shirshov Ridge","parent":"north-american-plate","colour":"#c38462","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"south-bismark-forearc","name":"South Bismark Forearc","parent":"pacific-plate","colour":"#7f8656","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"trobriand-forearc","name":"Trobriand Forearc","parent":"australian-plate","colour":"#909c64","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"bicol-forearc","name":"Bicol Forearc","parent":"eurasian-plate","colour":"#8a915d","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"kuril-forearc","name":"Kuril Forearc","parent":"north-american-plate","colour":"#828656","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"kamchatka-forearc","name":"Kamchatka Forearc","parent":"north-american-plate","colour":"#96a066","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"misool-block","name":"Misool Block","parent":"australian-plate","colour":"#9fa76b","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"banda-sea-east","name":"Banda Sea (east)","parent":"eurasian-plate","colour":"#adbfc7","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"daldyn-terrane-south","name":"Daldyn Terrane (south)","parent":"siberian-craton","colour":"#bc8b90","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"yenisei-khatanga-basin","name":"Yenisei-Khatanga Basin","parent":"siberian-craton","colour":"#cdbca0","properties":{"kind":"foreland basin","crust":"continental","age":2700}}
+{"slug":"west-siberian-basin","name":"West Siberian Basin","parent":"mongol-orocline","colour":"#c4b15b","properties":{"kind":"wide rift","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"yenisei-fold-belt-south","name":"Yenisei Fold Belt (south)","parent":"eurasian-plate","colour":"#7fa273","properties":{"kind":"mountain belt","built":"Yenisey","crust":"continental","age":750}}
+{"slug":"yenisei-fold-belt-north","name":"Yenisei Fold Belt (north)","parent":"eurasian-plate","colour":"#8fac81","properties":{"kind":"mountain belt","built":"Yenisey","crust":"continental","age":750}}
+{"slug":"magan-terrane","name":"Magan Terrane","parent":"siberian-craton","colour":"#a6726d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"akitkan-belt","name":"Akitkan Belt","parent":"siberian-craton","colour":"#76996b","properties":{"kind":"mountain belt","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"patom-fold-belt","name":"Patom Fold Belt","parent":"siberian-craton","colour":"#87a97d","properties":{"kind":"mountain belt","built":"Yenisey","crust":"continental","age":750}}
+{"slug":"angara-vitim-batholith","name":"Angara-Vitim Batholith","parent":"mongol-orocline","colour":"#663b4a","properties":{"kind":"magmatic province","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"aldan-shield","name":"Aldan Shield","parent":"siberian-craton","colour":"#b37b85","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"stanovoi-belt","name":"Stanovoi Belt","parent":"siberian-craton","colour":"#af7f7b","properties":{"kind":"craton","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"san-christobal-forearc","name":"San Christobal Forearc","parent":"pacific-plate","colour":"#758153","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"woodlark-basin","name":"Woodlark Basin","parent":"australian-plate","colour":"#8da5b2","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"woodlark-rift","name":"Woodlark Rift","parent":"australian-plate","colour":"#c5b79a","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"north-banda-basin","name":"North Banda Basin","parent":"eurasian-plate","colour":"#d2c6af","properties":{"kind":"back-arc basin on continent","crust":"oceanic"}}
+{"slug":"banda-sea-west","name":"Banda Sea (west)","parent":"eurasian-plate","colour":"#c5b997","properties":{"kind":"back-arc basin on continent","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"cotabato-volcanic-arc","name":"Cotabato Volcanic Arc","parent":"eurasian-plate","colour":"#c99570","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"cotabato-forearc","name":"Cotabato Forearc","parent":"eurasian-plate","colour":"#96a368","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sangihe-sulawesi-forearc","name":"Sangihe-Sulawesi Forearc","parent":"eurasian-plate","colour":"#919862","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"halmahera-forearc","name":"Halmahera Forearc","parent":"eurasian-plate","colour":"#959c64","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sulawesi-volcanic-arc","name":"Sulawesi Volcanic Arc","parent":"eurasian-plate","colour":"#c8956d","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sangihe-volcanic-arc","name":"Sangihe Volcanic Arc","parent":"eurasian-plate","colour":"#cc9f75","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sangihe-forearc","name":"Sangihe Forearc","parent":"eurasian-plate","colour":"#8f955f","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"luzon-volcanic-arc","name":"Luzon Volcanic Arc","parent":"eurasian-plate","colour":"#c28c5c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"negros-volcanic-arc","name":"Negros Volcanic Arc","parent":"eurasian-plate","colour":"#c78e6c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"manilla-forearc","name":"Manilla Forearc","parent":"eurasian-plate","colour":"#7c8656","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"bantam-arc","name":"Bantam Arc","parent":"eurasian-plate","colour":"#c1865b","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"west-mariana-ridge","name":"West Mariana Ridge","parent":"philippine-plate","colour":"#c8906f","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"kyushu-ridge-block","name":"Kyushu Ridge","parent":"kyushu-ridge","colour":"#c38a60","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"izu-bonin-forearc","name":"Izu-Bonin Forearc","parent":"philippine-plate","colour":"#98a368","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"mariana-forearc","name":"Mariana Forearc","parent":"philippine-plate","colour":"#818958","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"oki-daito-ridge","name":"Oki-Daito Ridge","parent":"kyushu-ridge","colour":"#c7906c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"mariana-volcanic-arc","name":"Mariana Volcanic Arc","parent":"philippine-plate","colour":"#ca9173","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"mariana-trough","name":"Mariana Trough","parent":"philippine-plate","colour":"#a2b8c0","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"izu-bonin-arc-extinct","name":"Izu-Bonin Arc (extinct)","parent":"izu-bonin-arc","colour":"#c7906c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"izu-bonin-arc-block","name":"Izu Bonin Arc","parent":"izu-bonin-arc","colour":"#cfa57d","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"palau-arc","name":"Palau Arc","parent":"philippine-plate","colour":"#cda279","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"yap-forearc","name":"Yap Forearc","parent":"philippine-plate","colour":"#8a9861","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"jiao-liao-ji-belt","name":"Jiao-Liao-Ji Belt","parent":"north-china-craton","colour":"#bf8f99","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"nangrim-block","name":"Nangrim Block","parent":"north-china-craton","colour":"#c3b694","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"gyeongsang-basin","name":"Gyeongsang Basin","parent":"eurasian-plate","colour":"#d4c8ac","properties":{"kind":"basin","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"yeongnam-massif","name":"Yeongnam Massif","parent":"eurasian-plate","colour":"#c18d59","properties":{"kind":"volcanic arc","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"su-lu-belt-east","name":"Su-Lu Belt (east)","parent":"eurasian-plate","colour":"#9aa066","properties":{"kind":"accretionary complex","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"su-lu-belt-west","name":"Su-Lu Belt (west)","parent":"eurasian-plate","colour":"#8a915d","properties":{"kind":"accretionary complex","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"gyeonggi-massif-south","name":"Gyeonggi Massif (south)","parent":"eurasian-plate","colour":"#6b8e63","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"gyeonggi-massif-north","name":"Gyeonggi Massif (north)","parent":"eurasian-plate","colour":"#749266","properties":{"kind":"mountain belt","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"longgang-block","name":"Longgang Block","parent":"north-china-craton","colour":"#b68084","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"bureja-jziamusy-terrane","name":"Bureja-Jziamusy Terrane","parent":"eurasian-plate","colour":"#80a273","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sea-of-japan","name":"Sea of Japan","parent":"eurasian-plate","colour":"#c7bf9b","properties":{"kind":"back-arc basin on continent","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"badzhal-terrane","name":"Badzhal Terrane","parent":"eurasian-plate","colour":"#919862","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sea-of-okhotsk-south","name":"Sea of Okhotsk (south)","parent":"north-american-plate","colour":"#9fb4be","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"himalayan-orogenic-belt","name":"Himalayan Orogenic Belt","parent":"eurasian-plate","colour":"#83a779","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"tamir-fold-and-thrust-belt","name":"Tamir Fold and Thrust Belt","parent":"eurasian-plate","colour":"#89a97d","properties":{"kind":"mountain belt","built":"Uralian","crust":"continental","age":300}}
+{"slug":"tarvagatay-igneous-belt-east","name":"Tarvagatay Igneous Belt (east)","parent":"mongol-orocline","colour":"#d5ceb4","properties":{"kind":"back-arc basin on continent","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"kuril-arc","name":"Kuril Arc","parent":"north-american-plate","colour":"#caa072","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"solomon-sea","name":"Solomon Sea","parent":"pacific-plate","colour":"#9caeba","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"parece-vela-basin","name":"Parece Vela Basin","parent":"philippine-plate","colour":"#a6b8c3","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"west-philippine-basin","name":"West Philippine Basin","parent":"philippine-plate","colour":"#798ba1","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"afghan-tajik-block","name":"Afghan Tajik Block","parent":"eurasian-plate","colour":"#80a273","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"north-pamir","name":"North Pamir","parent":"kunlun","colour":"#7da272","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"south-pamir","name":"South Pamir","parent":"qiangtang","colour":"#ce9e80","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"negros-forearc","name":"Negros Forearc","parent":"eurasian-plate","colour":"#96a066","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"chatkal-valerianov-arc","name":"Chatkal-Valerianov Arc","parent":"kazakh-orocline","colour":"#cea37d","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"uvat-massif","name":"Uvat Massif","parent":"kazakh-orocline","colour":"#cc9978","properties":{"kind":"volcanic arc","built":"Kazakhstan","crust":"continental","age":400}}
+{"slug":"ural-volcanic-arcs","name":"Ural Volcanic Arcs","parent":"eurasian-plate","colour":"#cfa87e","properties":{"kind":"volcanic arc","built":"Uralian","crust":"continental","age":300}}
+{"slug":"west-siberian-rift","name":"West Siberian Rift","parent":"eurasian-plate","colour":"#ceb67c","properties":{"kind":"wide rift","crust":"continental"}}
+{"slug":"salair-arc","name":"Salair Arc","parent":"mongol-orocline","colour":"#c18d59","properties":{"kind":"volcanic arc","built":"Mongolian","crust":"continental","age":280}}
+{"slug":"east-thompson-orogen","name":"East Thompson Orogen","parent":"thompson-orogen","colour":"#6d9165","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"darling-orogen","name":"Darling Orogen","parent":"australian-plate","colour":"#7da476","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"kimberley-craton","name":"Kimberley Craton","parent":"north-australian-craton","colour":"#bf8f96","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"mossman-orogen","name":"Mossman Orogen","parent":"australian-plate","colour":"#769568","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"pilbara-craton","name":"Pilbara Craton","parent":"west-australian-craton","colour":"#a06a62","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"pine-creek-inlier","name":"Pine Creek Inlier","parent":"north-australian-craton","colour":"#c89ea5","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"sydney-surat-basin","name":"Sydney-Surat Basin","parent":"australian-plate","colour":"#c88e6f","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"bass-straight","name":"Bass Straight","parent":"australian-plate","colour":"#ac9147","properties":{"kind":"narrow rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"west-thompson-orogen","name":"West Thompson Orogen","parent":"thompson-orogen","colour":"#7aa272","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"eastern-yilgarn-craton","name":"Eastern Yilgarn Craton","parent":"west-australian-craton","colour":"#aa7373","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"dampier-manawai-ridge","name":"Dampier-Manawai Ridge","parent":"zealandia-extensional-province","colour":"#cdb278","properties":{"kind":"wide rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"challenger-plateau","name":"Challenger Plateau","parent":"zealandia-extensional-province","colour":"#bd9d55","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"lord-howe-rise","name":"Lord Howe Rise","parent":"zealandia-extensional-province","colour":"#cfb97d","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"west-norfolk-ridge","name":"West Norfolk Ridge","parent":"zealandia-extensional-province","colour":"#c9b16d","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"chesterfield-plateau","name":"Chesterfield Plateau","parent":"zealandia-extensional-province","colour":"#c9ba67","properties":{"kind":"wide rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"taupo-volcanic-zone","name":"Taupo Volcanic Zone","parent":"australian-plate","colour":"#d0c8ad","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"hikurangi-province","name":"Hikurangi Province","parent":"australian-plate","colour":"#818d5a","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"taranaki-province","name":"Taranaki Province","parent":"zealandia-extensional-province","colour":"#cb9c74","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"wagga-omeo-metamorphic-complex","name":"Wagga-Omeo Metamorphic Complex","parent":"lachlan-fold-belt","colour":"#6f9567","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"capricorn-orogen","name":"Capricorn Orogen","parent":"west-australian-craton","colour":"#7ba06f","properties":{"kind":"mountain belt","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"three-kings-ridge","name":"Three Kings Ridge","parent":"zealandia-extensional-province","colour":"#c4b25b","properties":{"kind":"wide rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"curnamona-province","name":"Curnamona Province","parent":"south-australian-craton","colour":"#b2777c","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"macquarie-arc-block","name":"Macquarie Arc","parent":"macquarie-arc","colour":"#cea17d","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"hay-booligal-zone","name":"Hay-Booligal Zone","parent":"macquarie-arc","colour":"#c48a63","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"lachlan-fold-belt-block","name":"Lachlan Fold Belt","parent":"australian-plate","colour":"#8fac81","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"stalwell-zone","name":"Stalwell Zone","parent":"lachlan-fold-belt","colour":"#7fa476","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"darling-basin","name":"Darling Basin","parent":"lachlan-fold-belt","colour":"#73996a","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"mount-isa-province","name":"Mount Isa Province","parent":"north-australian-craton","colour":"#bf8f93","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"georgetown-and-coen-inliers","name":"Georgetown and Coen Inliers","parent":"delamerian-orogen","colour":"#7c9d6d","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"north-delamerian-orogen","name":"North Delamerian Orogen","parent":"delamerian-orogen","colour":"#709165","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"delamerian-orogen-block","name":"Delamerian Orogen","parent":"delamerian-orogen","colour":"#6b8e63","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"taranaki-basin","name":"Taranaki Basin","parent":"zealandia-extensional-province","colour":"#d4ccb4","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"campbell-plateau","name":"Campbell Plateau","parent":"pacific-plate","colour":"#8a9861","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"madura-province","name":"Madura Province","parent":"south-australian-craton","colour":"#b27882","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"coompana-province","name":"Coompana Province","parent":"south-australian-craton","colour":"#bf8f94","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"albany-fraser-orogen","name":"Albany-Fraser Orogen","parent":"australian-plate","colour":"#75996a","properties":{"kind":"mountain belt","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"arunta-block","name":"Arunta Block","parent":"australian-plate","colour":"#82a476","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"western-yilgarn-craton","name":"Western Yilgarn Craton","parent":"west-australian-craton","colour":"#975f5d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"norfolk-basin","name":"Norfolk Basin","parent":"zealandia-extensional-province","colour":"#cec4a9","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"tennant-creek-terrane","name":"Tennant Creek Terrane","parent":"north-australian-craton","colour":"#c89ea2","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"exmouth-plateau","name":"Exmouth Plateau","parent":"australian-plate","colour":"#e7e2d3","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"queensland-marion-plateau","name":"Queensland-Marion Plateau","parent":"australian-plate","colour":"#cab170","properties":{"kind":"wide rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"batavia-knoll","name":"Batavia Knoll","parent":"australian-plate","colour":"#dbd1bc","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"north-australian-rifted-margin","name":"North Australian Rifted Margin","parent":"australian-plate","colour":"#d9cfb9","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"tonga-arc","name":"Tonga Arc","parent":"australian-plate","colour":"#be7b56","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"tonga-forearc","name":"Tonga Forearc","parent":"australian-plate","colour":"#9ba468","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"takaka-terrane-block","name":"Takaka terrane","parent":"pacific-plate","colour":"#cc9d78","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"haast-schist","name":"Haast Schist","parent":"pacific-plate","colour":"#7c8154","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"torlesse-terrane","name":"Torlesse Terrane","parent":"pacific-plate","colour":"#7e8958","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"macarthur-carpentaria-basin","name":"MacArthur-Carpentaria Basin","parent":"north-australian-craton","colour":"#c3969b","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"cape-york-belt","name":"Cape York Belt","parent":"north-australian-craton","colour":"#c1939d","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"papuan-accretionary-complex","name":"Papuan Accretionary Complex","parent":"australian-plate","colour":"#89915d","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"gawler-craton","name":"Gawler Craton","parent":"south-australian-craton","colour":"#c59a9f","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"musgrave-ranges","name":"Musgrave Ranges","parent":"australian-plate","colour":"#769c6d","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"adelaide-rift-complex","name":"Adelaide Rift Complex","parent":"south-australian-craton","colour":"#81a273","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"murihiku-terrane","name":"Murihiku Terrane","parent":"pacific-plate","colour":"#84905c","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"havre-trough","name":"Havre Trough","parent":"australian-plate","colour":"#d0c4ac","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"kermadec-arc","name":"Kermadec Arc","parent":"australian-plate","colour":"#c18958","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"kermadec-forearc","name":"Kermadec Forearc","parent":"australian-plate","colour":"#808958","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"new-caledonian-trough","name":"New Caledonian Trough","parent":"zealandia-extensional-province","colour":"#cfc8aa","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"loyalty-arc","name":"Loyalty Arc","parent":"australian-plate","colour":"#c8986d","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"south-australia-rifted-margin","name":"South Australia Rifted Margin","parent":"australian-plate","colour":"#ece8da","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"new-england-orogen","name":"New England Orogen","parent":"australian-plate","colour":"#77a06f","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"east-australian-rifted-margin","name":"East Australian Rifted Margin","parent":"australian-plate","colour":"#ddd4c0","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"colville-ridge","name":"Colville Ridge","parent":"australian-plate","colour":"#cd987b","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"lord-howe-basin","name":"Lord Howe Basin","parent":"zealandia-extensional-province","colour":"#8ca0ae","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"monawai-basin","name":"Monawai Basin","parent":"zealandia-extensional-province","colour":"#8091a6","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"niuaf-ou-futuna-basin","name":"Niuaf'ou-Futuna Basin","parent":"australian-plate","colour":"#c6bd9b","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"macquarie-ridge","name":"Macquarie Ridge","parent":"australian-plate","colour":"#54938f","properties":{"kind":"ophiolite","crust":"oceanic"}}
+{"slug":"louisiade-plateau","name":"Louisiade Plateau","parent":"zealandia-extensional-province","colour":"#cebc7a","properties":{"kind":"wide rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"west-torres-plateau","name":"West Torres Plateau","parent":"zealandia-extensional-province","colour":"#c5b55b","properties":{"kind":"wide rift","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"new-caledonia","name":"New Caledonia","parent":"australian-plate","colour":"#4f8b85","properties":{"kind":"ophiolite","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"loyalty-forearc","name":"Loyalty Forearc","parent":"australian-plate","colour":"#7f8958","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"new-hebrides-arc","name":"New Hebrides Arc","parent":"pacific-plate","colour":"#c99d6e","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"hunter-forearc","name":"Hunter Forearc","parent":"australian-plate","colour":"#7c8154","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"hunter-arc","name":"Hunter Arc","parent":"pacific-plate","colour":"#cc9878","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"new-hebrides-forearc","name":"New Hebrides Forearc","parent":"pacific-plate","colour":"#8a945f","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"new-hebrides-back-arc","name":"New Hebrides Back-arc","parent":"pacific-plate","colour":"#c7b99d","properties":{"kind":"back-arc basin on continent","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"south-fiji-basin","name":"South Fiji Basin","parent":"australian-plate","colour":"#91aab5","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"south-hikurangi-province","name":"South Hikurangi Province","parent":"pacific-plate","colour":"#78455f","properties":{"kind":"magmatic province","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"north-fiji-basin","name":"North Fiji Basin","parent":"pacific-plate","colour":"#9fb2be","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"lau-basin","name":"Lau Basin","parent":"australian-plate","colour":"#98adb9","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"middleton-basin","name":"Middleton Basin","parent":"zealandia-extensional-province","colour":"#91a1b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"coral-sea","name":"Coral Sea","parent":"australian-plate","colour":"#8b9fae","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"new-hebrides-basin","name":"New Hebrides Basin","parent":"australian-plate","colour":"#92a3b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"betic-cordillera","name":"Betic Cordillera","parent":"eurasian-plate","colour":"#eae6d6","properties":{"kind":"passive margin","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"dinarides","name":"Dinarides","parent":"apulia","colour":"#98a066","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"karelia-craton","name":"Karelia Craton","parent":"baltic-shield","colour":"#9f6862","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"molasse-basin","name":"Molasse Basin","parent":"eurasian-plate","colour":"#ccbba0","properties":{"kind":"foreland basin","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"panonian-basin","name":"Panonian Basin","parent":"apulia","colour":"#bd9d55","properties":{"kind":"wide rift","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"cantabrian-pyrenean-belt","name":"Cantabrian-Pyrenean Belt","parent":"eurasian-plate","colour":"#81a273","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"central-finland-arc-complex","name":"Central Finland Arc Complex","parent":"baltic-shield","colour":"#cea07d","properties":{"kind":"volcanic arc","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"kola-craton","name":"Kola Craton","parent":"baltic-shield","colour":"#c3969e","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"sveconorwegian-belt","name":"Sveconorwegian Belt","parent":"baltic-shield","colour":"#bc8b90","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"central-russian-orogen","name":"Central Russian Orogen","parent":"baltic-shield","colour":"#6e8e63","properties":{"kind":"mountain belt","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"dneipr-donets-basin","name":"Dneipr-Donets Basin","parent":"baltic-shield","colour":"#cca35e","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"volgo-uralia-craton","name":"Volgo-Uralia Craton","parent":"baltic-shield","colour":"#9b5f60","properties":{"kind":"craton","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"aeolian-arc","name":"Aeolian Arc","parent":"eurasian-plate","colour":"#c99b6e","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"sardinia-corsica-block","name":"Sardinia-Corsica Block","parent":"eurasian-plate","colour":"#6b8e63","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"kirsehir-massif","name":"Kirsehir Massif","parent":"eurasian-plate","colour":"#714151","properties":{"kind":"magmatic province","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"menderes-massif","name":"Menderes Massif","parent":"eurasian-plate","colour":"#834b5e","properties":{"kind":"magmatic province","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"aegean-volcanic-arc","name":"Aegean Volcanic Arc","parent":"apulia","colour":"#cc9f75","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"jura-mountains","name":"Jura Mountains","parent":"eurasian-plate","colour":"#a3a86b","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"saxo-thuringian-belt","name":"Saxo-Thuringian Belt","parent":"eurasian-plate","colour":"#7ba06f","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"armorican-basin","name":"Armorican Basin","parent":"eurasian-plate","colour":"#8dab81","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"iberian-massif","name":"Iberian Massif","parent":"eurasian-plate","colour":"#749c6c","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"ossa-morena-zone","name":"Ossa-Morena Zone","parent":"eurasian-plate","colour":"#bf8157","properties":{"kind":"volcanic arc","built":"Variscan","crust":"continental","age":320}}
+{"slug":"guadilquivir-basin","name":"Guadilquivir Basin","parent":"eurasian-plate","colour":"#87a77a","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"west-austerian-leonese-zone","name":"West Austerian Leonese Zone","parent":"eurasian-plate","colour":"#85a97d","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"western-pontides","name":"Western Pontides","parent":"eurasian-plate","colour":"#c1815e","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"cycladian-back-arc","name":"Cycladian Back-arc","parent":"apulia","colour":"#d4ccb3","properties":{"kind":"back-arc basin on continent","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"middle-aegean-basin","name":"Middle Aegean Basin","parent":"apulia","colour":"#858d5b","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"black-sea-depression","name":"Black Sea Depression","parent":"eurasian-plate","colour":"#849aa9","properties":{"kind":"ocean floor","crust":"transitional"}}
+{"slug":"kara-block","name":"Kara Block","parent":"timan-orogen","colour":"#78996b","properties":{"kind":"mountain belt","built":"Caledonian","crust":"transitional","age":430}}
+{"slug":"teisseyre-tornquist-zone","name":"Teisseyre-Tornquist Zone","parent":"eurasian-plate","colour":"#7ea06f","properties":{"kind":"mountain belt","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"amberland","name":"Amberland","parent":"baltic-shield","colour":"#b2777a","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"mid-baltic-belt","name":"Mid-Baltic Belt","parent":"baltic-shield","colour":"#c59a9c","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"bergslagen-livonia","name":"Bergslagen-Livonia","parent":"baltic-shield","colour":"#b2777c","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"ljusdal","name":"Ljusdal","parent":"baltic-shield","colour":"#b88388","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"bothnia-microcontinent","name":"Bothnia microcontinent","parent":"baltic-shield","colour":"#b88388","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"central-finland-granitoid-complex","name":"Central Finland Granitoid Complex","parent":"baltic-shield","colour":"#754359","properties":{"kind":"magmatic province","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"tyrrehenian-basin","name":"Tyrrehenian Basin","parent":"eurasian-plate","colour":"#c3b894","properties":{"kind":"back-arc basin on continent","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"adriatic-apulian-foreland","name":"Adriatic-Apulian Foreland","parent":"apulia","colour":"#95a066","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"laurentia-province","name":"Laurentia Province","parent":"europe","colour":"#9f6862","properties":{"kind":"craton","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"rheno-hercynian-belt","name":"Rheno-Hercynian Belt","parent":"eurasian-plate","colour":"#749c6c","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"avalonia","name":"Avalonia","parent":"eurasian-plate","colour":"#c58b67","properties":{"kind":"volcanic arc","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"moldanubian-belt","name":"Moldanubian Belt","parent":"eurasian-plate","colour":"#719567","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"south-portuguese-zone","name":"South Portuguese Zone","parent":"eurasian-plate","colour":"#7da476","properties":{"kind":"mountain belt","built":"Variscan","crust":"continental","age":320}}
+{"slug":"calabrian-arc","name":"Calabrian Arc","parent":"eurasian-plate","colour":"#9da76b","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"campanian-arc","name":"Campanian Arc","parent":"eurasian-plate","colour":"#c08257","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"mount-etna","name":"Mount Etna","parent":"african-plate","colour":"#c3925d","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"svalbard-caldeonides","name":"Svalbard Caldeonides","parent":"eurasian-plate","colour":"#789c6d","properties":{"kind":"mountain belt","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"bol-shezemel-sk-domain","name":"Bol'shezemel'sk Domain","parent":"timan-orogen","colour":"#7da06f","properties":{"kind":"mountain belt","built":"Uralian","crust":"continental","age":300}}
+{"slug":"anatolide-tauride-mountains","name":"Anatolide-Tauride Mountains","parent":"eurasian-plate","colour":"#87945f","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"rhodope-strandja-massif","name":"Rhodope-Strandja Massif","parent":"apulia","colour":"#714156","properties":{"kind":"magmatic province","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"voronezh-massif","name":"Voronezh Massif","parent":"baltic-shield","colour":"#b88387","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"transscandinavian-igneous-belt-east","name":"Transscandinavian Igneous Belt (east)","parent":"baltic-shield","colour":"#714156","properties":{"kind":"magmatic province","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"transscandinavian-igneous-belt-west","name":"Transscandinavian Igneous Belt (west)","parent":"baltic-shield","colour":"#804964","properties":{"kind":"magmatic province","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"iberian-rifted-margin","name":"Iberian Rifted Margin","parent":"eurasian-plate","colour":"#e3dbcb","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"carpathian-mountains","name":"Carpathian Mountains","parent":"apulia","colour":"#c07d5a","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"ukranian-craton","name":"Ukranian Craton","parent":"baltic-shield","colour":"#c89ea0","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"moesian-platform","name":"Moesian Platform","parent":"eurasian-plate","colour":"#c89ea6","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"timan-orogen-block","name":"Timan Orogen","parent":"timan-orogen","colour":"#74996a","properties":{"kind":"mountain belt","built":"Uralian","crust":"continental","age":300}}
+{"slug":"caldeonides","name":"Caldeonides","parent":"eurasian-plate","colour":"#73996a","properties":{"kind":"mountain belt","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"north-european-rifted-margin","name":"North European Rifted Margin","parent":"eurasian-plate","colour":"#ebe6d9","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"alps","name":"Alps","parent":"apulia","colour":"#7f8656","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"apennine-orogen","name":"Apennine Orogen","parent":"eurasian-plate","colour":"#9ca76b","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"tyrrhenian-sea","name":"Tyrrhenian Sea","parent":"eurasian-plate","colour":"#9baebb","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"outer-aegean-non-volcanic-arc","name":"Outer Aegean Non-volcanic Arc","parent":"apulia","colour":"#858d5b","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"cadiz-wedge","name":"Cadiz Wedge","parent":"african-plate","colour":"#788153","properties":{"kind":"accretionary complex","crust":"oceanic"}}
+{"slug":"algerian-basin","name":"Algerian Basin","parent":"eurasian-plate","colour":"#95a4b4","properties":{"kind":"ocean floor","built":"Alpine-Himalayan","crust":"oceanic"}}
+{"slug":"alboran-basin","name":"Alboran Basin","parent":"eurasian-plate","colour":"#ca9c72","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"outer-calabrian-arc","name":"Outer Calabrian Arc","parent":"eurasian-plate","colour":"#808656","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"oceanic"}}
+{"slug":"balearic-algerian-basin","name":"Balearic Algerian Basin","parent":"eurasian-plate","colour":"#c28c5c","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"balearic-basin","name":"Balearic Basin","parent":"eurasian-plate","colour":"#c8bb9e","properties":{"kind":"back-arc basin on continent","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"uralide-fold-belt","name":"Uralide Fold Belt","parent":"eurasian-plate","colour":"#7a9d6d","properties":{"kind":"mountain belt","built":"Uralian","crust":"continental","age":300}}
+{"slug":"southern-granulite-terrane-block","name":"Southern Granulite Terrane","parent":"indian-plate","colour":"#7aa06f","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"aravalli-fold-belt","name":"Aravalli Fold Belt","parent":"indian-plate","colour":"#779668","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"singhbhum-craton","name":"Singhbhum Craton","parent":"east-indian-shield","colour":"#9e6161","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"bastar-craton","name":"Bastar Craton","parent":"east-indian-shield","colour":"#98625d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"chuddapah-basin","name":"Chuddapah Basin","parent":"dharwar-craton","colour":"#a66e6c","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"closepet-batholith","name":"Closepet Batholith","parent":"dharwar-craton","colour":"#a16567","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"alborz-mountains","name":"Alborz Mountains","parent":"eurasian-plate","colour":"#8e9861","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"sanandaj-sirjan-zone","name":"Sanandaj-Sirjan Zone","parent":"eurasian-plate","colour":"#c28f59","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"makran-accretionary-complex","name":"Makran Accretionary Complex","parent":"eurasian-plate","colour":"#788153","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"transitional","age":30}}
+{"slug":"tabas-block","name":"Tabas Block","parent":"eurasian-plate","colour":"#83a779","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"posht-badam-block","name":"Posht-Badam Block","parent":"eurasian-plate","colour":"#6d9165","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"yazd-block","name":"Yazd Block","parent":"eurasian-plate","colour":"#8aab80","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"urumieh-dokhtar-magmatic-arc","name":"Urumieh-Dokhtar Magmatic Arc","parent":"eurasian-plate","colour":"#c68f68","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"sabzevar-zone","name":"Sabzevar Zone","parent":"eurasian-plate","colour":"#cfa381","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"kopeh-dag","name":"Kopeh Dag","parent":"eurasian-plate","colour":"#cc9d75","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"central-afgan-ranges","name":"Central Afgan Ranges","parent":"eurasian-plate","colour":"#87a97d","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"pakistan-fold-and-thrust-belt","name":"Pakistan Fold and Thrust Belt","parent":"eurasian-plate","colour":"#7ca06f","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"central-afghan-basin","name":"Central Afghan Basin","parent":"eurasian-plate","colour":"#82a373","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"mahanadi-rift","name":"Mahanadi Rift","parent":"indian-plate","colour":"#b8914b","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"rajasthan-province","name":"Rajasthan Province","parent":"indian-plate","colour":"#87a77a","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"shillong-plateau","name":"Shillong Plateau","parent":"indian-plate","colour":"#c59a9e","properties":{"kind":"shield","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"himalayan-foreland-basin-east","name":"Himalayan Foreland Basin (east)","parent":"himalayan-foreland-basin","colour":"#d0bda7","properties":{"kind":"foreland basin","built":"Rayner-Ghats","crust":"continental","age":950}}
+{"slug":"indus-plain","name":"Indus Plain","parent":"indian-plate","colour":"#ccbd9d","properties":{"kind":"foreland basin","built":"East African","crust":"continental","age":650}}
+{"slug":"vijayan-complex","name":"Vijayan Complex","parent":"sri-lanka","colour":"#73996a","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"wanni-complex","name":"Wanni Complex","parent":"sri-lanka","colour":"#8aab80","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"highland-complex","name":"Highland Complex","parent":"sri-lanka","colour":"#779c6d","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"east-iran-belt","name":"East Iran Belt","parent":"eurasian-plate","colour":"#56978c","properties":{"kind":"ophiolite","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"lut-block","name":"Lut Block","parent":"eurasian-plate","colour":"#5e3748","properties":{"kind":"magmatic province","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"makran-chagai-raskoh-arc","name":"Makran-Chagai-Raskoh Arc","parent":"eurasian-plate","colour":"#c58b67","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"godavari-rift","name":"Godavari Rift","parent":"indian-plate","colour":"#b09348","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"western-dharwar-craton","name":"Western Dharwar Craton","parent":"dharwar-craton","colour":"#a16465","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"eastern-dharwar-craton","name":"Eastern Dharwar Craton","parent":"dharwar-craton","colour":"#a66f6c","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"west-indian-margin","name":"West Indian Margin","parent":"indian-plate","colour":"#e5e0cf","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"trivandrum-nagercoil-block","name":"Trivandrum-Nagercoil Block","parent":"southern-granulite-terrane","colour":"#739568","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"sri-lanka-margin","name":"Sri Lanka Margin","parent":"indian-plate","colour":"#ded4c0","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"chagos-remnant","name":"Chagos Remnant","parent":"indian-plate","colour":"#c6a150","properties":{"kind":"narrow rift","crust":"transitional"}}
+{"slug":"laccadive-ridge","name":"Laccadive Ridge","parent":"indian-plate","colour":"#ad9748","properties":{"kind":"narrow rift","crust":"transitional"}}
+{"slug":"maldive-ridge","name":"Maldive Ridge","parent":"indian-plate","colour":"#cbad54","properties":{"kind":"narrow rift","crust":"transitional"}}
+{"slug":"laxmi-ridge","name":"Laxmi Ridge","parent":"indian-plate","colour":"#c59e50","properties":{"kind":"narrow rift","crust":"transitional"}}
+{"slug":"zagros-orogen","name":"Zagros Orogen","parent":"eurasian-plate","colour":"#8d955f","properties":{"kind":"accretionary complex","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"turan","name":"Turan","parent":"eurasian-plate","colour":"#85a97d","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"eastern-ghats-belt","name":"Eastern Ghats Belt","parent":"indian-plate","colour":"#749568","properties":{"kind":"mountain belt","built":"Rayner-Ghats","crust":"continental","age":950}}
+{"slug":"krishna-province","name":"Krishna Province","parent":"indian-plate","colour":"#749c6c","properties":{"kind":"mountain belt","built":"Rayner-Ghats","crust":"continental","age":950}}
+{"slug":"california-coast-ranges","name":"California Coast Ranges","parent":"north-american-plate","colour":"#7b8154","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"california-central-valley","name":"California Central Valley","parent":"north-american-plate","colour":"#8e955f","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"colorado-plateau","name":"Colorado Plateau","parent":"north-american-plate","colour":"#c69aa3","properties":{"kind":"shield","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"medicine-hat-terrane","name":"Medicine Hat Terrane","parent":"north-american-plate","colour":"#98655e","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"mid-continent-rift","name":"Mid-continent Rift","parent":"north-american-plate","colour":"#bd994d","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"middle-rocky-mountains","name":"Middle Rocky Mountains","parent":"north-american-plate","colour":"#78996b","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"llano-province","name":"Llano Province","parent":"trans-continental-province","colour":"#b2777d","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"trans-mexican-volcanic-belt","name":"Trans-Mexican Volcanic Belt","parent":"north-american-plate","colour":"#c89869","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"northern-rocky-mountains","name":"Northern Rocky Mountains","parent":"north-american-plate","colour":"#ccbb72","properties":{"kind":"wide rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"pacific-coast-ranges","name":"Pacific Coast Ranges","parent":"north-american-plate","colour":"#8a945f","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"rio-grande-rift","name":"Rio Grande Rift","parent":"basin-and-range","colour":"#cdb15c","properties":{"kind":"narrow rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"slave-craton-block","name":"Slave Craton","parent":"slave-craton","colour":"#af807b","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"sierra-madre-del-sur","name":"Sierra Madre del Sur","parent":"north-american-plate","colour":"#c0825a","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sierra-madre-occidental","name":"Sierra Madre Occidental","parent":"north-american-plate","colour":"#714158","properties":{"kind":"magmatic province","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sierra-madre-oriental","name":"Sierra Madre Oriental","parent":"basin-and-range","colour":"#caaf70","properties":{"kind":"wide rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"southern-rocky-mountains","name":"Southern Rocky Mountains","parent":"north-american-plate","colour":"#74996a","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"snake-river-plain","name":"Snake River Plain","parent":"columbia-snake-province","colour":"#633947","properties":{"kind":"magmatic province","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"trans-hudson-orogen-block","name":"Trans-Hudson Orogen","parent":"north-american-plate","colour":"#718e63","properties":{"kind":"mountain belt","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"wyoming-craton","name":"Wyoming Craton","parent":"north-american-plate","colour":"#9e6164","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"maya-terrane","name":"Maya Terrane","parent":"north-american-plate","colour":"#e3ddcb","properties":{"kind":"passive margin","built":"Variscan","crust":"continental","age":320}}
+{"slug":"east-aleutian-arc","name":"East Aleutian Arc","parent":"north-american-plate","colour":"#cda376","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"ketilidian-mobile-belt","name":"Ketilidian Mobile Belt","parent":"north-american-plate","colour":"#bd8b95","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"north-atlantic-craton","name":"North Atlantic Craton","parent":"north-american-plate","colour":"#ae7a7d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"nagssugtoqidian-mobile-belt","name":"Nagssugtoqidian Mobile Belt","parent":"north-american-plate","colour":"#ba878a","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"central-american-arc","name":"Central American Arc","parent":"caribbean-plate","colour":"#ca9b71","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"chorotega-volcanic-arc","name":"Chorotega Volcanic Arc","parent":"caribbean-plate","colour":"#c68d68","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"central-american-forearc","name":"Central American Forearc","parent":"caribbean-plate","colour":"#7f8656","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"choco-block","name":"Choco Block","parent":"caribbean-plate","colour":"#98a76a","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"baja-borderland","name":"Baja Borderland","parent":"pacific-plate","colour":"#9aa066","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"west-aleutian-arc","name":"West Aleutian Arc","parent":"north-american-plate","colour":"#c89a6a","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"la-range-arc","name":"La Range Arc","parent":"trans-hudson-orogen","colour":"#c49061","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"little-belt-arc","name":"Little Belt Arc","parent":"north-american-plate","colour":"#d0a782","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"hearne-province","name":"Hearne Province","parent":"hearne-craton","colour":"#c3969b","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"southeast-churchill-province","name":"Southeast Churchill Province","parent":"hearne-craton","colour":"#bf8f93","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"burwell-mobile-belt","name":"Burwell Mobile Belt","parent":"rae-craton","colour":"#c3969e","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"makkovik-orogen","name":"Makkovik Orogen","parent":"north-american-plate","colour":"#b2777c","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"foxe-orogen","name":"Foxe Orogen","parent":"rae-craton","colour":"#929f66","properties":{"kind":"accretionary complex","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"riviere-arnauld-terrane","name":"Riviere-Arnauld Terrane","parent":"superior-craton","colour":"#a66c6d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"nain-province","name":"Nain Province","parent":"north-american-plate","colour":"#a3686b","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"sabine-terrane","name":"Sabine Terrane","parent":"north-american-plate","colour":"#bf8157","properties":{"kind":"volcanic arc","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"charleston-arc","name":"Charleston Arc","parent":"appalachians","colour":"#cda279","properties":{"kind":"volcanic arc","built":"Variscan","crust":"continental","age":320}}
+{"slug":"grenville-orogeny","name":"Grenville Orogeny","parent":"trans-continental-province","colour":"#81a476","properties":{"kind":"mountain belt","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"mesa-central","name":"Mesa Central","parent":"north-american-plate","colour":"#c6b65f","properties":{"kind":"wide rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"klamouth-range","name":"Klamouth Range","parent":"sierran-arc","colour":"#cfa181","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"hudson-bay-terrane","name":"Hudson Bay Terrane","parent":"superior-craton","colour":"#a16465","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"north-caribou-terrane","name":"North Caribou Terrane","parent":"superior-craton","colour":"#945b5b","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"winnipeg-river-terrane","name":"Winnipeg River Terrane","parent":"superior-craton","colour":"#ac7877","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"western-wabigoon-terrane","name":"Western Wabigoon Terrane","parent":"superior-craton","colour":"#a16765","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"marmion-terrane","name":"Marmion Terrane","parent":"superior-craton","colour":"#945c5b","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"quetico-opatica-metasedimentary-belt","name":"Quetico-Opatica Metasedimentary Belt","parent":"superior-craton","colour":"#ab7b74","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"minnesota-river-valley-terrane","name":"Minnesota River Valley Terrane","parent":"superior-craton","colour":"#a46e69","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"eastern-wabigoon-terrane","name":"Eastern Wabigoon Terrane","parent":"superior-craton","colour":"#a36968","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"ashuanipi-metasedimentary-belt","name":"Ashuanipi Metasedimentary Belt","parent":"superior-craton","colour":"#a26a65","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"english-river-opinaca-metasedimentary-belt","name":"English River-Opinaca Metasedimentary Belt","parent":"superior-craton","colour":"#9b5f60","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"meta-incognita-terrane","name":"Meta Incognita Terrane","parent":"hearne-craton","colour":"#bf8f97","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"chesterfield-block","name":"Chesterfield Block","parent":"hearne-craton","colour":"#7da272","properties":{"kind":"mountain belt","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"rimbey-arc","name":"Rimbey Arc","parent":"rae-craton","colour":"#c69168","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"buffalo-head-terrane","name":"Buffalo Head Terrane","parent":"wopmay-orogen","colour":"#b8838a","properties":{"kind":"shield","built":"Wopmay","crust":"continental","age":1900}}
+{"slug":"fort-simpson-arc","name":"Fort Simpson Arc","parent":"wopmay-orogen","colour":"#cd987b","properties":{"kind":"volcanic arc","built":"Wopmay","crust":"continental","age":1900}}
+{"slug":"slave-platform","name":"Slave Platform","parent":"slave-craton","colour":"#ab7a74","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"ksituan-belt","name":"Ksituan Belt","parent":"wopmay-province","colour":"#cb9774","properties":{"kind":"volcanic arc","built":"Wopmay","crust":"continental","age":1900}}
+{"slug":"queen-maude-block","name":"Queen Maude Block","parent":"rae-craton","colour":"#ab7974","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"sugluk-terrane","name":"Sugluk Terrane","parent":"hearne-craton","colour":"#b2777c","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"cumberland-batholith-torngat-and-narsajuaq-arcs","name":"Cumberland Batholith-Torngat and Narsajuaq Arcs","parent":"rae-craton","colour":"#cb9774","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"hottah-terrane","name":"Hottah Terrane","parent":"wopmay-orogen","colour":"#c89ea0","properties":{"kind":"shield","built":"Wopmay","crust":"continental","age":1900}}
+{"slug":"mayan-arc","name":"Mayan Arc","parent":"north-american-plate","colour":"#c08557","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"mayan-highlands","name":"Mayan Highlands","parent":"north-american-plate","colour":"#c58767","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"innuitian-orogen-block","name":"Innuitian Orogen","parent":"innuitian-orogen","colour":"#79a06f","properties":{"kind":"mountain belt","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"snowbird-tectonic-zone","name":"Snowbird Tectonic Zone","parent":"rae-craton","colour":"#83a779","properties":{"kind":"mountain belt","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"canada-basin","name":"Canada Basin","parent":"north-american-plate","colour":"#ded8c0","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"alpha-mendeleev-ridge","name":"Alpha Mendeleev Ridge","parent":"north-american-plate","colour":"#714153","properties":{"kind":"magmatic province","crust":"transitional","age":100}}
+{"slug":"lomonosov-ridge","name":"Lomonosov Ridge","parent":"north-american-plate","colour":"#cca85b","properties":{"kind":"narrow rift","crust":"transitional"}}
+{"slug":"chukchi-borderland","name":"Chukchi Borderland","parent":"innuitian-orogen","colour":"#7aa272","properties":{"kind":"mountain belt","crust":"transitional"}}
+{"slug":"unnamed-fold-belt","name":"Unnamed Fold Belt","parent":"north-american-plate","colour":"#80a476","properties":{"kind":"mountain belt","crust":"transitional"}}
+{"slug":"podvodnikov-basin","name":"Podvodnikov Basin","parent":"north-american-plate","colour":"#ceb879","properties":{"kind":"wide rift","crust":"transitional"}}
+{"slug":"west-atlantic-rifted-margin","name":"West Atlantic Rifted Margin","parent":"north-american-plate","colour":"#e0dac4","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"baffin-labrador-rifted-margin","name":"Baffin-Labrador Rifted Margin","parent":"north-american-plate","colour":"#d8d3b6","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"taconic-arc","name":"Taconic Arc","parent":"appalachians","colour":"#ca9e72","properties":{"kind":"volcanic arc","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"southern-and-central-applachian","name":"Southern and Central Applachian","parent":"appalachians","colour":"#939962","properties":{"kind":"accretionary complex","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"granite-rhyolite-province","name":"Granite-Rhyolite Province","parent":"trans-continental-province","colour":"#844b63","properties":{"kind":"magmatic province","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"granderia","name":"Granderia","parent":"appalachians","colour":"#ebe5d9","properties":{"kind":"passive margin","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"avalonia-terrane","name":"Avalonia Terrane","parent":"appalachians","colour":"#c99570","properties":{"kind":"volcanic arc","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"carolina-terrane","name":"Carolina Terrane","parent":"appalachians","colour":"#c69168","properties":{"kind":"volcanic arc","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"laurentides","name":"Laurentides","parent":"appalachians","colour":"#e5dfce","properties":{"kind":"passive margin","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"pedmontia","name":"Pedmontia","parent":"appalachians","colour":"#94a066","properties":{"kind":"accretionary complex","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"bowers-ridge","name":"Bowers Ridge","parent":"north-american-plate","colour":"#d0a982","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"northern-basin-and-range","name":"Northern Basin and Range","parent":"basin-and-range","colour":"#ccb074","properties":{"kind":"wide rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"western-aleutian-forearc","name":"Western Aleutian Forearc","parent":"north-american-plate","colour":"#9da76b","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"oceanic"}}
+{"slug":"east-aleutian-forearc","name":"East Aleutian Forearc","parent":"north-american-plate","colour":"#919560","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"bahama-platform","name":"Bahama Platform","parent":"north-american-plate","colour":"#ebe7da","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"east-rae","name":"East Rae","parent":"north-american-plate","colour":"#c19397","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"rinkinian-orogen","name":"Rinkinian Orogen","parent":"north-american-plate","colour":"#c1939a","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"penokean-orogen","name":"Penokean Orogen","parent":"superior-craton","colour":"#aa7375","properties":{"kind":"craton","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"mazatzal-terrane","name":"Mazatzal Terrane","parent":"trans-continental-province","colour":"#c68b6b","properties":{"kind":"volcanic arc","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"columbia-basin-and-range","name":"Columbia Basin and Range","parent":"north-american-plate","colour":"#cdb775","properties":{"kind":"wide rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"idaho-batholith","name":"Idaho Batholith","parent":"north-american-plate","colour":"#c58967","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"south-greenland-rifted-margin","name":"South Greenland Rifted Margin","parent":"north-american-plate","colour":"#e3ddcb","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"yavapai-terrane","name":"Yavapai Terrane","parent":"trans-continental-province","colour":"#d0a782","properties":{"kind":"volcanic arc","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"west-alaskan-complex","name":"West Alaskan Complex","parent":"north-american-plate","colour":"#88945f","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"wawa-abitibi-terrane","name":"Wawa-Abitibi Terrane","parent":"superior-craton","colour":"#b0827c","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"mexican-forearc","name":"Mexican Forearc","parent":"north-american-plate","colour":"#88945f","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"southern-basin-and-range","name":"Southern Basin and Range","parent":"basin-and-range","colour":"#c1a158","properties":{"kind":"wide rift","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"sierra-nevada-batholith","name":"Sierra Nevada Batholith","parent":"sierran-arc","colour":"#c07d5a","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"peninsular-ranges-batholith","name":"Peninsular Ranges Batholith","parent":"pacific-plate","colour":"#c58b67","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"california-borderland","name":"California Borderland","parent":"pacific-plate","colour":"#88945f","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"blake-plateau","name":"Blake Plateau","parent":"north-american-plate","colour":"#e7e1d2","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"meguma-terrane","name":"Meguma Terrane","parent":"north-american-plate","colour":"#e1d8c7","properties":{"kind":"passive margin","built":"Caledonian","crust":"transitional","age":430}}
+{"slug":"taltson-arc","name":"Taltson Arc","parent":"north-american-plate","colour":"#c8906f","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"northern-gulf-of-mexico-margin","name":"Northern Gulf of Mexico Margin","parent":"north-american-plate","colour":"#ebe7da","properties":{"kind":"passive margin","built":"Variscan","crust":"transitional","age":320}}
+{"slug":"suwannee-terrane","name":"Suwannee Terrane","parent":"north-american-plate","colour":"#ded9c0","properties":{"kind":"passive margin","built":"Variscan","crust":"continental","age":320}}
+{"slug":"greater-antilles-accretionary-complex","name":"Greater Antilles Accretionary Complex","parent":"north-american-plate","colour":"#5da39e","properties":{"kind":"ophiolite","built":"Antilles","crust":"transitional","age":50}}
+{"slug":"orphan-knoll","name":"Orphan Knoll","parent":"west-antlantic-rifted-margin","colour":"#dcd5bd","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"bering-sea-margin","name":"Bering Sea Margin","parent":"north-american-plate","colour":"#e0d8c3","properties":{"kind":"passive margin","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"gulf-of-california-coast","name":"Gulf of California Coast","parent":"north-american-plate","colour":"#c8b16a","properties":{"kind":"wide rift","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"hovgaard-ridge","name":"Hovgaard Ridge","parent":"north-american-plate","colour":"#c8ae69","properties":{"kind":"wide rift","crust":"transitional"}}
+{"slug":"cayman-arc","name":"Cayman Arc","parent":"north-american-plate","colour":"#c18958","properties":{"kind":"volcanic arc","built":"Antilles","crust":"transitional","age":50}}
+{"slug":"cayman-trough","name":"Cayman Trough","parent":"caribbean-plate","colour":"#91a8b5","properties":{"kind":"back-arc ocean floor","crust":"transitional"}}
+{"slug":"yucatan-basin","name":"Yucatan Basin","parent":"north-american-plate","colour":"#8ea6b3","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"gulf-of-mexico","name":"Gulf of Mexico","parent":"north-american-plate","colour":"#8091a6","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"nicaragua-plateau","name":"Nicaragua Plateau","parent":"caribbean-plate","colour":"#477b73","properties":{"kind":"ophiolite","built":"Antilles","crust":"transitional","age":50}}
+{"slug":"south-hispaniola-wedge","name":"South Hispaniola Wedge","parent":"caribbean-plate","colour":"#99a76a","properties":{"kind":"accretionary complex","built":"Antilles","crust":"transitional","age":50}}
+{"slug":"chortis-block","name":"Chortis Block","parent":"caribbean-plate","colour":"#84905c","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"caribbean-oceanic-plateau","name":"Caribbean Oceanic Plateau","parent":"caribbean-plate","colour":"#a6bcc4","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"chorotega-backarc","name":"Chorotega Backarc","parent":"caribbean-plate","colour":"#929f66","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"mosquito-lowlands","name":"Mosquito Lowlands","parent":"caribbean-plate","colour":"#549388","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"greater-antilles-arc","name":"Greater Antilles Arc","parent":"north-american-plate","colour":"#c07d5a","properties":{"kind":"volcanic arc","built":"Antilles","crust":"continental","age":50}}
+{"slug":"makarov-basin","name":"Makarov Basin","parent":"north-american-plate","colour":"#8ea1b0","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"bowers-basin","name":"Bowers Basin","parent":"north-american-plate","colour":"#99b2ba","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"beaufort-basin","name":"Beaufort Basin","parent":"north-american-plate","colour":"#92a3b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"aleutian-basin","name":"Aleutian Basin","parent":"north-american-plate","colour":"#a0b7be","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"komandor-basin","name":"Komandor Basin","parent":"north-american-plate","colour":"#aabec5","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"coast-plutonic-complex","name":"Coast plutonic complex","parent":"coastal-belt","colour":"#cd987b","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"chugach","name":"Chugach","parent":"insular-belt","colour":"#8c9861","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"alexander-terrane","name":"Alexander Terrane","parent":"insular-belt","colour":"#cc9d78","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"cache-creek","name":"Cache Creek","parent":"intermontane-belt","colour":"#7d8154","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"quesnellia-terrane","name":"Quesnellia Terrane","parent":"intermontane-belt","colour":"#c59064","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"slide-mountain","name":"Slide Mountain","parent":"omineca-belt","colour":"#a5b6c3","properties":{"kind":"back-arc ocean floor","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"wrangellia","name":"Wrangellia","parent":"insular-belt","colour":"#d0a982","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"yukon-tanana","name":"Yukon-Tanana","parent":"omineca-belt","colour":"#c07d5a","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"okanagan-terrane","name":"Okanagan Terrane","parent":"intermontane-belt","colour":"#589b8f","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"stikinia","name":"Stikinia","parent":"intermontane-belt","colour":"#bf7c56","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"methow","name":"Methow","parent":"intermontane-belt","colour":"#8a9861","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"harrison","name":"Harrison","parent":"coastal-belt","colour":"#d4c5ab","properties":{"kind":"basin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"chilliwack","name":"Chilliwack","parent":"coastal-belt","colour":"#d1ab82","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"cadwallader","name":"Cadwallader","parent":"intermontane-belt","colour":"#cd9a7c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"bridge-river","name":"Bridge River","parent":"intermontane-belt","colour":"#818d5a","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"shuksan-terrane","name":"Shuksan Terrane","parent":"north-american-plate","colour":"#7a8153","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"cascade-arc","name":"Cascade Arc","parent":"north-american-plate","colour":"#d1ab82","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"crescent","name":"Crescent","parent":"alaska-exotic-terranes","colour":"#477b77","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"pacific-rim","name":"Pacific Rim","parent":"north-american-plate","colour":"#99a76a","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"yakutat","name":"Yakutat","parent":"pacific-plate","colour":"#54938a","properties":{"kind":"ophiolite","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"prince-william","name":"Prince William","parent":"north-american-plate","colour":"#9ba76a","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"transitional","age":100}}
+{"slug":"cassiar-terrane","name":"Cassiar Terrane","parent":"omineca-belt","colour":"#ded5c0","properties":{"kind":"passive margin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"north-america-platform-east","name":"North America Platform (east)","parent":"omineca-belt","colour":"#e1dcc8","properties":{"kind":"passive margin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"monashee-terrane","name":"Monashee Terrane","parent":"omineca-belt","colour":"#83a779","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"cordillera-front-and-thrust-block","name":"Cordillera Front and Thrust","parent":"cordillera-front-and-thrust","colour":"#80a273","properties":{"kind":"mountain belt","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"farewell-terrane","name":"Farewell Terrane","parent":"dillinger","colour":"#e1dac7","properties":{"kind":"passive margin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"farewell-foredeep","name":"Farewell Foredeep","parent":"mystic","colour":"#c1ac8b","properties":{"kind":"foreland basin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"ruby-terrane","name":"Ruby Terrane","parent":"north-american-plate","colour":"#96a066","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"koyukuk-arcs","name":"Koyukuk Arcs","parent":"north-american-plate","colour":"#c48663","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"kluane-schist","name":"Kluane schist","parent":"north-american-plate","colour":"#c3925d","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"seventymile-terrane","name":"Seventymile Terrane","parent":"north-american-plate","colour":"#adbec7","properties":{"kind":"back-arc ocean floor","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"windy","name":"Windy","parent":"north-american-plate","colour":"#c2a88d","properties":{"kind":"foreland basin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"yukon-flats","name":"Yukon Flats","parent":"north-american-plate","colour":"#cab898","properties":{"kind":"basin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"north-america-platform-west","name":"North America Platform (west)","parent":"yukon-tanana-uplands","colour":"#e5e0ce","properties":{"kind":"passive margin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"arctic-alaska","name":"Arctic Alaska","parent":"arctic","colour":"#d8d2b5","properties":{"kind":"passive margin","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"angayucham-terrane","name":"Angayucham Terrane","parent":"western-alaska","colour":"#959c64","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"brooks-range","name":"Brooks Range","parent":"arctic","colour":"#d0a782","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"nome-complex","name":"Nome Complex","parent":"arctic","colour":"#909c63","properties":{"kind":"accretionary complex","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"north-slope","name":"North Slope","parent":"arctic","colour":"#e0dbc4","properties":{"kind":"passive margin","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"peninsular-terrane","name":"Peninsular Terrane","parent":"north-american-plate","colour":"#ce9f7c","properties":{"kind":"volcanic arc","built":"Cordilleran","crust":"continental","age":100}}
+{"slug":"rae-province","name":"Rae Province","parent":"rae-craton","colour":"#ba878c","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"andean-plateau","name":"Andean Plateau","parent":"south-american-plate","colour":"#82a373","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"southern-andean-arc","name":"Southern Andean Arc","parent":"andean-volcanic-arc","colour":"#c07d5a","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"eastern-cordillera","name":"Eastern Cordillera","parent":"south-american-plate","colour":"#6d8e63","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"central-andean-arc","name":"Central Andean Arc","parent":"andean-volcanic-arc","colour":"#c8986d","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"chilenia","name":"Chilenia","parent":"andean-volcanic-arc","colour":"#c89a6a","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"western-cordillera","name":"Western Cordillera","parent":"andean-volcanic-arc","colour":"#c58767","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"colombian-volcanic-arc","name":"Colombian Volcanic Arc","parent":"andean-volcanic-arc","colour":"#c28f59","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"oaxaquia-plateau","name":"Oaxaquia Plateau","parent":"south-american-plate","colour":"#4e877b","properties":{"kind":"ophiolite","built":"Terra Australis","crust":"oceanic"}}
+{"slug":"sao-luis-craton","name":"Saõ Luís Craton","parent":"south-american-plate","colour":"#9e6164","properties":{"kind":"craton","built":"Birimian–Trans-Amazonian","crust":"continental","age":2100}}
+{"slug":"arequipa-province","name":"Arequipa Province","parent":"south-american-plate","colour":"#7c8154","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"colombian-forearc","name":"Colombian Forearc","parent":"south-american-plate","colour":"#99a76a","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"amazonian-graben","name":"Amazonian Graben","parent":"south-american-plate","colour":"#b8914b","properties":{"kind":"narrow rift","crust":"continental"}}
+{"slug":"northern-precordillera","name":"Northern Precordillera","parent":"south-american-plate","colour":"#979c64","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"central-precordillera","name":"Central Precordillera","parent":"south-american-plate","colour":"#798556","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"southern-precordillera","name":"Southern Precordillera","parent":"south-american-plate","colour":"#a1a86b","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"southern-chilean-forearc","name":"Southern Chilean Forearc","parent":"scotia-plate","colour":"#949962","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"lesser-antilles","name":"Lesser Antilles","parent":"caribbean-plate","colour":"#cea07d","properties":{"kind":"volcanic arc","built":"Antilles","crust":"oceanic"}}
+{"slug":"sandwich-basin","name":"Sandwich Basin","parent":"scotia-plate","colour":"#a6bcc3","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"north-central-andes","name":"North Central Andes","parent":"south-american-plate","colour":"#85915d","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"east-malvinas-basin","name":"East Malvinas Basin","parent":"south-american-plate","colour":"#e1dbc8","properties":{"kind":"passive margin","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"argentina-volcanic-margin","name":"Argentina Volcanic Margin","parent":"south-american-plate","colour":"#e8e4d3","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"grenada-back-arc-basin","name":"Grenada Back-Arc Basin","parent":"caribbean-plate","colour":"#c3b794","properties":{"kind":"back-arc basin on continent","built":"Antilles","crust":"oceanic"}}
+{"slug":"grenada-rift","name":"Grenada Rift","parent":"caribbean-plate","colour":"#adbdc7","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"gurupi-belt","name":"Gurupi Belt","parent":"south-american-plate","colour":"#cfa080","properties":{"kind":"volcanic arc","built":"Saharide","crust":"continental","age":650}}
+{"slug":"media-coreau-domain","name":"Media Coreau Domain","parent":"south-american-plate","colour":"#ba878a","properties":{"kind":"shield","built":"Saharide","crust":"continental","age":650}}
+{"slug":"borborema-province","name":"Borborema Province","parent":"south-american-plate","colour":"#c39698","properties":{"kind":"shield","built":"Saharide","crust":"continental","age":650}}
+{"slug":"parnaiba-block","name":"Parnaiba Block","parent":"south-american-plate","colour":"#b88387","properties":{"kind":"shield","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"central-amazonian-belt","name":"Central Amazonian Belt","parent":"brazil-shield","colour":"#c39699","properties":{"kind":"shield","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"sao-francisco-craton","name":"Saõ Francisco Craton","parent":"south-american-plate","colour":"#975d5f","properties":{"kind":"craton","built":"Eburnean","crust":"continental","age":2100}}
+{"slug":"ribeira-belt-south","name":"Ribeira Belt (south)","parent":"mantiqueira-province","colour":"#cc9b78","properties":{"kind":"volcanic arc","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"rio-apa-craton","name":"Rio Apa Craton","parent":"south-american-plate","colour":"#c19398","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"nico-perez-terrane","name":"Nico Pérez Terrane","parent":"south-american-plate","colour":"#6f8e63","properties":{"kind":"mountain belt","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"paranapanema-block","name":"Paranapanema Block","parent":"south-american-plate","colour":"#c89ea2","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"paraguay-tucavaca-belt","name":"Paraguay-Tucavaca Belt","parent":"brazil-shield","colour":"#7aa06f","properties":{"kind":"mountain belt","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"tocantins-province","name":"Tocantins Province","parent":"south-american-plate","colour":"#769c6d","properties":{"kind":"mountain belt","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"brazil-rifted-margin","name":"Brazil Rifted Margin","parent":"south-american-plate","colour":"#e0d8c3","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"fuegian-andes","name":"Fuegian Andes","parent":"scotia-plate","colour":"#929c64","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"barbados-accretionary-prism","name":"Barbados Accretionary Prism","parent":"caribbean-plate","colour":"#989d64","properties":{"kind":"accretionary complex","built":"Antilles","crust":"oceanic"}}
+{"slug":"tobago-basin","name":"Tobago Basin","parent":"caribbean-plate","colour":"#98adba","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"terror-rise","name":"Terror Rise","parent":"scotia-plate","colour":"#9ea469","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"protector-bank","name":"Protector Bank","parent":"scotia-plate","colour":"#8c9861","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"bruce-bank","name":"Bruce Bank","parent":"scotia-plate","colour":"#8b9861","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"sandwich-forearc","name":"Sandwich Forearc","parent":"scotia-plate","colour":"#9ba468","properties":{"kind":"accretionary complex","built":"Scotian","crust":"oceanic"}}
+{"slug":"sandwich-arc","name":"Sandwich Arc","parent":"scotia-plate","colour":"#ce9e80","properties":{"kind":"volcanic arc","built":"Scotian","crust":"oceanic"}}
+{"slug":"ventuari-tapajos-belt","name":"Ventuari-Tapajos Belt","parent":"brazil-shield","colour":"#c08557","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"maroni-itacaiunas-belt","name":"Maroni-Itacaiunas Belt","parent":"brazil-shield","colour":"#b6808a","properties":{"kind":"shield","built":"Birimian–Trans-Amazonian","crust":"continental","age":2100}}
+{"slug":"rio-negro-juruena","name":"Rio Negro-Juruena","parent":"brazil-shield","colour":"#719567","properties":{"kind":"mountain belt","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"rondonia-san-ignacio-belt","name":"Rondonia-San Ignacio Belt","parent":"brazil-shield","colour":"#84a97d","properties":{"kind":"mountain belt","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"sierra-del-ventana","name":"Sierra del Ventana","parent":"rio-de-la-plata-craton","colour":"#84905c","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"falkland-block","name":"Falkland Block","parent":"south-american-plate","colour":"#718e63","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"patagonia-platform","name":"Patagonia Platform","parent":"south-american-plate","colour":"#e8e3d3","properties":{"kind":"passive margin","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"cuyana-basin","name":"Cuyana Basin","parent":"south-american-plate","colour":"#7c8154","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"sierras-pampeanas","name":"Sierras Pampeanas","parent":"south-american-plate","colour":"#c5b55b","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"rio-de-la-plata-craton-block","name":"Rio de la Plata Craton","parent":"rio-de-la-plata-craton","colour":"#b37b80","properties":{"kind":"shield","crust":"continental","age":2700}}
+{"slug":"bundelkhand-craton","name":"Bundelkhand Craton","parent":"indian-plate","colour":"#9e6162","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"himalayan-foreland-basin-west","name":"Himalayan Foreland Basin (west)","parent":"himalayan-foreland-basin","colour":"#cdbea1","properties":{"kind":"foreland basin","built":"East African","crust":"continental","age":650}}
+{"slug":"himalayan-foreland-basin-middle","name":"Himalayan Foreland Basin (middle)","parent":"himalayan-foreland-basin","colour":"#d0bea8","properties":{"kind":"foreland basin","crust":"continental","age":2700}}
+{"slug":"tripura-foldbelt","name":"Tripura Foldbelt","parent":"eurasian-plate","colour":"#84a97d","properties":{"kind":"mountain belt","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"bengal-fan","name":"Bengal Fan","parent":"indian-plate","colour":"#ded6c0","properties":{"kind":"passive margin","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"east-indian-margin","name":"East Indian Margin","parent":"indian-plate","colour":"#e2ddc8","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"central-indian-tectonic-zone","name":"Central Indian Tectonic Zone","parent":"indian-plate","colour":"#b09548","properties":{"kind":"narrow rift","built":"Rayner-Ghats","crust":"continental","age":950}}
+{"slug":"great-bear-arc","name":"Great Bear Arc","parent":"bear-province","colour":"#c18958","properties":{"kind":"volcanic arc","built":"Wopmay","crust":"continental","age":1900}}
+{"slug":"coronation-fold-belt","name":"Coronation Fold Belt","parent":"slave-craton","colour":"#83a779","properties":{"kind":"mountain belt","built":"Wopmay","crust":"continental","age":1900}}
+{"slug":"western-yangtze-craton","name":"Western Yangtze Craton","parent":"south-china-craton","colour":"#a87470","properties":{"kind":"craton","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"eastern-yangtze-craton","name":"Eastern Yangtze Craton","parent":"south-china-craton","colour":"#98645e","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"pontide-mountains","name":"Pontide Mountains","parent":"eurasian-plate","colour":"#c59165","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"ogcheon-belt","name":"Ogcheon Belt","parent":"south-china-craton","colour":"#af7c7b","properties":{"kind":"craton","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"jiangnan-orogen","name":"Jiangnan Orogen","parent":"eurasian-plate","colour":"#b37b83","properties":{"kind":"shield","built":"Indo-Sinian","crust":"continental","age":230}}
+{"slug":"nampula-block","name":"Nampula Block","parent":"mozambique-belt","colour":"#85a576","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"tanzanian-eastern-granulites","name":"Tanzanian Eastern Granulites","parent":"mozambique-belt","colour":"#89ab80","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"cabo-delgado-nappe-complex","name":"Cabo Delgado Nappe Complex","parent":"mozambique-belt","colour":"#87a77a","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"marrupa-province","name":"Marrupa Province","parent":"mozambique-belt","colour":"#84a97d","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"unango-province","name":"Unango Province","parent":"mozambique-belt","colour":"#77a06f","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"barue-complex","name":"Barue Complex","parent":"african-plate","colour":"#b88387","properties":{"kind":"shield","built":"East African","crust":"continental","age":650}}
+{"slug":"magondi-gweta-belt","name":"Magondi-Gweta Belt","parent":"kalahari-craton","colour":"#c39699","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"choma-kaloma-block","name":"Choma-Kaloma Block","parent":"african-plate","colour":"#749568","properties":{"kind":"mountain belt","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"zimbabwe-craton","name":"Zimbabwe Craton","parent":"kalahari-craton","colour":"#ad7d78","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"west-zambezi-belt","name":"West Zambezi Belt","parent":"mozambique-belt","colour":"#789c6d","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"malawi-complex","name":"Malawi Complex","parent":"mozambique-belt","colour":"#7fa272","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"irumide-belt","name":"Irumide Belt","parent":"congo-craton","colour":"#81a476","properties":{"kind":"mountain belt","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"bangweulu-block","name":"Bangweulu Block","parent":"congo-craton","colour":"#718e63","properties":{"kind":"mountain belt","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"lufilian-arc","name":"Lufilian Arc","parent":"african-plate","colour":"#c08557","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"southern-irumide-belt","name":"Southern Irumide Belt","parent":"mozambique-belt","colour":"#8cab81","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"aracuai-belt-south","name":"Araçuaí Belt (south)","parent":"mantiqueira-province","colour":"#6d8e63","properties":{"kind":"mountain belt","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"aracuai-belt-north","name":"Araçuaí Belt (north)","parent":"mantiqueira-province","colour":"#85a576","properties":{"kind":"mountain belt","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"ribeira-belt-north","name":"Ribeira Belt (north)","parent":"mantiqueira-province","colour":"#c89170","properties":{"kind":"volcanic arc","built":"Brasiliano","crust":"continental","age":600}}
+{"slug":"north-victoria-land","name":"North Victoria Land","parent":"ross-orogen","colour":"#89ab80","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"easter-basin","name":"Easter Basin","parent":"pacific-plate","colour":"#8e9fb0","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"juan-fernandez-basin","name":"Juan Fernandez Basin","parent":"pacific-plate","colour":"#7d92a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"galapagos-basin","name":"Galapagos Basin","parent":"nazca-plate","colour":"#99a8b7","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"tasman-sea","name":"Tasman Sea","parent":"australian-plate","colour":"#7c90a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"south-australian-basin","name":"South Australian Basin","parent":"australian-plate","colour":"#7a92a2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"gorda-basin","name":"Gorda Basin","parent":"juan-de-fuca-plate","colour":"#99a9b8","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"rivera-basin","name":"Rivera Basin","parent":"cocos-plate","colour":"#8496a9","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"nazca-basin","name":"Nazca Basin","parent":"nazca-plate","colour":"#889eac","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"indian-basin","name":"Indian Basin","parent":"indian-plate","colour":"#889dac","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"west-australian-basin","name":"West Australian Basin","parent":"australian-plate","colour":"#7d93a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"baja-basin","name":"Baja Basin","parent":"pacific-plate","colour":"#8095a7","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"south-american-basin","name":"South American Basin","parent":"south-american-plate","colour":"#8ea2b1","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"west-european-basin-middle","name":"West European Basin (middle)","parent":"eurasian-plate","colour":"#92a6b3","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"labrador-basin","name":"Labrador Basin","parent":"north-american-plate","colour":"#7d96a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"south-arctic-basin","name":"South Arctic Basin","parent":"eurasian-plate","colour":"#91a2b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"north-arctic-basin","name":"North Arctic Basin","parent":"north-american-plate","colour":"#8b9fae","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"cocos-basin","name":"Cocos Basin","parent":"cocos-plate","colour":"#8394a8","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"oman-basin","name":"Oman Basin","parent":"arabian-plate","colour":"#8093a7","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"north-aden-basin","name":"North Aden Basin","parent":"arabian-plate","colour":"#9baab9","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"south-aden-basin","name":"South Aden Basin","parent":"somali-plate","colour":"#8091a6","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"sonora-basin","name":"Sonora Basin","parent":"north-american-plate","colour":"#99a9b8","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"macquarie-basin","name":"Macquarie Basin","parent":"australian-plate","colour":"#889cab","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"weddell-basin","name":"Weddell Basin","parent":"antarctic-plate","colour":"#8395a8","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"phoenix-basin","name":"Phoenix Basin","parent":"antarctic-plate","colour":"#879aab","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"capricorn-basin","name":"Capricorn Basin","parent":"australian-plate","colour":"#92a6b3","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"west-mozambique-channel","name":"West Mozambique Channel","parent":"somali-plate","colour":"#7a92a2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"madagascar-basin","name":"Madagascar Basin","parent":"somali-plate","colour":"#8ea0b0","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"somali-basin","name":"Somali Basin","parent":"somali-plate","colour":"#7d96a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"east-mozambique-channel","name":"East Mozambique Channel","parent":"somali-plate","colour":"#7a90a2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"azores-plateau","name":"Azores Plateau","parent":"african-plate","colour":"#7a91a2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"caroline-basin","name":"Caroline Basin","parent":"pacific-plate","colour":"#92a3b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"powell-basin","name":"Powell Basin","parent":"antarctic-plate","colour":"#98adb9","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"coiba-basin","name":"Coiba Basin","parent":"nazca-plate","colour":"#7d91a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"malpelo-basin","name":"Malpelo Basin","parent":"nazca-plate","colour":"#92a3b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"pacific-basin-east","name":"Pacific Basin (east)","parent":"pacific-plate","colour":"#92a4b3","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"scotia-basin","name":"Scotia Basin","parent":"scotia-plate","colour":"#8aa2b0","properties":{"kind":"back-arc ocean floor","crust":"oceanic"}}
+{"slug":"pacific-basin-west","name":"Pacific Basin (west)","parent":"pacific-plate","colour":"#92a3b2","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"buller-terrane","name":"Buller Terrane","parent":"australian-plate","colour":"#798556","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"joseph-gilbert-seamount","name":"Joseph Gilbert Seamount","parent":"australian-plate","colour":"#c7b663","properties":{"kind":"wide rift","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"zambezi-belt","name":"Zambezi Belt","parent":"mozambique-belt","colour":"#7c9d6d","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"african-basin","name":"African Basin","parent":"african-plate","colour":"#92a6b3","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"wilkes-orogen","name":"Wilkes Orogen","parent":"antarctic-plate","colour":"#b88387","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"grunehogna","name":"Grunehogna","parent":"antarctic-plate","colour":"#a3686b","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"maud-belt","name":"Maud Belt","parent":"antarctic-plate","colour":"#84a97d","properties":{"kind":"mountain belt","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"coats-land","name":"Coats Land","parent":"antarctic-plate","colour":"#789c6d","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"recovery-province-north","name":"Recovery Province (north)","parent":"antarctic-plate","colour":"#bf8f91","properties":{"kind":"shield","built":"Rodinian","crust":"continental","age":1050}}
+{"slug":"mawson-craton-block","name":"Mawson Craton","parent":"mawson-craton","colour":"#b88388","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"antarctandes-forearc","name":"Antarctandes Forearc","parent":"antarctic-plate","colour":"#898e5b","properties":{"kind":"accretionary complex","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"antarctandes-block","name":"Antarctandes","parent":"antarctandes","colour":"#ca9573","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"dronning-maud-belt","name":"Dronning Maud Belt","parent":"antarctic-plate","colour":"#719567","properties":{"kind":"mountain belt","built":"East African","crust":"continental","age":650}}
+{"slug":"antarctic-rifted-margin-east","name":"Antarctic Rifted Margin (east)","parent":"antarctic-plate","colour":"#e1d8c7","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"antarctic-rifted-margin-west","name":"Antarctic Rifted Margin (west)","parent":"antarctic-plate","colour":"#dbd1bc","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"kerguelen-basin","name":"Kerguelen Basin","parent":"antarctic-plate","colour":"#8091a6","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"eastern-tasmania","name":"Eastern Tasmania","parent":"australian-plate","colour":"#73996a","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"western-tasmania","name":"Western Tasmania","parent":"australian-plate","colour":"#6f8e63","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"west-antarctic-basin-west","name":"West Antarctic Basin (west)","parent":"antarctic-plate","colour":"#8e9eb0","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"west-antarctic-basin-east","name":"West Antarctic Basin (east)","parent":"antarctic-plate","colour":"#8e9fb0","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"marie-byrd-land","name":"Marie Byrd Land","parent":"antarctic-plate","colour":"#834b5e","properties":{"kind":"magmatic province","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"east-iceland-rift","name":"East Iceland Rift","parent":"greenland-iceland-faroe-ridge","colour":"#cca35e","properties":{"kind":"narrow rift","crust":"oceanic"}}
+{"slug":"west-iceland-rift","name":"West Iceland Rift","parent":"greenland-iceland-faroe-ridge","colour":"#b5984a","properties":{"kind":"narrow rift","crust":"oceanic"}}
+{"slug":"laurentian-basin-north","name":"Laurentian Basin (north)","parent":"north-american-plate","colour":"#7d92a4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"south-atlantic-basin","name":"South Atlantic Basin","parent":"south-american-plate","colour":"#95a4b4","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"juan-de-fuca-basin","name":"Juan de Fuca Basin","parent":"juan-de-fuca-plate","colour":"#889dac","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"explorer-basin","name":"Explorer Basin","parent":"juan-de-fuca-plate","colour":"#9cabba","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"antilles-ridges","name":"Antilles Ridges","parent":"caribbean-plate","colour":"#6e9165","properties":{"kind":"mountain belt","built":"Antilles","crust":"continental","age":50}}
+{"slug":"north-andean-orogen","name":"North Andean Orogen","parent":"south-american-plate","colour":"#729567","properties":{"kind":"mountain belt","built":"Terra Australis","crust":"continental","age":400}}
+{"slug":"aves-ridge","name":"Aves Ridge","parent":"caribbean-plate","colour":"#cfa181","properties":{"kind":"volcanic arc","built":"Antilles","crust":"oceanic"}}
+{"slug":"south-caribbean-deformation-belt","name":"South Caribbean Deformation Belt","parent":"south-american-plate","colour":"#7ea476","properties":{"kind":"mountain belt","built":"Antilles","crust":"continental","age":50}}
+{"slug":"west-european-basin-south","name":"West European Basin (south)","parent":"eurasian-plate","colour":"#8498a9","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"laurentian-basin-south","name":"Laurentian Basin (south)","parent":"north-american-plate","colour":"#8498a9","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"bollons-seamount","name":"Bollons Seamount","parent":"takaka-terrane","colour":"#c3925d","properties":{"kind":"volcanic arc","built":"Terra Australis","crust":"transitional","age":400}}
+{"slug":"greenland-iceland-ridge","name":"Greenland-Iceland Ridge","parent":"greenland-iceland-faroe-ridge","colour":"#cbb671","properties":{"kind":"wide rift","crust":"oceanic"}}
+{"slug":"iceland-faroe-ridge","name":"Iceland-Faroe Ridge","parent":"greenland-iceland-faroe-ridge","colour":"#c2a659","properties":{"kind":"wide rift","crust":"oceanic"}}
+{"slug":"caledonian-fold-belt","name":"Caledonian Fold Belt","parent":"north-american-plate","colour":"#7b9d6d","properties":{"kind":"mountain belt","built":"Caledonian","crust":"continental","age":430}}
+{"slug":"west-european-basin-north","name":"West European Basin (north)","parent":"eurasian-plate","colour":"#8198a7","properties":{"kind":"ocean floor","crust":"oceanic"}}
+{"slug":"jan-mayen","name":"Jan Mayen","parent":"eurasian-plate","colour":"#ceb47c","properties":{"kind":"wide rift","crust":"transitional"}}
+{"slug":"north-greenland-rifted-margin","name":"North Greenland Rifted Margin","parent":"north-american-plate","colour":"#eae6d6","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"kheis-belt","name":"Kheis Belt","parent":"kalahari-craton","colour":"#c59a9e","properties":{"kind":"shield","built":"Circum-Nunanian","crust":"continental","age":1700}}
+{"slug":"kaapvaal-craton","name":"Kaapvaal Craton","parent":"kalahari-craton","colour":"#9c6560","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"gulden-draak","name":"Gulden Draak","parent":"australian-plate","colour":"#e0d9c4","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"zenith-plateau","name":"Zenith Plateau","parent":"australian-plate","colour":"#e1dbc8","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"quokka-rise","name":"Quokka Rise","parent":"australian-plate","colour":"#dbd1bc","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"western-australian-rifted-margin","name":"Western Australian Rifted Margin","parent":"australian-plate","colour":"#eae6d6","properties":{"kind":"passive margin","crust":"transitional"}}
+{"slug":"wuntho-popa-arc-block","name":"Wuntho-Popa Arc","parent":"wuntho-popa-arc","colour":"#c2b293","properties":{"kind":"back-arc basin on continent","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"thelon-arc","name":"Thelon Arc","parent":"north-american-plate","colour":"#d1ab82","properties":{"kind":"volcanic arc","built":"Inner-Nunanian","crust":"continental","age":1850}}
+{"slug":"charcot-province","name":"Charcot Province","parent":"antarctic-plate","colour":"#87a77a","properties":{"kind":"mountain belt","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"princess-elizabeth-terrane","name":"Princess Elizabeth Terrane","parent":"antarctic-plate","colour":"#739568","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"bancroft-arnesen-province","name":"Bancroft-Arnesen Province","parent":"antarctic-plate","colour":"#a86f6f","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"aurora-province","name":"Aurora Province","parent":"mawson-craton","colour":"#c397a1","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"tonian-oceanic-arc-terrane","name":"Tonian Oceanic Arc Terrane","parent":"antarctic-plate","colour":"#cb9874","properties":{"kind":"volcanic arc","built":"East African","crust":"continental","age":650}}
+{"slug":"vostok-shield","name":"Vostok Shield","parent":"mawson-craton","colour":"#c69aa3","properties":{"kind":"shield","built":"Albany-Wilkes","crust":"continental","age":1200}}
+{"slug":"lutzow-holm-complex-west","name":"Lützow-Holm Complex (west)","parent":"antarctic-plate","colour":"#7ba272","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"vestfold-craton","name":"Vestfold Craton","parent":"antarctic-plate","colour":"#975f5d","properties":{"kind":"craton","crust":"continental","age":2700}}
+{"slug":"lutzow-holm-complex-east","name":"Lützow-Holm Complex (east)","parent":"antarctic-plate","colour":"#7fa476","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"ruker-craton","name":"Ruker Craton","parent":"antarctic-plate","colour":"#af7c7b","properties":{"kind":"craton","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"western-prydz-province","name":"Western Prydz Province","parent":"antarctic-plate","colour":"#cd9e79","properties":{"kind":"volcanic arc","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"prydz-province","name":"Prydz Province","parent":"antarctic-plate","colour":"#80a476","properties":{"kind":"mountain belt","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"rayner-complex","name":"Rayner Complex","parent":"antarctic-plate","colour":"#7a996b","properties":{"kind":"mountain belt","built":"Rayner-Ghats","crust":"continental","age":950}}
+{"slug":"fisher-province","name":"Fisher Province","parent":"antarctic-plate","colour":"#c2845f","properties":{"kind":"volcanic arc","built":"Kuunga","crust":"continental","age":550}}
+{"slug":"kura-basin","name":"Kura Basin","parent":"eurasian-plate","colour":"#d0bea8","properties":{"kind":"foreland basin","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"southern-caspian-deepwater-basin","name":"Southern Caspian Deepwater Basin","parent":"eurasian-plate","colour":"#95a6b5","properties":{"kind":"ocean floor","crust":"continental"}}
+{"slug":"southern-caspian-basin","name":"Southern Caspian Basin","parent":"eurasian-plate","colour":"#e1dcc8","properties":{"kind":"passive margin","crust":"continental"}}
+{"slug":"caucas-mountains","name":"Caucas Mountains","parent":"eurasian-plate","colour":"#c38d60","properties":{"kind":"volcanic arc","built":"Alpine-Himalayan","crust":"continental","age":30}}
+{"slug":"turan-basin","name":"Turan Basin","parent":"eurasian-plate","colour":"#ded5c0","properties":{"kind":"passive margin","crust":"continental","age":2700}}
+{"slug":"upper-silesian-block","name":"Upper Silesian Block","parent":"eurasian-plate","colour":"#8693a5","properties":{"kind":"crustal block","crust":"continental","local":"blok górnośląski","north-east edge":"Kraków–Lubliniec fault","age":320}}
+{"slug":"malopolska-block","name":"Małopolska Block","parent":"eurasian-plate","colour":"#b39175","properties":{"kind":"crustal block","crust":"continental","local":"blok małopolski","south-west edge":"Kraków–Lubliniec fault","north-east edge":"Holy Cross fault","age":430}}

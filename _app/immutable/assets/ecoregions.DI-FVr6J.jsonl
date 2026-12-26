@@ -1,0 +1,921 @@
+{"slug":"afrotropic","name":"Afrotropic","colour":"#716c49"}
+{"slug":"afrotropic-tropical-moist","name":"Afrotropic tropical moist forests","parent":"afrotropic","colour":"#3c4923"}
+{"slug":"albertine-rift-montane-forests","name":"Albertine Rift montane forests","parent":"afrotropic-tropical-moist","colour":"#4a4c2d","properties":{"terrain":"jungle"}}
+{"slug":"cameroon-highlands-forests","name":"Cameroon Highlands forests","parent":"afrotropic-tropical-moist","colour":"#344b1d","properties":{"terrain":"jungle"}}
+{"slug":"central-congolian-lowland-forests","name":"Central Congolian lowland forests","parent":"afrotropic-tropical-moist","colour":"#32431e","properties":{"terrain":"jungle"}}
+{"slug":"comoros-forests","name":"Comoros forests","parent":"afrotropic-tropical-moist","colour":"#284659","properties":{"terrain":"jungle"}}
+{"slug":"congolian-coastal-forests","name":"Congolian coastal forests","parent":"afrotropic-tropical-moist","colour":"#32431f","properties":{"terrain":"jungle"}}
+{"slug":"cross-niger-transition-forests","name":"Cross-Niger transition forests","parent":"afrotropic-tropical-moist","colour":"#4c5931","properties":{"terrain":"jungle"}}
+{"slug":"cross-sanaga-bioko-coastal-forests","name":"Cross-Sanaga-Bioko coastal forests","parent":"afrotropic-tropical-moist","colour":"#35461f","properties":{"terrain":"jungle"}}
+{"slug":"east-african-montane-forests","name":"East African montane forests","parent":"afrotropic-tropical-moist","colour":"#50502d","properties":{"terrain":"jungle"}}
+{"slug":"eastern-arc-forests","name":"Eastern Arc forests","parent":"afrotropic-tropical-moist","colour":"#484627","properties":{"terrain":"jungle"}}
+{"slug":"eastern-congolian-swamp-forests","name":"Eastern Congolian swamp forests","parent":"afrotropic-tropical-moist","colour":"#30411c","properties":{"terrain":"jungle"}}
+{"slug":"eastern-guinean-forests","name":"Eastern Guinean forests","parent":"afrotropic-tropical-moist","colour":"#405225","properties":{"terrain":"jungle"}}
+{"slug":"ethiopian-montane-forests","name":"Ethiopian montane forests","parent":"afrotropic-tropical-moist","colour":"#364a1f","properties":{"terrain":"jungle"}}
+{"slug":"granitic-seychelles-forests","name":"Granitic Seychelles forests","parent":"afrotropic-tropical-moist","colour":"#184c80","properties":{"terrain":"jungle"}}
+{"slug":"guinean-montane-forests","name":"Guinean montane forests","parent":"afrotropic-tropical-moist","colour":"#3e5424","properties":{"terrain":"jungle"}}
+{"slug":"knysna-amatole-montane-forests","name":"Knysna-Amatole montane forests","parent":"afrotropic-tropical-moist","colour":"#253419","properties":{"terrain":"jungle"}}
+{"slug":"kwazulu-natal-cape-coastal-forests","name":"Kwazulu Natal-Cape coastal forests","parent":"afrotropic-tropical-moist","colour":"#56553f","properties":{"terrain":"jungle"}}
+{"slug":"madagascar-humid-forests","name":"Madagascar humid forests","parent":"afrotropic-tropical-moist","colour":"#364421","properties":{"terrain":"jungle"}}
+{"slug":"madagascar-subhumid-forests","name":"Madagascar subhumid forests","parent":"afrotropic-tropical-moist","colour":"#675637","properties":{"terrain":"jungle"}}
+{"slug":"maputaland-coastal-forests-and-woodlands","name":"Maputaland coastal forests and woodlands","parent":"afrotropic-tropical-moist","colour":"#555436","properties":{"terrain":"jungle"}}
+{"slug":"mascarene-forests","name":"Mascarene forests","parent":"afrotropic-tropical-moist","colour":"#2d3e26","properties":{"terrain":"jungle"}}
+{"slug":"mount-cameroon-and-bioko-montane-forests","name":"Mount Cameroon and Bioko montane forests","parent":"afrotropic-tropical-moist","colour":"#314626","properties":{"terrain":"jungle"}}
+{"slug":"niger-delta-swamp-forests","name":"Niger Delta swamp forests","parent":"afrotropic-tropical-moist","colour":"#475632","properties":{"terrain":"jungle"}}
+{"slug":"nigerian-lowland-forests","name":"Nigerian lowland forests","parent":"afrotropic-tropical-moist","colour":"#425627","properties":{"terrain":"jungle"}}
+{"slug":"northeast-congolian-lowland-forests","name":"Northeast Congolian lowland forests","parent":"afrotropic-tropical-moist","colour":"#2f411b","properties":{"terrain":"jungle"}}
+{"slug":"northern-swahili-coastal-forests","name":"Northern Swahili coastal forests","parent":"afrotropic-tropical-moist","colour":"#5e5e3c","properties":{"terrain":"jungle"}}
+{"slug":"northwest-congolian-lowland-forests","name":"Northwest Congolian lowland forests","parent":"afrotropic-tropical-moist","colour":"#30401c","properties":{"terrain":"jungle"}}
+{"slug":"southern-swahili-coastal-forests-and-woodlands","name":"Southern Swahili coastal forests and woodlands","parent":"afrotropic-tropical-moist","colour":"#4e5032","properties":{"terrain":"jungle"}}
+{"slug":"sao-tome-principe-and-annobon-forests","name":"São Tomé, Príncipe, and Annobón forests","parent":"afrotropic-tropical-moist","colour":"#2a475c","properties":{"terrain":"jungle"}}
+{"slug":"western-congolian-swamp-forests","name":"Western Congolian swamp forests","parent":"afrotropic-tropical-moist","colour":"#2f401b","properties":{"terrain":"jungle"}}
+{"slug":"western-guinean-lowland-forests","name":"Western Guinean lowland forests","parent":"afrotropic-tropical-moist","colour":"#384a22","properties":{"terrain":"jungle"}}
+{"slug":"afrotropic-tropical-dry","name":"Afrotropic tropical dry forests","parent":"afrotropic","colour":"#65573b"}
+{"slug":"cape-verde-islands-dry-forests","name":"Cape Verde Islands dry forests","parent":"afrotropic-tropical-dry","colour":"#7a7d77","properties":{"terrain":"dryforest"}}
+{"slug":"madagascar-dry-deciduous-forests","name":"Madagascar dry deciduous forests","parent":"afrotropic-tropical-dry","colour":"#6a5a3d","properties":{"terrain":"dryforest"}}
+{"slug":"zambezian-evergreen-dry-forests","name":"Zambezian evergreen dry forests","parent":"afrotropic-tropical-dry","colour":"#454429","properties":{"terrain":"dryforest"}}
+{"slug":"afrotropic-savanna","name":"Afrotropic tropical grasslands and savannas","parent":"afrotropic","colour":"#79724f"}
+{"slug":"angolan-mopane-woodlands","name":"Angolan mopane woodlands","parent":"afrotropic-savanna","colour":"#917b5c","properties":{"terrain":"savanna"}}
+{"slug":"angolan-scarp-savanna-and-woodlands","name":"Angolan scarp savanna and woodlands","parent":"afrotropic-savanna","colour":"#555237","properties":{"terrain":"savanna"}}
+{"slug":"angolan-wet-miombo-woodlands","name":"Angolan wet miombo woodlands","parent":"afrotropic-savanna","colour":"#5b5138","properties":{"terrain":"savanna"}}
+{"slug":"ascension-scrub-and-grasslands","name":"Ascension scrub and grasslands","parent":"afrotropic-savanna","colour":"#3c5675","properties":{"terrain":"savanna"}}
+{"slug":"central-zambezian-wet-miombo-woodlands","name":"Central Zambezian wet miombo woodlands","parent":"afrotropic-savanna","colour":"#595036","properties":{"terrain":"savanna"}}
+{"slug":"central-bushveld","name":"Central bushveld","parent":"afrotropic-savanna","colour":"#776146","properties":{"terrain":"savanna"}}
+{"slug":"drakensberg-escarpment-savanna-and-thicket","name":"Drakensberg Escarpment savanna and thicket","parent":"afrotropic-savanna","colour":"#63573a","properties":{"terrain":"savanna"}}
+{"slug":"drakensberg-grasslands","name":"Drakensberg grasslands","parent":"afrotropic-savanna","colour":"#735e41","properties":{"terrain":"savanna"}}
+{"slug":"dry-miombo-woodlands","name":"Dry miombo woodlands","parent":"afrotropic-savanna","colour":"#60563a","properties":{"terrain":"savanna"}}
+{"slug":"east-sudanian-savanna","name":"East Sudanian savanna","parent":"afrotropic-savanna","colour":"#4a5a2d","properties":{"terrain":"savanna"}}
+{"slug":"guinean-forest-savanna","name":"Guinean forest-savanna","parent":"afrotropic-savanna","colour":"#485a2c","properties":{"terrain":"savanna"}}
+{"slug":"horn-of-africa-xeric-bushlands","name":"Horn of Africa xeric bushlands","parent":"afrotropic-savanna","colour":"#ba9c7b","properties":{"terrain":"savanna"}}
+{"slug":"itigi-sumbu-thicket","name":"Itigi-Sumbu thicket","parent":"afrotropic-savanna","colour":"#6a5941","properties":{"terrain":"savanna"}}
+{"slug":"kalahari-acacia-woodlands","name":"Kalahari Acacia woodlands","parent":"afrotropic-savanna","colour":"#937b5b","properties":{"terrain":"savanna"}}
+{"slug":"limpopo-lowveld","name":"Limpopo lowveld","parent":"afrotropic-savanna","colour":"#5e5538","properties":{"terrain":"savanna"}}
+{"slug":"mandara-plateau-woodlands","name":"Mandara Plateau woodlands","parent":"afrotropic-savanna","colour":"#72754b","properties":{"terrain":"savanna"}}
+{"slug":"masai-xeric-grasslands-and-shrublands","name":"Masai xeric grasslands and shrublands","parent":"afrotropic-savanna","colour":"#90795c","properties":{"terrain":"savanna"}}
+{"slug":"northern-acacia-commiphora-bushlands-and-thickets","name":"Northern Acacia-Commiphora bushlands and thickets","parent":"afrotropic-savanna","colour":"#806e52","properties":{"terrain":"savanna"}}
+{"slug":"northern-congolian-forest-savanna","name":"Northern Congolian Forest-Savanna","parent":"afrotropic-savanna","colour":"#354d1e","properties":{"terrain":"savanna"}}
+{"slug":"sahelian-acacia-savanna","name":"Sahelian Acacia savanna","parent":"afrotropic-savanna","colour":"#b5a17d","properties":{"terrain":"savanna"}}
+{"slug":"serengeti-volcanic-grasslands","name":"Serengeti volcanic grasslands","parent":"afrotropic-savanna","colour":"#9c8a6d","properties":{"terrain":"savanna"}}
+{"slug":"somali-acacia-commiphora-bushlands-and-thickets","name":"Somali Acacia-Commiphora bushlands and thickets","parent":"afrotropic-savanna","colour":"#94785c","properties":{"terrain":"savanna"}}
+{"slug":"south-arabian-fog-woodlands-shrublands-and-dune","name":"South Arabian fog woodlands, shrublands, and dune","parent":"afrotropic-savanna","colour":"#a69881","properties":{"terrain":"savanna"}}
+{"slug":"southern-acacia-commiphora-bushlands-and-thickets","name":"Southern Acacia-Commiphora bushlands and thickets","parent":"afrotropic-savanna","colour":"#7e6b4e","properties":{"terrain":"savanna"}}
+{"slug":"southern-congolian-forest-savanna","name":"Southern Congolian forest-savanna","parent":"afrotropic-savanna","colour":"#4e5130","properties":{"terrain":"savanna"}}
+{"slug":"southwest-arabian-montane-woodlands-and-grasslands","name":"Southwest Arabian montane woodlands and grasslands","parent":"afrotropic-savanna","colour":"#897c5c","properties":{"terrain":"savanna"}}
+{"slug":"st-helena-scrub-and-woodlands","name":"St. Helena scrub and woodlands","parent":"afrotropic-savanna","colour":"#274063","properties":{"terrain":"savanna"}}
+{"slug":"victoria-basin-forest-savanna","name":"Victoria Basin forest-savanna","parent":"afrotropic-savanna","colour":"#575737","properties":{"terrain":"savanna"}}
+{"slug":"west-sudanian-savanna","name":"West Sudanian savanna","parent":"afrotropic-savanna","colour":"#74754c","properties":{"terrain":"savanna"}}
+{"slug":"western-congolian-forest-savanna","name":"Western Congolian forest-savanna","parent":"afrotropic-savanna","colour":"#515432","properties":{"terrain":"savanna"}}
+{"slug":"zambezian-baikiaea-woodlands","name":"Zambezian Baikiaea woodlands","parent":"afrotropic-savanna","colour":"#78674a","properties":{"terrain":"savanna"}}
+{"slug":"zambezian-mopane-woodlands","name":"Zambezian mopane woodlands","parent":"afrotropic-savanna","colour":"#706043","properties":{"terrain":"savanna"}}
+{"slug":"zambezian-limpopo-mixed-woodlands","name":"Zambezian-Limpopo mixed woodlands","parent":"afrotropic-savanna","colour":"#695b40","properties":{"terrain":"savanna"}}
+{"slug":"afrotropic-grassland","name":"Afrotropic temperate grasslands","parent":"afrotropic","colour":"#2b4a74"}
+{"slug":"amsterdam-saint-paul-islands-temperate-grasslands","name":"Amsterdam-Saint Paul Islands temperate grasslands","parent":"afrotropic-grassland","colour":"#193e70","properties":{"terrain":"grassland"}}
+{"slug":"tristan-da-cunha-gough-islands-shrub-and-grasslands","name":"Tristan Da Cunha-Gough Islands shrub and grasslands","parent":"afrotropic-grassland","colour":"#345076","properties":{"terrain":"grassland"}}
+{"slug":"afrotropic-flooded-grassland","name":"Afrotropic flooded grasslands","parent":"afrotropic","colour":"#6d6a48"}
+{"slug":"east-african-halophytics","name":"East African halophytics","parent":"afrotropic-flooded-grassland","colour":"#7f6d50","properties":{"terrain":"marsh"}}
+{"slug":"etosha-pan-halophytics","name":"Etosha Pan halophytics","parent":"afrotropic-flooded-grassland","colour":"#b9b09b","properties":{"terrain":"marsh"}}
+{"slug":"inner-niger-delta-flooded-savanna","name":"Inner Niger Delta flooded savanna","parent":"afrotropic-flooded-grassland","colour":"#b09f7c","properties":{"terrain":"marsh"}}
+{"slug":"lake-chad-flooded-savanna","name":"Lake Chad flooded savanna","parent":"afrotropic-flooded-grassland","colour":"#888361","properties":{"terrain":"marsh"}}
+{"slug":"makgadikgadi-halophytics","name":"Makgadikgadi halophytics","parent":"afrotropic-flooded-grassland","colour":"#a7997d","properties":{"terrain":"marsh"}}
+{"slug":"sudd-flooded-grasslands","name":"Sudd flooded grasslands","parent":"afrotropic-flooded-grassland","colour":"#586139","properties":{"terrain":"marsh"}}
+{"slug":"zambezian-coastal-flooded-savanna","name":"Zambezian coastal flooded savanna","parent":"afrotropic-flooded-grassland","colour":"#494f2a","properties":{"terrain":"marsh"}}
+{"slug":"zambezian-flooded-grasslands","name":"Zambezian flooded grasslands","parent":"afrotropic-flooded-grassland","colour":"#665a3f","properties":{"terrain":"marsh"}}
+{"slug":"afrotropic-montane","name":"Afrotropic montane grasslands","parent":"afrotropic","colour":"#6e6442"}
+{"slug":"angolan-montane-forest-grassland","name":"Angolan montane forest-grassland","parent":"afrotropic-montane","colour":"#63543c","properties":{"terrain":"highland"}}
+{"slug":"east-african-montane-moorlands","name":"East African montane moorlands","parent":"afrotropic-montane","colour":"#474d2e","properties":{"terrain":"highland"}}
+{"slug":"ethiopian-montane-grasslands-and-woodlands","name":"Ethiopian montane grasslands and woodlands","parent":"afrotropic-montane","colour":"#62613d","properties":{"terrain":"highland"}}
+{"slug":"ethiopian-montane-moorlands","name":"Ethiopian montane moorlands","parent":"afrotropic-montane","colour":"#585836","properties":{"terrain":"highland"}}
+{"slug":"highveld-grasslands","name":"Highveld grasslands","parent":"afrotropic-montane","colour":"#826b4c","properties":{"terrain":"highland"}}
+{"slug":"jos-plateau-forest-grassland","name":"Jos Plateau forest-grassland","parent":"afrotropic-montane","colour":"#5d6639","properties":{"terrain":"highland"}}
+{"slug":"madagascar-ericoid-thickets","name":"Madagascar ericoid thickets","parent":"afrotropic-montane","colour":"#5a4b2e","properties":{"terrain":"highland"}}
+{"slug":"mulanje-montane-forest-grassland","name":"Mulanje Montane forest-grassland","parent":"afrotropic-montane","colour":"#43401a","properties":{"terrain":"highland"}}
+{"slug":"nyanga-chimanimani-montane-forest-grassland","name":"Nyanga-Chimanimani Montane forest-grassland","parent":"afrotropic-montane","colour":"#5c5236","properties":{"terrain":"highland"}}
+{"slug":"rwenzori-virunga-montane-moorlands","name":"Rwenzori-Virunga montane moorlands","parent":"afrotropic-montane","properties":{"terrain":"highland"}}
+{"slug":"southern-rift-montane-forest-grassland","name":"Southern Rift Montane forest-grassland","parent":"afrotropic-montane","colour":"#584e32","properties":{"terrain":"highland"}}
+{"slug":"afrotropic-mediterranean","name":"Afrotropic mediterranean forests and scrub","parent":"afrotropic","colour":"#5d5639"}
+{"slug":"albany-thickets","name":"Albany thickets","parent":"afrotropic-mediterranean","colour":"#60563c","properties":{"terrain":"scrub"}}
+{"slug":"fynbos-shrubland","name":"Fynbos shrubland","parent":"afrotropic-mediterranean","colour":"#5a5438","properties":{"terrain":"scrub"}}
+{"slug":"renosterveld-shrubland","name":"Renosterveld shrubland","parent":"afrotropic-mediterranean","colour":"#5f5a39","properties":{"terrain":"scrub"}}
+{"slug":"afrotropic-desert","name":"Afrotropic deserts","parent":"afrotropic","colour":"#978162"}
+{"slug":"aldabra-island-xeric-scrub","name":"Aldabra Island xeric scrub","parent":"afrotropic-desert","colour":"#31486b","properties":{"terrain":"desert"}}
+{"slug":"djibouti-xeric-shrublands","name":"Djibouti xeric shrublands","parent":"afrotropic-desert","colour":"#948668","properties":{"terrain":"desert"}}
+{"slug":"eritrean-coastal-desert","name":"Eritrean coastal desert","parent":"afrotropic-desert","colour":"#9b9484","properties":{"terrain":"desert"}}
+{"slug":"gariep-karoo","name":"Gariep Karoo","parent":"afrotropic-desert","colour":"#9d815f","properties":{"terrain":"desert"}}
+{"slug":"hobyo-grasslands-and-shrublands","name":"Hobyo grasslands and shrublands","parent":"afrotropic-desert","colour":"#aea18d","properties":{"terrain":"desert"}}
+{"slug":"ile-europa-and-bassas-da-india-xeric-scrub","name":"Ile Europa and Bassas da India xeric scrub","parent":"afrotropic-desert","colour":"#0e2b58","properties":{"terrain":"desert"}}
+{"slug":"kalahari-xeric-savanna","name":"Kalahari xeric savanna","parent":"afrotropic-desert","colour":"#9b805e","properties":{"terrain":"desert"}}
+{"slug":"kaokoveld-desert","name":"Kaokoveld desert","parent":"afrotropic-desert","colour":"#a8957e","properties":{"terrain":"desert"}}
+{"slug":"madagascar-spiny-thickets","name":"Madagascar spiny thickets","parent":"afrotropic-desert","colour":"#6b5e46","properties":{"terrain":"desert"}}
+{"slug":"madagascar-succulent-woodlands","name":"Madagascar succulent woodlands","parent":"afrotropic-desert","colour":"#725e42","properties":{"terrain":"desert"}}
+{"slug":"nama-karoo-shrublands","name":"Nama Karoo shrublands","parent":"afrotropic-desert","colour":"#816a4c","properties":{"terrain":"desert"}}
+{"slug":"namaqualand-richtersveld-steppe","name":"Namaqualand-Richtersveld steppe","parent":"afrotropic-desert","colour":"#978062","properties":{"terrain":"desert"}}
+{"slug":"namib-desert","name":"Namib Desert","parent":"afrotropic-desert","colour":"#b19878","properties":{"terrain":"desert"}}
+{"slug":"namibian-savanna-woodlands","name":"Namibian savanna woodlands","parent":"afrotropic-desert","colour":"#968064","properties":{"terrain":"desert"}}
+{"slug":"socotra-island-xeric-shrublands","name":"Socotra Island xeric shrublands","parent":"afrotropic-desert","colour":"#988f82","properties":{"terrain":"desert"}}
+{"slug":"somali-montane-xeric-woodlands","name":"Somali montane xeric woodlands","parent":"afrotropic-desert","colour":"#b39e80","properties":{"terrain":"desert"}}
+{"slug":"southwest-arabian-escarpment-shrublands-and-woodlands","name":"Southwest Arabian Escarpment shrublands and woodlands","parent":"afrotropic-desert","colour":"#9a8c70","properties":{"terrain":"desert"}}
+{"slug":"southwest-arabian-coastal-xeric-shrublands","name":"Southwest Arabian coastal xeric shrublands","parent":"afrotropic-desert","colour":"#a59c88","properties":{"terrain":"desert"}}
+{"slug":"southwest-arabian-highland-xeric-scrub","name":"Southwest Arabian highland xeric scrub","parent":"afrotropic-desert","colour":"#9c8b6e","properties":{"terrain":"desert"}}
+{"slug":"succulent-karoo-xeric-shrublands","name":"Succulent Karoo xeric shrublands","parent":"afrotropic-desert","colour":"#7b694b","properties":{"terrain":"desert"}}
+{"slug":"afrotropic-mangrove","name":"Afrotropic mangroves","parent":"afrotropic","colour":"#4c593c"}
+{"slug":"central-african-mangroves","name":"Central African mangroves","parent":"afrotropic-mangrove","colour":"#48573d","properties":{"terrain":"mangrove"}}
+{"slug":"east-african-mangroves","name":"East African mangroves","parent":"afrotropic-mangrove","colour":"#48563f","properties":{"terrain":"mangrove"}}
+{"slug":"guinean-mangroves","name":"Guinean mangroves","parent":"afrotropic-mangrove","colour":"#4b5934","properties":{"terrain":"mangrove"}}
+{"slug":"madagascar-mangroves","name":"Madagascar mangroves","parent":"afrotropic-mangrove","colour":"#5a5b47","properties":{"terrain":"mangrove"}}
+{"slug":"red-sea-mangroves","name":"Red Sea mangroves","parent":"afrotropic-mangrove","colour":"#a9a8a3","properties":{"terrain":"mangrove"}}
+{"slug":"southern-africa-mangroves","name":"Southern Africa mangroves","parent":"afrotropic-mangrove","colour":"#505c63","properties":{"terrain":"mangrove"}}
+{"slug":"antarctica","name":"Antarctica","colour":"#eceef0"}
+{"slug":"antarctica-tundra","name":"Antarctica tundra","parent":"antarctica","colour":"#9aa1a2"}
+{"slug":"adelie-land-tundra","name":"Adelie Land tundra","parent":"antarctica-tundra","properties":{"terrain":"tundra"}}
+{"slug":"central-south-antarctic-peninsula-tundra","name":"Central South Antarctic Peninsula tundra","parent":"antarctica-tundra","colour":"#bcc7cf","properties":{"terrain":"tundra"}}
+{"slug":"dronning-maud-land-tundra","name":"Dronning Maud Land tundra","parent":"antarctica-tundra","properties":{"terrain":"tundra"}}
+{"slug":"east-antarctic-tundra","name":"East Antarctic tundra","parent":"antarctica-tundra","colour":"#4c759f","properties":{"terrain":"tundra"}}
+{"slug":"ellsworth-land-tundra","name":"Ellsworth Land tundra","parent":"antarctica-tundra","properties":{"terrain":"tundra"}}
+{"slug":"ellsworth-mountains-tundra","name":"Ellsworth Mountains tundra","parent":"antarctica-tundra","properties":{"terrain":"tundra"}}
+{"slug":"enderby-land-tundra","name":"Enderby Land tundra","parent":"antarctica-tundra","colour":"#366297","properties":{"terrain":"tundra"}}
+{"slug":"marie-byrd-land-tundra","name":"Marie Byrd Land tundra","parent":"antarctica-tundra","properties":{"terrain":"tundra"}}
+{"slug":"north-victoria-land-tundra","name":"North Victoria Land tundra","parent":"antarctica-tundra","colour":"#807c6f","properties":{"terrain":"tundra"}}
+{"slug":"northeast-antarctic-peninsula-tundra","name":"Northeast Antarctic Peninsula tundra","parent":"antarctica-tundra","colour":"#3b6392","properties":{"terrain":"tundra"}}
+{"slug":"northwest-antarctic-peninsula-tundra","name":"Northwest Antarctic Peninsula tundra","parent":"antarctica-tundra","colour":"#47607c","properties":{"terrain":"tundra"}}
+{"slug":"prince-charles-mountains-tundra","name":"Prince Charles Mountains tundra","parent":"antarctica-tundra","colour":"#afb3b5","properties":{"terrain":"tundra"}}
+{"slug":"scotia-sea-islands-tundra","name":"Scotia Sea Islands tundra","parent":"antarctica-tundra","colour":"#aebfd0","properties":{"terrain":"tundra"}}
+{"slug":"south-antarctic-peninsula-tundra","name":"South Antarctic Peninsula tundra","parent":"antarctica-tundra","properties":{"terrain":"tundra"}}
+{"slug":"south-orkney-islands-tundra","name":"South Orkney Islands tundra","parent":"antarctica-tundra","colour":"#244a7f","properties":{"terrain":"tundra"}}
+{"slug":"south-victoria-land-tundra","name":"South Victoria Land tundra","parent":"antarctica-tundra","colour":"#868273","properties":{"terrain":"tundra"}}
+{"slug":"southern-indian-ocean-islands-tundra","name":"Southern Indian Ocean Islands tundra","parent":"antarctica-tundra","colour":"#b8c2c8","properties":{"terrain":"tundra"}}
+{"slug":"transantarctic-mountains-tundra","name":"Transantarctic Mountains tundra","parent":"antarctica-tundra","colour":"#96958e","properties":{"terrain":"tundra"}}
+{"slug":"antarctica-rock-and-ice","name":"Antarctica rock and ice","parent":"antarctica","colour":"#eceef0"}
+{"slug":"rock-and-ice","name":"Rock and Ice","parent":"antarctica-rock-and-ice","colour":"#eceef0","properties":{"terrain":"ice"}}
+{"slug":"rock-and-ice-elsewhere","name":"Rock and Ice outside Antarctica","colour":"#f2f3f2","properties":{"terrain":"ice"}}
+{"slug":"australasia","name":"Australasia","colour":"#715f3f"}
+{"slug":"australasia-tropical-moist","name":"Australasia tropical moist forests","parent":"australasia","colour":"#2b3e1b"}
+{"slug":"admiralty-islands-lowland-rain-forests","name":"Admiralty Islands lowland rain forests","parent":"australasia-tropical-moist","colour":"#254944","properties":{"terrain":"jungle"}}
+{"slug":"banda-sea-islands-moist-deciduous-forests","name":"Banda Sea Islands moist deciduous forests","parent":"australasia-tropical-moist","colour":"#254123","properties":{"terrain":"jungle"}}
+{"slug":"biak-numfoor-rain-forests","name":"Biak-Numfoor rain forests","parent":"australasia-tropical-moist","colour":"#26453b","properties":{"terrain":"jungle"}}
+{"slug":"buru-rain-forests","name":"Buru rain forests","parent":"australasia-tropical-moist","colour":"#2d3e1d","properties":{"terrain":"jungle"}}
+{"slug":"central-range-papuan-montane-rain-forests","name":"Central Range Papuan montane rain forests","parent":"australasia-tropical-moist","colour":"#263514","properties":{"terrain":"jungle"}}
+{"slug":"halmahera-rain-forests","name":"Halmahera rain forests","parent":"australasia-tropical-moist","colour":"#263b20","properties":{"terrain":"jungle"}}
+{"slug":"huon-peninsula-montane-rain-forests","name":"Huon Peninsula montane rain forests","parent":"australasia-tropical-moist","colour":"#283817","properties":{"terrain":"jungle"}}
+{"slug":"lord-howe-island-subtropical-forests","name":"Lord Howe Island subtropical forests","parent":"australasia-tropical-moist","colour":"#3c6492","properties":{"terrain":"jungle"}}
+{"slug":"louisiade-archipelago-rain-forests","name":"Louisiade Archipelago rain forests","parent":"australasia-tropical-moist","colour":"#0f3f52","properties":{"terrain":"jungle"}}
+{"slug":"new-britain-new-ireland-lowland-rain-forests","name":"New Britain-New Ireland lowland rain forests","parent":"australasia-tropical-moist","colour":"#2a4120","properties":{"terrain":"jungle"}}
+{"slug":"new-britain-new-ireland-montane-rain-forests","name":"New Britain-New Ireland montane rain forests","parent":"australasia-tropical-moist","colour":"#253c19","properties":{"terrain":"jungle"}}
+{"slug":"new-caledonia-rain-forests","name":"New Caledonia rain forests","parent":"australasia-tropical-moist","colour":"#313d21","properties":{"terrain":"jungle"}}
+{"slug":"norfolk-island-subtropical-forests","name":"Norfolk Island subtropical forests","parent":"australasia-tropical-moist","colour":"#24588d","properties":{"terrain":"jungle"}}
+{"slug":"northern-new-guinea-lowland-rain-and-freshwater-swamp-forests","name":"Northern New Guinea lowland rain and freshwater swamp forests","parent":"australasia-tropical-moist","colour":"#2c4119","properties":{"terrain":"jungle"}}
+{"slug":"northern-new-guinea-montane-rain-forests","name":"Northern New Guinea montane rain forests","parent":"australasia-tropical-moist","colour":"#283d17","properties":{"terrain":"jungle"}}
+{"slug":"queensland-tropical-rain-forests","name":"Queensland tropical rain forests","parent":"australasia-tropical-moist","colour":"#414629","properties":{"terrain":"jungle"}}
+{"slug":"seram-rain-forests","name":"Seram rain forests","parent":"australasia-tropical-moist","colour":"#273e1b","properties":{"terrain":"jungle"}}
+{"slug":"solomon-islands-rain-forests","name":"Solomon Islands rain forests","parent":"australasia-tropical-moist","colour":"#294225","properties":{"terrain":"jungle"}}
+{"slug":"southeast-papuan-rain-forests","name":"Southeast Papuan rain forests","parent":"australasia-tropical-moist","colour":"#2a3b1a","properties":{"terrain":"jungle"}}
+{"slug":"southern-new-guinea-freshwater-swamp-forests","name":"Southern New Guinea freshwater swamp forests","parent":"australasia-tropical-moist","colour":"#30421a","properties":{"terrain":"jungle"}}
+{"slug":"southern-new-guinea-lowland-rain-forests","name":"Southern New Guinea lowland rain forests","parent":"australasia-tropical-moist","colour":"#293d16","properties":{"terrain":"jungle"}}
+{"slug":"sulawesi-lowland-rain-forests","name":"Sulawesi lowland rain forests","parent":"australasia-tropical-moist","colour":"#324625","properties":{"terrain":"jungle"}}
+{"slug":"sulawesi-montane-rain-forests","name":"Sulawesi montane rain forests","parent":"australasia-tropical-moist","colour":"#2a3c18","properties":{"terrain":"jungle"}}
+{"slug":"trobriand-islands-rain-forests","name":"Trobriand Islands rain forests","parent":"australasia-tropical-moist","colour":"#20434a","properties":{"terrain":"jungle"}}
+{"slug":"vanuatu-rain-forests","name":"Vanuatu rain forests","parent":"australasia-tropical-moist","colour":"#2e4829","properties":{"terrain":"jungle"}}
+{"slug":"vogelkop-montane-rain-forests","name":"Vogelkop montane rain forests","parent":"australasia-tropical-moist","colour":"#243416","properties":{"terrain":"jungle"}}
+{"slug":"vogelkop-aru-lowland-rain-forests","name":"Vogelkop-Aru lowland rain forests","parent":"australasia-tropical-moist","colour":"#283d19","properties":{"terrain":"jungle"}}
+{"slug":"yapen-rain-forests","name":"Yapen rain forests","parent":"australasia-tropical-moist","colour":"#1c3f3c","properties":{"terrain":"jungle"}}
+{"slug":"australasia-tropical-dry","name":"Australasia tropical dry forests","parent":"australasia","colour":"#404a31"}
+{"slug":"lesser-sundas-deciduous-forests","name":"Lesser Sundas deciduous forests","parent":"australasia-tropical-dry","colour":"#3c4730","properties":{"terrain":"dryforest"}}
+{"slug":"new-caledonia-dry-forests","name":"New Caledonia dry forests","parent":"australasia-tropical-dry","colour":"#3d4d39","properties":{"terrain":"dryforest"}}
+{"slug":"sumba-deciduous-forests","name":"Sumba deciduous forests","parent":"australasia-tropical-dry","colour":"#4c523b","properties":{"terrain":"dryforest"}}
+{"slug":"timor-and-wetar-deciduous-forests","name":"Timor and Wetar deciduous forests","parent":"australasia-tropical-dry","colour":"#424b2f","properties":{"terrain":"dryforest"}}
+{"slug":"australasia-temperate-broadleaf","name":"Australasia temperate broadleaf forests","parent":"australasia","colour":"#44482a"}
+{"slug":"chatham-island-temperate-forests","name":"Chatham Island temperate forests","parent":"australasia-temperate-broadleaf","colour":"#1b4751","properties":{"terrain":"broadleaf"}}
+{"slug":"eastern-australian-temperate-forests","name":"Eastern Australian temperate forests","parent":"australasia-temperate-broadleaf","colour":"#4b462b","properties":{"terrain":"broadleaf"}}
+{"slug":"fiordland-temperate-forests","name":"Fiordland temperate forests","parent":"australasia-temperate-broadleaf","colour":"#717773","properties":{"terrain":"broadleaf"}}
+{"slug":"nelson-coast-temperate-forests","name":"Nelson Coast temperate forests","parent":"australasia-temperate-broadleaf","colour":"#28351e","properties":{"terrain":"broadleaf"}}
+{"slug":"new-zealand-north-island-temperate-forests","name":"New Zealand North Island temperate forests","parent":"australasia-temperate-broadleaf","colour":"#32421f","properties":{"terrain":"broadleaf"}}
+{"slug":"new-zealand-south-island-temperate-forests","name":"New Zealand South Island temperate forests","parent":"australasia-temperate-broadleaf","colour":"#3c4e29","properties":{"terrain":"broadleaf"}}
+{"slug":"northland-temperate-kauri-forests","name":"Northland temperate kauri forests","parent":"australasia-temperate-broadleaf","colour":"#314920","properties":{"terrain":"broadleaf"}}
+{"slug":"rakiura-island-temperate-forests","name":"Rakiura Island temperate forests","parent":"australasia-temperate-broadleaf","colour":"#223938","properties":{"terrain":"broadleaf"}}
+{"slug":"richmond-temperate-forests","name":"Richmond temperate forests","parent":"australasia-temperate-broadleaf","colour":"#323c21","properties":{"terrain":"broadleaf"}}
+{"slug":"southeast-australia-temperate-forests","name":"Southeast Australia temperate forests","parent":"australasia-temperate-broadleaf","colour":"#4d512e","properties":{"terrain":"broadleaf"}}
+{"slug":"tasmanian-central-highland-forests","name":"Tasmanian Central Highland forests","parent":"australasia-temperate-broadleaf","colour":"#494f38","properties":{"terrain":"broadleaf"}}
+{"slug":"tasmanian-temperate-forests","name":"Tasmanian temperate forests","parent":"australasia-temperate-broadleaf","colour":"#354024","properties":{"terrain":"broadleaf"}}
+{"slug":"tasmanian-temperate-rain-forests","name":"Tasmanian temperate rain forests","parent":"australasia-temperate-broadleaf","colour":"#263118","properties":{"terrain":"broadleaf"}}
+{"slug":"westland-temperate-forests","name":"Westland temperate forests","parent":"australasia-temperate-broadleaf","colour":"#4c5649","properties":{"terrain":"broadleaf"}}
+{"slug":"australasia-savanna","name":"Australasia tropical grasslands and savannas","parent":"australasia","colour":"#786747"}
+{"slug":"arnhem-land-tropical-savanna","name":"Arnhem Land tropical savanna","parent":"australasia-savanna","colour":"#5d563c","properties":{"terrain":"savanna"}}
+{"slug":"brigalow-tropical-savanna","name":"Brigalow tropical savanna","parent":"australasia-savanna","colour":"#6c5e41","properties":{"terrain":"savanna"}}
+{"slug":"cape-york-peninsula-tropical-savanna","name":"Cape York Peninsula tropical savanna","parent":"australasia-savanna","colour":"#585135","properties":{"terrain":"savanna"}}
+{"slug":"carpentaria-tropical-savanna","name":"Carpentaria tropical savanna","parent":"australasia-savanna","colour":"#7e6b49","properties":{"terrain":"savanna"}}
+{"slug":"einasleigh-upland-savanna","name":"Einasleigh upland savanna","parent":"australasia-savanna","colour":"#6f5e41","properties":{"terrain":"savanna"}}
+{"slug":"kimberly-tropical-savanna","name":"Kimberly tropical savanna","parent":"australasia-savanna","colour":"#746446","properties":{"terrain":"savanna"}}
+{"slug":"mitchell-grass-downs","name":"Mitchell Grass Downs","parent":"australasia-savanna","colour":"#977d57","properties":{"terrain":"savanna"}}
+{"slug":"trans-fly-savanna-and-grasslands","name":"Trans Fly savanna and grasslands","parent":"australasia-savanna","colour":"#364420","properties":{"terrain":"savanna"}}
+{"slug":"victoria-plains-tropical-savanna","name":"Victoria Plains tropical savanna","parent":"australasia-savanna","colour":"#7a6644","properties":{"terrain":"savanna"}}
+{"slug":"australasia-grassland","name":"Australasia temperate grasslands","parent":"australasia","colour":"#756242"}
+{"slug":"canterbury-otago-tussock-grasslands","name":"Canterbury-Otago tussock grasslands","parent":"australasia-grassland","colour":"#545738","properties":{"terrain":"grassland"}}
+{"slug":"eastern-australia-mulga-shrublands","name":"Eastern Australia mulga shrublands","parent":"australasia-grassland","colour":"#856646","properties":{"terrain":"grassland"}}
+{"slug":"southeast-australia-temperate-savanna","name":"Southeast Australia temperate savanna","parent":"australasia-grassland","colour":"#6d6040","properties":{"terrain":"grassland"}}
+{"slug":"australasia-montane","name":"Australasia montane grasslands","parent":"australasia","colour":"#636658"}
+{"slug":"australian-alps-montane-grasslands","name":"Australian Alps montane grasslands","parent":"australasia-montane","colour":"#4f4f3f","properties":{"terrain":"highland"}}
+{"slug":"new-zealand-south-island-montane-grasslands","name":"New Zealand South Island montane grasslands","parent":"australasia-montane","colour":"#7d7f75","properties":{"terrain":"highland"}}
+{"slug":"papuan-central-range-sub-alpine-grasslands","name":"Papuan Central Range sub-alpine grasslands","parent":"australasia-montane","colour":"#292f17","properties":{"terrain":"highland"}}
+{"slug":"australasia-tundra","name":"Australasia tundra","parent":"australasia","colour":"#264a53"}
+{"slug":"antipodes-subantarctic-islands-tundra","name":"Antipodes Subantarctic Islands tundra","parent":"australasia-tundra","colour":"#264a53","properties":{"terrain":"tundra"}}
+{"slug":"australasia-mediterranean","name":"Australasia mediterranean forests and scrub","parent":"australasia","colour":"#645a3a"}
+{"slug":"coolgardie-woodlands","name":"Coolgardie woodlands","parent":"australasia-mediterranean","colour":"#5f4e34","properties":{"terrain":"scrub"}}
+{"slug":"esperance-mallee","name":"Esperance mallee","parent":"australasia-mediterranean","colour":"#5a5739","properties":{"terrain":"scrub"}}
+{"slug":"eyre-and-york-mallee","name":"Eyre and York mallee","parent":"australasia-mediterranean","colour":"#666145","properties":{"terrain":"scrub"}}
+{"slug":"flinders-lofty-montane-woodlands","name":"Flinders-Lofty montane woodlands","parent":"australasia-mediterranean","colour":"#7d6745","properties":{"terrain":"scrub"}}
+{"slug":"hampton-mallee-and-woodlands","name":"Hampton mallee and woodlands","parent":"australasia-mediterranean","colour":"#655a47","properties":{"terrain":"scrub"}}
+{"slug":"jarrah-karri-forest-and-shrublands","name":"Jarrah-Karri forest and shrublands","parent":"australasia-mediterranean","colour":"#28341c","properties":{"terrain":"scrub"}}
+{"slug":"murray-darling-woodlands-and-mallee","name":"Murray-Darling woodlands and mallee","parent":"australasia-mediterranean","colour":"#715e3e","properties":{"terrain":"scrub"}}
+{"slug":"naracoorte-woodlands","name":"Naracoorte woodlands","parent":"australasia-mediterranean","colour":"#44542b","properties":{"terrain":"scrub"}}
+{"slug":"southwest-australia-savanna","name":"Southwest Australia savanna","parent":"australasia-mediterranean","colour":"#6b623d","properties":{"terrain":"scrub"}}
+{"slug":"southwest-australia-woodlands","name":"Southwest Australia woodlands","parent":"australasia-mediterranean","colour":"#3f4a27","properties":{"terrain":"scrub"}}
+{"slug":"australasia-desert","name":"Australasia deserts","parent":"australasia","colour":"#8c6948"}
+{"slug":"carnarvon-xeric-shrublands","name":"Carnarvon xeric shrublands","parent":"australasia-desert","colour":"#896649","properties":{"terrain":"desert"}}
+{"slug":"central-ranges-xeric-scrub","name":"Central Ranges xeric scrub","parent":"australasia-desert","colour":"#825f40","properties":{"terrain":"desert"}}
+{"slug":"gibson-desert","name":"Gibson desert","parent":"australasia-desert","colour":"#856142","properties":{"terrain":"desert"}}
+{"slug":"great-sandy-tanami-desert","name":"Great Sandy-Tanami desert","parent":"australasia-desert","colour":"#8f6b48","properties":{"terrain":"desert"}}
+{"slug":"great-victoria-desert","name":"Great Victoria desert","parent":"australasia-desert","colour":"#835d3e","properties":{"terrain":"desert"}}
+{"slug":"nullarbor-plains-xeric-shrublands","name":"Nullarbor Plains xeric shrublands","parent":"australasia-desert","colour":"#806646","properties":{"terrain":"desert"}}
+{"slug":"pilbara-shrublands","name":"Pilbara shrublands","parent":"australasia-desert","colour":"#826545","properties":{"terrain":"desert"}}
+{"slug":"simpson-desert","name":"Simpson desert","parent":"australasia-desert","colour":"#a7835e","properties":{"terrain":"desert"}}
+{"slug":"tirari-sturt-stony-desert","name":"Tirari-Sturt stony desert","parent":"australasia-desert","colour":"#957350","properties":{"terrain":"desert"}}
+{"slug":"western-australian-mulga-shrublands","name":"Western Australian Mulga shrublands","parent":"australasia-desert","colour":"#845f40","properties":{"terrain":"desert"}}
+{"slug":"australasia-mangrove","name":"Australasia mangroves","parent":"australasia","colour":"#30441f"}
+{"slug":"new-guinea-mangroves","name":"New Guinea mangroves","parent":"australasia-mangrove","colour":"#30441f","properties":{"terrain":"mangrove"}}
+{"slug":"indomalayan","name":"Indomalayan","colour":"#58613a"}
+{"slug":"indomalayan-tropical-moist","name":"Indomalayan tropical moist forests","parent":"indomalayan","colour":"#47552d"}
+{"slug":"andaman-islands-rain-forests","name":"Andaman Islands rain forests","parent":"indomalayan-tropical-moist","colour":"#274630","properties":{"terrain":"jungle"}}
+{"slug":"borneo-lowland-rain-forests","name":"Borneo lowland rain forests","parent":"indomalayan-tropical-moist","colour":"#2e421a","properties":{"terrain":"jungle"}}
+{"slug":"borneo-montane-rain-forests","name":"Borneo montane rain forests","parent":"indomalayan-tropical-moist","colour":"#263815","properties":{"terrain":"jungle"}}
+{"slug":"borneo-peat-swamp-forests","name":"Borneo peat swamp forests","parent":"indomalayan-tropical-moist","colour":"#31441b","properties":{"terrain":"jungle"}}
+{"slug":"brahmaputra-valley-semi-evergreen-forests","name":"Brahmaputra Valley semi-evergreen forests","parent":"indomalayan-tropical-moist","colour":"#4d5e31","properties":{"terrain":"jungle"}}
+{"slug":"cardamom-mountains-rain-forests","name":"Cardamom Mountains rain forests","parent":"indomalayan-tropical-moist","colour":"#3d4e25","properties":{"terrain":"jungle"}}
+{"slug":"chao-phraya-freshwater-swamp-forests","name":"Chao Phraya freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#5e663c","properties":{"terrain":"jungle"}}
+{"slug":"chao-phraya-lowland-moist-deciduous-forests","name":"Chao Phraya lowland moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#57623d","properties":{"terrain":"jungle"}}
+{"slug":"chin-hills-arakan-yoma-montane-forests","name":"Chin Hills-Arakan Yoma montane forests","parent":"indomalayan-tropical-moist","colour":"#3b4d24","properties":{"terrain":"jungle"}}
+{"slug":"christmas-and-cocos-islands-tropical-forests","name":"Christmas and Cocos Islands tropical forests","parent":"indomalayan-tropical-moist","colour":"#35516e","properties":{"terrain":"jungle"}}
+{"slug":"east-deccan-moist-deciduous-forests","name":"East Deccan moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#6b6c45","properties":{"terrain":"jungle"}}
+{"slug":"eastern-java-bali-montane-rain-forests","name":"Eastern Java-Bali montane rain forests","parent":"indomalayan-tropical-moist","colour":"#3d4725","properties":{"terrain":"jungle"}}
+{"slug":"eastern-java-bali-rain-forests","name":"Eastern Java-Bali rain forests","parent":"indomalayan-tropical-moist","colour":"#515839","properties":{"terrain":"jungle"}}
+{"slug":"greater-negros-panay-rain-forests","name":"Greater Negros-Panay rain forests","parent":"indomalayan-tropical-moist","colour":"#405733","properties":{"terrain":"jungle"}}
+{"slug":"hainan-island-monsoon-rain-forests","name":"Hainan Island monsoon rain forests","parent":"indomalayan-tropical-moist","colour":"#415525","properties":{"terrain":"jungle"}}
+{"slug":"himalayan-subtropical-broadleaf-forests","name":"Himalayan subtropical broadleaf forests","parent":"indomalayan-tropical-moist","colour":"#4e5a30","properties":{"terrain":"jungle"}}
+{"slug":"irrawaddy-freshwater-swamp-forests","name":"Irrawaddy freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#656940","properties":{"terrain":"jungle"}}
+{"slug":"irrawaddy-moist-deciduous-forests","name":"Irrawaddy moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#5e663d","properties":{"terrain":"jungle"}}
+{"slug":"jian-nan-subtropical-evergreen-forests","name":"Jian Nan subtropical evergreen forests","parent":"indomalayan-tropical-moist","colour":"#405326","properties":{"terrain":"jungle"}}
+{"slug":"kayah-karen-montane-rain-forests","name":"Kayah-Karen montane rain forests","parent":"indomalayan-tropical-moist","colour":"#3b4d22","properties":{"terrain":"jungle"}}
+{"slug":"lower-gangetic-plains-moist-deciduous-forests","name":"Lower Gangetic Plains moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#646b42","properties":{"terrain":"jungle"}}
+{"slug":"luang-prabang-montane-rain-forests","name":"Luang Prabang montane rain forests","parent":"indomalayan-tropical-moist","colour":"#3b5022","properties":{"terrain":"jungle"}}
+{"slug":"luzon-montane-rain-forests","name":"Luzon montane rain forests","parent":"indomalayan-tropical-moist","colour":"#2f4519","properties":{"terrain":"jungle"}}
+{"slug":"luzon-rain-forests","name":"Luzon rain forests","parent":"indomalayan-tropical-moist","colour":"#3d5329","properties":{"terrain":"jungle"}}
+{"slug":"malabar-coast-moist-forests","name":"Malabar Coast moist forests","parent":"indomalayan-tropical-moist","colour":"#4a5535","properties":{"terrain":"jungle"}}
+{"slug":"maldives-lakshadweep-chagos-archipelago-tropical-moist-forests","name":"Maldives-Lakshadweep-Chagos Archipelago tropical moist forests","parent":"indomalayan-tropical-moist","colour":"#325672","properties":{"terrain":"jungle"}}
+{"slug":"meghalaya-subtropical-forests","name":"Meghalaya subtropical forests","parent":"indomalayan-tropical-moist","colour":"#415828","properties":{"terrain":"jungle"}}
+{"slug":"mentawai-islands-rain-forests","name":"Mentawai Islands rain forests","parent":"indomalayan-tropical-moist","colour":"#253f23","properties":{"terrain":"jungle"}}
+{"slug":"mindanao-montane-rain-forests","name":"Mindanao montane rain forests","parent":"indomalayan-tropical-moist","colour":"#31481c","properties":{"terrain":"jungle"}}
+{"slug":"mindanao-eastern-visayas-rain-forests","name":"Mindanao-Eastern Visayas rain forests","parent":"indomalayan-tropical-moist","colour":"#375026","properties":{"terrain":"jungle"}}
+{"slug":"mindoro-rain-forests","name":"Mindoro rain forests","parent":"indomalayan-tropical-moist","colour":"#365128","properties":{"terrain":"jungle"}}
+{"slug":"mizoram-manipur-kachin-rain-forests","name":"Mizoram-Manipur-Kachin rain forests","parent":"indomalayan-tropical-moist","colour":"#3c5223","properties":{"terrain":"jungle"}}
+{"slug":"myanmar-coastal-rain-forests","name":"Myanmar coastal rain forests","parent":"indomalayan-tropical-moist","colour":"#515d35","properties":{"terrain":"jungle"}}
+{"slug":"nansei-islands-subtropical-evergreen-forests","name":"Nansei Islands subtropical evergreen forests","parent":"indomalayan-tropical-moist","colour":"#2b555f","properties":{"terrain":"jungle"}}
+{"slug":"nicobar-islands-rain-forests","name":"Nicobar Islands rain forests","parent":"indomalayan-tropical-moist","colour":"#305973","properties":{"terrain":"jungle"}}
+{"slug":"north-western-ghats-moist-deciduous-forests","name":"North Western Ghats moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#62643d","properties":{"terrain":"jungle"}}
+{"slug":"north-western-ghats-montane-rain-forests","name":"North Western Ghats montane rain forests","parent":"indomalayan-tropical-moist","colour":"#4b542d","properties":{"terrain":"jungle"}}
+{"slug":"northern-annamites-rain-forests","name":"Northern Annamites rain forests","parent":"indomalayan-tropical-moist","colour":"#374b20","properties":{"terrain":"jungle"}}
+{"slug":"northern-indochina-subtropical-forests","name":"Northern Indochina subtropical forests","parent":"indomalayan-tropical-moist","colour":"#3d4d23","properties":{"terrain":"jungle"}}
+{"slug":"northern-khorat-plateau-moist-deciduous-forests","name":"Northern Khorat Plateau moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#566134","properties":{"terrain":"jungle"}}
+{"slug":"northern-thailand-laos-moist-deciduous-forests","name":"Northern Thailand-Laos moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#3c5122","properties":{"terrain":"jungle"}}
+{"slug":"northern-triangle-subtropical-forests","name":"Northern Triangle subtropical forests","parent":"indomalayan-tropical-moist","colour":"#32441d","properties":{"terrain":"jungle"}}
+{"slug":"northern-vietnam-lowland-rain-forests","name":"Northern Vietnam lowland rain forests","parent":"indomalayan-tropical-moist","colour":"#505f39","properties":{"terrain":"jungle"}}
+{"slug":"orissa-semi-evergreen-forests","name":"Orissa semi-evergreen forests","parent":"indomalayan-tropical-moist","colour":"#6d7049","properties":{"terrain":"jungle"}}
+{"slug":"palawan-rain-forests","name":"Palawan rain forests","parent":"indomalayan-tropical-moist","colour":"#2d482d","properties":{"terrain":"jungle"}}
+{"slug":"peninsular-malaysian-montane-rain-forests","name":"Peninsular Malaysian montane rain forests","parent":"indomalayan-tropical-moist","colour":"#2b3c17","properties":{"terrain":"jungle"}}
+{"slug":"peninsular-malaysian-peat-swamp-forests","name":"Peninsular Malaysian peat swamp forests","parent":"indomalayan-tropical-moist","colour":"#32461f","properties":{"terrain":"jungle"}}
+{"slug":"peninsular-malaysian-rain-forests","name":"Peninsular Malaysian rain forests","parent":"indomalayan-tropical-moist","colour":"#384923","properties":{"terrain":"jungle"}}
+{"slug":"red-river-freshwater-swamp-forests","name":"Red River freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#656840","properties":{"terrain":"jungle"}}
+{"slug":"south-china-sea-islands","name":"South China Sea Islands","parent":"indomalayan-tropical-moist","colour":"#48628b","properties":{"terrain":"jungle"}}
+{"slug":"south-china-vietnam-subtropical-evergreen-forests","name":"South China-Vietnam subtropical evergreen forests","parent":"indomalayan-tropical-moist","colour":"#4c5b30","properties":{"terrain":"jungle"}}
+{"slug":"south-taiwan-monsoon-rain-forests","name":"South Taiwan monsoon rain forests","parent":"indomalayan-tropical-moist","colour":"#41542f","properties":{"terrain":"jungle"}}
+{"slug":"south-western-ghats-moist-deciduous-forests","name":"South Western Ghats moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#515634","properties":{"terrain":"jungle"}}
+{"slug":"south-western-ghats-montane-rain-forests","name":"South Western Ghats montane rain forests","parent":"indomalayan-tropical-moist","colour":"#394822","properties":{"terrain":"jungle"}}
+{"slug":"southern-annamites-montane-rain-forests","name":"Southern Annamites montane rain forests","parent":"indomalayan-tropical-moist","colour":"#35481e","properties":{"terrain":"jungle"}}
+{"slug":"southwest-borneo-freshwater-swamp-forests","name":"Southwest Borneo freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#35461f","properties":{"terrain":"jungle"}}
+{"slug":"sri-lanka-lowland-rain-forests","name":"Sri Lanka lowland rain forests","parent":"indomalayan-tropical-moist","colour":"#384a22","properties":{"terrain":"jungle"}}
+{"slug":"sri-lanka-montane-rain-forests","name":"Sri Lanka montane rain forests","parent":"indomalayan-tropical-moist","colour":"#3d4622","properties":{"terrain":"jungle"}}
+{"slug":"sulu-archipelago-rain-forests","name":"Sulu Archipelago rain forests","parent":"indomalayan-tropical-moist","colour":"#255263","properties":{"terrain":"jungle"}}
+{"slug":"sumatran-freshwater-swamp-forests","name":"Sumatran freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#3e4d26","properties":{"terrain":"jungle"}}
+{"slug":"sumatran-lowland-rain-forests","name":"Sumatran lowland rain forests","parent":"indomalayan-tropical-moist","colour":"#384922","properties":{"terrain":"jungle"}}
+{"slug":"sumatran-montane-rain-forests","name":"Sumatran montane rain forests","parent":"indomalayan-tropical-moist","colour":"#2e3e1b","properties":{"terrain":"jungle"}}
+{"slug":"sumatran-peat-swamp-forests","name":"Sumatran peat swamp forests","parent":"indomalayan-tropical-moist","colour":"#35471e","properties":{"terrain":"jungle"}}
+{"slug":"sundaland-heath-forests","name":"Sundaland heath forests","parent":"indomalayan-tropical-moist","colour":"#31451e","properties":{"terrain":"jungle"}}
+{"slug":"sundarbans-freshwater-swamp-forests","name":"Sundarbans freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#5a623b","properties":{"terrain":"jungle"}}
+{"slug":"taiwan-subtropical-evergreen-forests","name":"Taiwan subtropical evergreen forests","parent":"indomalayan-tropical-moist","colour":"#475632","properties":{"terrain":"jungle"}}
+{"slug":"tenasserim-south-thailand-semi-evergreen-rain-forests","name":"Tenasserim-South Thailand semi-evergreen rain forests","parent":"indomalayan-tropical-moist","colour":"#394c23","properties":{"terrain":"jungle"}}
+{"slug":"tonle-sap-freshwater-swamp-forests","name":"Tonle Sap freshwater swamp forests","parent":"indomalayan-tropical-moist","colour":"#585e32","properties":{"terrain":"jungle"}}
+{"slug":"tonle-sap-mekong-peat-swamp-forests","name":"Tonle Sap-Mekong peat swamp forests","parent":"indomalayan-tropical-moist","colour":"#62643e","properties":{"terrain":"jungle"}}
+{"slug":"upper-gangetic-plains-moist-deciduous-forests","name":"Upper Gangetic Plains moist deciduous forests","parent":"indomalayan-tropical-moist","colour":"#898663","properties":{"terrain":"jungle"}}
+{"slug":"western-java-montane-rain-forests","name":"Western Java montane rain forests","parent":"indomalayan-tropical-moist","colour":"#3d4925","properties":{"terrain":"jungle"}}
+{"slug":"western-java-rain-forests","name":"Western Java rain forests","parent":"indomalayan-tropical-moist","colour":"#4a5435","properties":{"terrain":"jungle"}}
+{"slug":"indomalayan-tropical-dry","name":"Indomalayan tropical dry forests","parent":"indomalayan","colour":"#6e6e48"}
+{"slug":"central-deccan-plateau-dry-deciduous-forests","name":"Central Deccan Plateau dry deciduous forests","parent":"indomalayan-tropical-dry","colour":"#746f4b","properties":{"terrain":"dryforest"}}
+{"slug":"central-indochina-dry-forests","name":"Central Indochina dry forests","parent":"indomalayan-tropical-dry","colour":"#576238","properties":{"terrain":"dryforest"}}
+{"slug":"chhota-nagpur-dry-deciduous-forests","name":"Chhota-Nagpur dry deciduous forests","parent":"indomalayan-tropical-dry","colour":"#797751","properties":{"terrain":"dryforest"}}
+{"slug":"east-deccan-dry-evergreen-forests","name":"East Deccan dry-evergreen forests","parent":"indomalayan-tropical-dry","colour":"#7b7759","properties":{"terrain":"dryforest"}}
+{"slug":"irrawaddy-dry-forests","name":"Irrawaddy dry forests","parent":"indomalayan-tropical-dry","colour":"#7f7b55","properties":{"terrain":"dryforest"}}
+{"slug":"khathiar-gir-dry-deciduous-forests","name":"Khathiar-Gir dry deciduous forests","parent":"indomalayan-tropical-dry","colour":"#897f5e","properties":{"terrain":"dryforest"}}
+{"slug":"narmada-valley-dry-deciduous-forests","name":"Narmada Valley dry deciduous forests","parent":"indomalayan-tropical-dry","colour":"#78714d","properties":{"terrain":"dryforest"}}
+{"slug":"north-deccan-dry-deciduous-forests","name":"North Deccan dry deciduous forests","parent":"indomalayan-tropical-dry","colour":"#707149","properties":{"terrain":"dryforest"}}
+{"slug":"south-deccan-plateau-dry-deciduous-forests","name":"South Deccan Plateau dry deciduous forests","parent":"indomalayan-tropical-dry","colour":"#736b4a","properties":{"terrain":"dryforest"}}
+{"slug":"southeast-indochina-dry-evergreen-forests","name":"Southeast Indochina dry evergreen forests","parent":"indomalayan-tropical-dry","colour":"#435328","properties":{"terrain":"dryforest"}}
+{"slug":"southern-vietnam-lowland-dry-forests","name":"Southern Vietnam lowland dry forests","parent":"indomalayan-tropical-dry","colour":"#4b5c38","properties":{"terrain":"dryforest"}}
+{"slug":"sri-lanka-dry-zone-dry-evergreen-forests","name":"Sri Lanka dry-zone dry evergreen forests","parent":"indomalayan-tropical-dry","colour":"#535a35","properties":{"terrain":"dryforest"}}
+{"slug":"indomalayan-tropical-conifer","name":"Indomalayan tropical conifer forests","parent":"indomalayan","colour":"#435028"}
+{"slug":"himalayan-subtropical-pine-forests","name":"Himalayan subtropical pine forests","parent":"indomalayan-tropical-conifer","colour":"#47532b","properties":{"terrain":"conifer"}}
+{"slug":"luzon-tropical-pine-forests","name":"Luzon tropical pine forests","parent":"indomalayan-tropical-conifer","colour":"#2f4219","properties":{"terrain":"conifer"}}
+{"slug":"northeast-india-myanmar-pine-forests","name":"Northeast India-Myanmar pine forests","parent":"indomalayan-tropical-conifer","colour":"#344821","properties":{"terrain":"conifer"}}
+{"slug":"sumatran-tropical-pine-forests","name":"Sumatran tropical pine forests","parent":"indomalayan-tropical-conifer","colour":"#2d3b18","properties":{"terrain":"conifer"}}
+{"slug":"indomalayan-temperate-broadleaf","name":"Indomalayan temperate broadleaf forests","parent":"indomalayan","colour":"#394624"}
+{"slug":"eastern-himalayan-broadleaf-forests","name":"Eastern Himalayan broadleaf forests","parent":"indomalayan-temperate-broadleaf","colour":"#33421f","properties":{"terrain":"broadleaf"}}
+{"slug":"northern-triangle-temperate-forests","name":"Northern Triangle temperate forests","parent":"indomalayan-temperate-broadleaf","colour":"#2e3e1c","properties":{"terrain":"broadleaf"}}
+{"slug":"western-himalayan-broadleaf-forests","name":"Western Himalayan broadleaf forests","parent":"indomalayan-temperate-broadleaf","colour":"#46502e","properties":{"terrain":"broadleaf"}}
+{"slug":"indomalayan-temperate-conifer","name":"Indomalayan temperate conifer forests","parent":"indomalayan","colour":"#4f5439"}
+{"slug":"eastern-himalayan-subalpine-conifer-forests","name":"Eastern Himalayan subalpine conifer forests","parent":"indomalayan-temperate-conifer","colour":"#414933","properties":{"terrain":"conifer"}}
+{"slug":"western-himalayan-subalpine-conifer-forests","name":"Western Himalayan subalpine conifer forests","parent":"indomalayan-temperate-conifer","colour":"#595c3d","properties":{"terrain":"conifer"}}
+{"slug":"indomalayan-savanna","name":"Indomalayan tropical grasslands and savannas","parent":"indomalayan","colour":"#5c683d"}
+{"slug":"terai-duar-savanna-and-grasslands","name":"Terai-Duar savanna and grasslands","parent":"indomalayan-savanna","colour":"#5c683d","properties":{"terrain":"savanna"}}
+{"slug":"indomalayan-flooded-grassland","name":"Indomalayan flooded grasslands","parent":"indomalayan","colour":"#a39a7f"}
+{"slug":"rann-of-kutch-seasonal-salt-marsh","name":"Rann of Kutch seasonal salt marsh","parent":"indomalayan-flooded-grassland","colour":"#a39a7f","properties":{"terrain":"marsh"}}
+{"slug":"indomalayan-montane","name":"Indomalayan montane grasslands","parent":"indomalayan","colour":"#2e4017"}
+{"slug":"kinabalu-montane-alpine-meadows","name":"Kinabalu montane alpine meadows","parent":"indomalayan-montane","colour":"#2e4017","properties":{"terrain":"highland"}}
+{"slug":"indomalayan-desert","name":"Indomalayan deserts","parent":"indomalayan","colour":"#958b6d"}
+{"slug":"aravalli-west-thorn-scrub-forests","name":"Aravalli west thorn scrub forests","parent":"indomalayan-desert","colour":"#968f6f","properties":{"terrain":"desert"}}
+{"slug":"deccan-thorn-scrub-forests","name":"Deccan thorn scrub forests","parent":"indomalayan-desert","colour":"#7c7151","properties":{"terrain":"desert"}}
+{"slug":"godavari-krishna-mangroves","name":"Godavari-Krishna mangroves","parent":"indomalayan-desert","colour":"#6c725a","properties":{"terrain":"desert"}}
+{"slug":"indus-valley-desert","name":"Indus Valley desert","parent":"indomalayan-desert","colour":"#aea890","properties":{"terrain":"desert"}}
+{"slug":"thar-desert","name":"Thar desert","parent":"indomalayan-desert","colour":"#b7a98e","properties":{"terrain":"desert"}}
+{"slug":"indomalayan-mangrove","name":"Indomalayan mangroves","parent":"indomalayan","colour":"#4d5937"}
+{"slug":"indochina-mangroves","name":"Indochina mangroves","parent":"indomalayan-mangrove","colour":"#565f3b","properties":{"terrain":"mangrove"}}
+{"slug":"indus-river-delta-arabian-sea-mangroves","name":"Indus River Delta-Arabian Sea mangroves","parent":"indomalayan-mangrove","colour":"#858265","properties":{"terrain":"mangrove"}}
+{"slug":"myanmar-coast-mangroves","name":"Myanmar Coast mangroves","parent":"indomalayan-mangrove","colour":"#54603b","properties":{"terrain":"mangrove"}}
+{"slug":"sunda-shelf-mangroves","name":"Sunda Shelf mangroves","parent":"indomalayan-mangrove","colour":"#374929","properties":{"terrain":"mangrove"}}
+{"slug":"sundarbans-mangroves","name":"Sundarbans mangroves","parent":"indomalayan-mangrove","colour":"#535e39","properties":{"terrain":"mangrove"}}
+{"slug":"nearctic","name":"Nearctic","colour":"#5d6345"}
+{"slug":"nearctic-tropical-dry","name":"Nearctic tropical dry forests","parent":"nearctic","colour":"#766e4e"}
+{"slug":"sonoran-sinaloan-subtropical-dry-forest","name":"Sonoran-Sinaloan subtropical dry forest","parent":"nearctic-tropical-dry","colour":"#766e4e","properties":{"terrain":"dryforest"}}
+{"slug":"nearctic-tropical-conifer","name":"Nearctic tropical conifer forests","parent":"nearctic","colour":"#5e5b3b"}
+{"slug":"bermuda-subtropical-conifer-forests","name":"Bermuda subtropical conifer forests","parent":"nearctic-tropical-conifer","colour":"#475f7f","properties":{"terrain":"conifer"}}
+{"slug":"sierra-madre-occidental-pine-oak-forests","name":"Sierra Madre Occidental pine-oak forests","parent":"nearctic-tropical-conifer","colour":"#5f5c3c","properties":{"terrain":"conifer"}}
+{"slug":"sierra-madre-oriental-pine-oak-forests","name":"Sierra Madre Oriental pine-oak forests","parent":"nearctic-tropical-conifer","colour":"#595936","properties":{"terrain":"conifer"}}
+{"slug":"nearctic-temperate-broadleaf","name":"Nearctic temperate broadleaf forests","parent":"nearctic","colour":"#3a4e23"}
+{"slug":"allegheny-highlands-forests","name":"Allegheny Highlands forests","parent":"nearctic-temperate-broadleaf","colour":"#2f4b1b","properties":{"terrain":"broadleaf"}}
+{"slug":"appalachian-piedmont-forests","name":"Appalachian Piedmont forests","parent":"nearctic-temperate-broadleaf","colour":"#405026","properties":{"terrain":"broadleaf"}}
+{"slug":"appalachian-mixed-mesophytic-forests","name":"Appalachian mixed mesophytic forests","parent":"nearctic-temperate-broadleaf","colour":"#394e21","properties":{"terrain":"broadleaf"}}
+{"slug":"appalachian-blue-ridge-forests","name":"Appalachian-Blue Ridge forests","parent":"nearctic-temperate-broadleaf","colour":"#384d21","properties":{"terrain":"broadleaf"}}
+{"slug":"east-central-texas-forests","name":"East Central Texas forests","parent":"nearctic-temperate-broadleaf","colour":"#4d592e","properties":{"terrain":"broadleaf"}}
+{"slug":"eastern-canadian-forest-boreal-transition","name":"Eastern Canadian Forest-Boreal transition","parent":"nearctic-temperate-broadleaf","colour":"#2e431b","properties":{"terrain":"broadleaf"}}
+{"slug":"eastern-great-lakes-lowland-forests","name":"Eastern Great Lakes lowland forests","parent":"nearctic-temperate-broadleaf","colour":"#3e5328","properties":{"terrain":"broadleaf"}}
+{"slug":"gulf-of-st-lawrence-lowland-forests","name":"Gulf of St. Lawrence lowland forests","parent":"nearctic-temperate-broadleaf","colour":"#334b23","properties":{"terrain":"broadleaf"}}
+{"slug":"interior-plateau-us-hardwood-forests","name":"Interior Plateau US Hardwood Forests","parent":"nearctic-temperate-broadleaf","colour":"#415527","properties":{"terrain":"broadleaf"}}
+{"slug":"mississippi-lowland-forests","name":"Mississippi lowland forests","parent":"nearctic-temperate-broadleaf","colour":"#45562b","properties":{"terrain":"broadleaf"}}
+{"slug":"new-england-acadian-forests","name":"New England-Acadian forests","parent":"nearctic-temperate-broadleaf","colour":"#30481c","properties":{"terrain":"broadleaf"}}
+{"slug":"northeast-us-coastal-forests","name":"Northeast US Coastal forests","parent":"nearctic-temperate-broadleaf","colour":"#3d5127","properties":{"terrain":"broadleaf"}}
+{"slug":"ozark-highlands-mixed-forests","name":"Ozark Highlands mixed forests","parent":"nearctic-temperate-broadleaf","colour":"#3e4e25","properties":{"terrain":"broadleaf"}}
+{"slug":"ozark-mountain-forests","name":"Ozark Mountain forests","parent":"nearctic-temperate-broadleaf","colour":"#3c4c23","properties":{"terrain":"broadleaf"}}
+{"slug":"southern-great-lakes-forests","name":"Southern Great Lakes forests","parent":"nearctic-temperate-broadleaf","colour":"#4a5b2f","properties":{"terrain":"broadleaf"}}
+{"slug":"upper-midwest-us-forest-savanna-transition","name":"Upper Midwest US forest-savanna transition","parent":"nearctic-temperate-broadleaf","colour":"#425529","properties":{"terrain":"broadleaf"}}
+{"slug":"western-great-lakes-forests","name":"Western Great Lakes forests","parent":"nearctic-temperate-broadleaf","colour":"#34481f","properties":{"terrain":"broadleaf"}}
+{"slug":"nearctic-temperate-conifer","name":"Nearctic temperate conifer forests","parent":"nearctic","colour":"#464d30"}
+{"slug":"alberta-british-columbia-foothills-forests","name":"Alberta-British Columbia foothills forests","parent":"nearctic-temperate-conifer","colour":"#30411b","properties":{"terrain":"conifer"}}
+{"slug":"arizona-mountains-forests","name":"Arizona Mountains forests","parent":"nearctic-temperate-conifer","colour":"#786b4e","properties":{"terrain":"conifer"}}
+{"slug":"atlantic-coastal-pine-barrens","name":"Atlantic coastal pine barrens","parent":"nearctic-temperate-conifer","colour":"#445330","properties":{"terrain":"conifer"}}
+{"slug":"blue-mountains-forests","name":"Blue Mountains forests","parent":"nearctic-temperate-conifer","colour":"#5e593b","properties":{"terrain":"conifer"}}
+{"slug":"british-columbia-coastal-conifer-forests","name":"British Columbia coastal conifer forests","parent":"nearctic-temperate-conifer","colour":"#4d5746","properties":{"terrain":"conifer"}}
+{"slug":"central-british-columbia-mountain-forests","name":"Central British Columbia Mountain forests","parent":"nearctic-temperate-conifer","colour":"#364126","properties":{"terrain":"conifer"}}
+{"slug":"central-pacific-northwest-coastal-forests","name":"Central Pacific Northwest coastal forests","parent":"nearctic-temperate-conifer","colour":"#2a3e1e","properties":{"terrain":"conifer"}}
+{"slug":"central-southern-cascades-forests","name":"Central-Southern Cascades Forests","parent":"nearctic-temperate-conifer","colour":"#374122","properties":{"terrain":"conifer"}}
+{"slug":"colorado-rockies-forests","name":"Colorado Rockies forests","parent":"nearctic-temperate-conifer","colour":"#5b593b","properties":{"terrain":"conifer"}}
+{"slug":"eastern-cascades-forests","name":"Eastern Cascades forests","parent":"nearctic-temperate-conifer","colour":"#5e583c","properties":{"terrain":"conifer"}}
+{"slug":"fraser-plateau-and-basin-conifer-forests","name":"Fraser Plateau and Basin conifer forests","parent":"nearctic-temperate-conifer","colour":"#394024","properties":{"terrain":"conifer"}}
+{"slug":"great-basin-montane-forests","name":"Great Basin montane forests","parent":"nearctic-temperate-conifer","colour":"#706242","properties":{"terrain":"conifer"}}
+{"slug":"klamath-siskiyou-forests","name":"Klamath-Siskiyou forests","parent":"nearctic-temperate-conifer","colour":"#404626","properties":{"terrain":"conifer"}}
+{"slug":"north-cascades-conifer-forests","name":"North Cascades conifer forests","parent":"nearctic-temperate-conifer","colour":"#394026","properties":{"terrain":"conifer"}}
+{"slug":"northern-california-coastal-forests","name":"Northern California coastal forests","parent":"nearctic-temperate-conifer","colour":"#374526","properties":{"terrain":"conifer"}}
+{"slug":"northern-pacific-alaskan-coastal-forests","name":"Northern Pacific Alaskan coastal forests","parent":"nearctic-temperate-conifer","colour":"#384a37","properties":{"terrain":"conifer"}}
+{"slug":"northern-rockies-conifer-forests","name":"Northern Rockies conifer forests","parent":"nearctic-temperate-conifer","colour":"#464f35","properties":{"terrain":"conifer"}}
+{"slug":"okanogan-dry-forests","name":"Okanogan dry forests","parent":"nearctic-temperate-conifer","colour":"#3c4327","properties":{"terrain":"conifer"}}
+{"slug":"piney-woods","name":"Piney Woods","parent":"nearctic-temperate-conifer","colour":"#394a21","properties":{"terrain":"conifer"}}
+{"slug":"puget-lowland-forests","name":"Puget lowland forests","parent":"nearctic-temperate-conifer","colour":"#344427","properties":{"terrain":"conifer"}}
+{"slug":"queen-charlotte-islands-conifer-forests","name":"Queen Charlotte Islands conifer forests","parent":"nearctic-temperate-conifer","colour":"#273b24","properties":{"terrain":"conifer"}}
+{"slug":"sierra-nevada-forests","name":"Sierra Nevada forests","parent":"nearctic-temperate-conifer","colour":"#5e5a3e","properties":{"terrain":"conifer"}}
+{"slug":"south-central-rockies-forests","name":"South Central Rockies forests","parent":"nearctic-temperate-conifer","colour":"#4f5033","properties":{"terrain":"conifer"}}
+{"slug":"wasatch-and-uinta-montane-forests","name":"Wasatch and Uinta montane forests","parent":"nearctic-temperate-conifer","colour":"#605b3d","properties":{"terrain":"conifer"}}
+{"slug":"nearctic-boreal","name":"Nearctic boreal forests","parent":"nearctic","colour":"#3b4525"}
+{"slug":"alaska-peninsula-montane-taiga","name":"Alaska Peninsula montane taiga","parent":"nearctic-boreal","colour":"#627059","properties":{"terrain":"taiga"}}
+{"slug":"central-canadian-shield-forests","name":"Central Canadian Shield forests","parent":"nearctic-boreal","colour":"#32421d","properties":{"terrain":"taiga"}}
+{"slug":"cook-inlet-taiga","name":"Cook Inlet taiga","parent":"nearctic-boreal","colour":"#344521","properties":{"terrain":"taiga"}}
+{"slug":"copper-plateau-taiga","name":"Copper Plateau taiga","parent":"nearctic-boreal","colour":"#374120","properties":{"terrain":"taiga"}}
+{"slug":"eastern-canadian-shield-taiga","name":"Eastern Canadian Shield taiga","parent":"nearctic-boreal","colour":"#46492f","properties":{"terrain":"taiga"}}
+{"slug":"eastern-canadian-forests","name":"Eastern Canadian forests","parent":"nearctic-boreal","colour":"#334020","properties":{"terrain":"taiga"}}
+{"slug":"interior-alaska-yukon-lowland-taiga","name":"Interior Alaska-Yukon lowland taiga","parent":"nearctic-boreal","colour":"#394522","properties":{"terrain":"taiga"}}
+{"slug":"mid-canada-boreal-plains-forests","name":"Mid-Canada Boreal Plains forests","parent":"nearctic-boreal","colour":"#364720","properties":{"terrain":"taiga"}}
+{"slug":"midwest-canadian-shield-forests","name":"Midwest Canadian Shield forests","parent":"nearctic-boreal","colour":"#333e1e","properties":{"terrain":"taiga"}}
+{"slug":"muskwa-slave-lake-taiga","name":"Muskwa-Slave Lake taiga","parent":"nearctic-boreal","colour":"#364320","properties":{"terrain":"taiga"}}
+{"slug":"northern-canadian-shield-taiga","name":"Northern Canadian Shield taiga","parent":"nearctic-boreal","colour":"#43452a","properties":{"terrain":"taiga"}}
+{"slug":"northern-cordillera-forests","name":"Northern Cordillera forests","parent":"nearctic-boreal","colour":"#4c523a","properties":{"terrain":"taiga"}}
+{"slug":"northwest-territories-taiga","name":"Northwest Territories taiga","parent":"nearctic-boreal","colour":"#3e4426","properties":{"terrain":"taiga"}}
+{"slug":"southern-hudson-bay-taiga","name":"Southern Hudson Bay taiga","parent":"nearctic-boreal","colour":"#3c4223","properties":{"terrain":"taiga"}}
+{"slug":"watson-highlands-taiga","name":"Watson Highlands taiga","parent":"nearctic-boreal","colour":"#394123","properties":{"terrain":"taiga"}}
+{"slug":"nearctic-savanna","name":"Nearctic tropical grasslands and savannas","parent":"nearctic","colour":"#5b623a"}
+{"slug":"western-gulf-coastal-grasslands","name":"Western Gulf coastal grasslands","parent":"nearctic-savanna","colour":"#5b623a","properties":{"terrain":"savanna"}}
+{"slug":"nearctic-grassland","name":"Nearctic temperate grasslands","parent":"nearctic","colour":"#5f633d"}
+{"slug":"california-central-valley-grasslands","name":"California Central Valley grasslands","parent":"nearctic-grassland","colour":"#807751","properties":{"terrain":"grassland"}}
+{"slug":"canadian-aspen-forests-and-parklands","name":"Canadian Aspen forests and parklands","parent":"nearctic-grassland","colour":"#505d33","properties":{"terrain":"grassland"}}
+{"slug":"central-tallgrass-prairie","name":"Central Tallgrass prairie","parent":"nearctic-grassland","colour":"#46582d","properties":{"terrain":"grassland"}}
+{"slug":"central-us-forest-grasslands-transition","name":"Central US forest-grasslands transition","parent":"nearctic-grassland","colour":"#43562a","properties":{"terrain":"grassland"}}
+{"slug":"central-southern-us-mixed-grasslands","name":"Central-Southern US mixed grasslands","parent":"nearctic-grassland","colour":"#6d6a46","properties":{"terrain":"grassland"}}
+{"slug":"cross-timbers-savanna-woodland","name":"Cross-Timbers savanna-woodland","parent":"nearctic-grassland","colour":"#585e36","properties":{"terrain":"grassland"}}
+{"slug":"edwards-plateau-savanna","name":"Edwards Plateau savanna","parent":"nearctic-grassland","colour":"#716d4a","properties":{"terrain":"grassland"}}
+{"slug":"flint-hills-tallgrass-prairie","name":"Flint Hills tallgrass prairie","parent":"nearctic-grassland","colour":"#4d5a30","properties":{"terrain":"grassland"}}
+{"slug":"mid-atlantic-us-coastal-savannas","name":"Mid-Atlantic US coastal savannas","parent":"nearctic-grassland","colour":"#3c4e27","properties":{"terrain":"grassland"}}
+{"slug":"montana-valley-and-foothill-grasslands","name":"Montana Valley and Foothill grasslands","parent":"nearctic-grassland","colour":"#686645","properties":{"terrain":"grassland"}}
+{"slug":"nebraska-sand-hills-mixed-grasslands","name":"Nebraska Sand Hills mixed grasslands","parent":"nearctic-grassland","colour":"#716f4d","properties":{"terrain":"grassland"}}
+{"slug":"northern-shortgrass-prairie","name":"Northern Shortgrass prairie","parent":"nearctic-grassland","colour":"#726e4b","properties":{"terrain":"grassland"}}
+{"slug":"northern-tallgrass-prairie","name":"Northern Tallgrass prairie","parent":"nearctic-grassland","colour":"#4c5b31","properties":{"terrain":"grassland"}}
+{"slug":"palouse-prairie","name":"Palouse prairie","parent":"nearctic-grassland","colour":"#7c704e","properties":{"terrain":"grassland"}}
+{"slug":"southeast-us-conifer-savannas","name":"Southeast US conifer savannas","parent":"nearctic-grassland","colour":"#405027","properties":{"terrain":"grassland"}}
+{"slug":"southeast-us-mixed-woodlands-and-savannas","name":"Southeast US mixed woodlands and savannas","parent":"nearctic-grassland","colour":"#566553","properties":{"terrain":"grassland"}}
+{"slug":"texas-blackland-prairies","name":"Texas blackland prairies","parent":"nearctic-grassland","colour":"#5c6439","properties":{"terrain":"grassland"}}
+{"slug":"western-shortgrass-prairie","name":"Western shortgrass prairie","parent":"nearctic-grassland","colour":"#857959","properties":{"terrain":"grassland"}}
+{"slug":"willamette-valley-oak-savanna","name":"Willamette Valley oak savanna","parent":"nearctic-grassland","colour":"#5b5c35","properties":{"terrain":"grassland"}}
+{"slug":"nearctic-tundra","name":"Nearctic tundra","parent":"nearctic","colour":"#8b8e7f"}
+{"slug":"ahklun-and-kilbuck-upland-tundra","name":"Ahklun and Kilbuck Upland Tundra","parent":"nearctic-tundra","colour":"#46522d","properties":{"terrain":"tundra"}}
+{"slug":"alaska-st-elias-range-tundra","name":"Alaska-St. Elias Range tundra","parent":"nearctic-tundra","colour":"#767a67","properties":{"terrain":"tundra"}}
+{"slug":"aleutian-islands-tundra","name":"Aleutian Islands tundra","parent":"nearctic-tundra","colour":"#83959c","properties":{"terrain":"tundra"}}
+{"slug":"arctic-coastal-tundra","name":"Arctic coastal tundra","parent":"nearctic-tundra","colour":"#45482c","properties":{"terrain":"tundra"}}
+{"slug":"arctic-foothills-tundra","name":"Arctic foothills tundra","parent":"nearctic-tundra","colour":"#4b522e","properties":{"terrain":"tundra"}}
+{"slug":"beringia-lowland-tundra","name":"Beringia lowland tundra","parent":"nearctic-tundra","colour":"#424b29","properties":{"terrain":"tundra"}}
+{"slug":"beringia-upland-tundra","name":"Beringia upland tundra","parent":"nearctic-tundra","colour":"#4d5533","properties":{"terrain":"tundra"}}
+{"slug":"brooks-british-range-tundra","name":"Brooks-British Range tundra","parent":"nearctic-tundra","colour":"#505334","properties":{"terrain":"tundra"}}
+{"slug":"canadian-high-arctic-tundra","name":"Canadian High Arctic tundra","parent":"nearctic-tundra","colour":"#d2d4d3","properties":{"terrain":"tundra"}}
+{"slug":"canadian-low-arctic-tundra","name":"Canadian Low Arctic tundra","parent":"nearctic-tundra","colour":"#6b6a56","properties":{"terrain":"tundra"}}
+{"slug":"canadian-middle-arctic-tundra","name":"Canadian Middle Arctic Tundra","parent":"nearctic-tundra","colour":"#a9aaa2","properties":{"terrain":"tundra"}}
+{"slug":"davis-highlands-tundra","name":"Davis Highlands tundra","parent":"nearctic-tundra","colour":"#c5c8c7","properties":{"terrain":"tundra"}}
+{"slug":"interior-yukon-alaska-alpine-tundra","name":"Interior Yukon-Alaska alpine tundra","parent":"nearctic-tundra","colour":"#3c4524","properties":{"terrain":"tundra"}}
+{"slug":"kalaallit-nunaat-arctic-steppe","name":"Kalaallit Nunaat Arctic steppe","parent":"nearctic-tundra","colour":"#a4a6a1","properties":{"terrain":"tundra"}}
+{"slug":"kalaallit-nunaat-high-arctic-tundra","name":"Kalaallit Nunaat High Arctic tundra","parent":"nearctic-tundra","colour":"#e0e4e7","properties":{"terrain":"tundra"}}
+{"slug":"ogilvie-mackenzie-alpine-tundra","name":"Ogilvie-MacKenzie alpine tundra","parent":"nearctic-tundra","colour":"#5e6048","properties":{"terrain":"tundra"}}
+{"slug":"pacific-coastal-mountain-icefields-and-tundra","name":"Pacific Coastal Mountain icefields and tundra","parent":"nearctic-tundra","colour":"#8b9186","properties":{"terrain":"tundra"}}
+{"slug":"torngat-mountain-tundra","name":"Torngat Mountain tundra","parent":"nearctic-tundra","colour":"#9fa198","properties":{"terrain":"tundra"}}
+{"slug":"nearctic-mediterranean","name":"Nearctic mediterranean forests and scrub","parent":"nearctic","colour":"#796c4d"}
+{"slug":"california-coastal-sage-and-chaparral","name":"California coastal sage and chaparral","parent":"nearctic-mediterranean","colour":"#797058","properties":{"terrain":"scrub"}}
+{"slug":"california-interior-chaparral-and-woodlands","name":"California interior chaparral and woodlands","parent":"nearctic-mediterranean","colour":"#7b6d4b","properties":{"terrain":"scrub"}}
+{"slug":"california-montane-chaparral-and-woodlands","name":"California montane chaparral and woodlands","parent":"nearctic-mediterranean","colour":"#736649","properties":{"terrain":"scrub"}}
+{"slug":"santa-lucia-montane-chaparral-woodlands","name":"Santa Lucia Montane Chaparral & Woodlands","parent":"nearctic-mediterranean","colour":"#645c3e","properties":{"terrain":"scrub"}}
+{"slug":"nearctic-desert","name":"Nearctic deserts","parent":"nearctic","colour":"#918366"}
+{"slug":"baja-california-desert","name":"Baja California desert","parent":"nearctic-desert","colour":"#908068","properties":{"terrain":"desert"}}
+{"slug":"central-mexican-matorral","name":"Central Mexican matorral","parent":"nearctic-desert","colour":"#6c6b48","properties":{"terrain":"desert"}}
+{"slug":"chihuahuan-desert","name":"Chihuahuan desert","parent":"nearctic-desert","colour":"#99896c","properties":{"terrain":"desert"}}
+{"slug":"colorado-plateau-shrublands","name":"Colorado Plateau shrublands","parent":"nearctic-desert","colour":"#998568","properties":{"terrain":"desert"}}
+{"slug":"great-basin-shrub-steppe","name":"Great Basin shrub steppe","parent":"nearctic-desert","colour":"#96896d","properties":{"terrain":"desert"}}
+{"slug":"gulf-of-california-xeric-scrub","name":"Gulf of California xeric scrub","parent":"nearctic-desert","colour":"#837662","properties":{"terrain":"desert"}}
+{"slug":"meseta-central-matorral","name":"Meseta Central matorral","parent":"nearctic-desert","colour":"#837a5b","properties":{"terrain":"desert"}}
+{"slug":"mojave-desert","name":"Mojave desert","parent":"nearctic-desert","colour":"#9e8c6e","properties":{"terrain":"desert"}}
+{"slug":"snake-columbia-shrub-steppe","name":"Snake-Columbia shrub steppe","parent":"nearctic-desert","colour":"#827557","properties":{"terrain":"desert"}}
+{"slug":"sonoran-desert","name":"Sonoran desert","parent":"nearctic-desert","colour":"#a18f74","properties":{"terrain":"desert"}}
+{"slug":"tamaulipan-matorral","name":"Tamaulipan matorral","parent":"nearctic-desert","colour":"#626340","properties":{"terrain":"desert"}}
+{"slug":"tamaulipan-mezquital","name":"Tamaulipan mezquital","parent":"nearctic-desert","colour":"#716e4a","properties":{"terrain":"desert"}}
+{"slug":"wyoming-basin-shrub-steppe","name":"Wyoming Basin shrub steppe","parent":"nearctic-desert","colour":"#908566","properties":{"terrain":"desert"}}
+{"slug":"neotropic","name":"Neotropic","colour":"#4d5230"}
+{"slug":"neotropic-tropical-moist","name":"Neotropic tropical moist forests","parent":"neotropic","colour":"#37441f"}
+{"slug":"alto-parana-atlantic-forests","name":"Alto Paraná Atlantic forests","parent":"neotropic-tropical-moist","colour":"#555532","properties":{"terrain":"jungle"}}
+{"slug":"araucaria-moist-forests","name":"Araucaria moist forests","parent":"neotropic-tropical-moist","colour":"#47492a","properties":{"terrain":"jungle"}}
+{"slug":"atlantic-coast-restingas","name":"Atlantic Coast restingas","parent":"neotropic-tropical-moist","colour":"#4c5c4e","properties":{"terrain":"jungle"}}
+{"slug":"bahia-coastal-forests","name":"Bahia coastal forests","parent":"neotropic-tropical-moist","colour":"#424d27","properties":{"terrain":"jungle"}}
+{"slug":"bahia-interior-forests","name":"Bahia interior forests","parent":"neotropic-tropical-moist","colour":"#4b4d2b","properties":{"terrain":"jungle"}}
+{"slug":"bolivian-yungas","name":"Bolivian Yungas","parent":"neotropic-tropical-moist","colour":"#2d3819","properties":{"terrain":"jungle"}}
+{"slug":"caatinga-enclaves-moist-forests","name":"Caatinga Enclaves moist forests","parent":"neotropic-tropical-moist","colour":"#474c27","properties":{"terrain":"jungle"}}
+{"slug":"caqueta-moist-forests","name":"Caqueta moist forests","parent":"neotropic-tropical-moist","colour":"#31411c","properties":{"terrain":"jungle"}}
+{"slug":"catatumbo-moist-forests","name":"Catatumbo moist forests","parent":"neotropic-tropical-moist","colour":"#3e5125","properties":{"terrain":"jungle"}}
+{"slug":"cauca-valley-montane-forests","name":"Cauca Valley montane forests","parent":"neotropic-tropical-moist","colour":"#3b4722","properties":{"terrain":"jungle"}}
+{"slug":"cayos-miskitos-san-andres-and-providencia-moist-forests","name":"Cayos Miskitos-San Andrés and Providencia moist forests","parent":"neotropic-tropical-moist","colour":"#2d5e91","properties":{"terrain":"jungle"}}
+{"slug":"central-american-atlantic-moist-forests","name":"Central American Atlantic moist forests","parent":"neotropic-tropical-moist","colour":"#374e1f","properties":{"terrain":"jungle"}}
+{"slug":"central-american-montane-forests","name":"Central American montane forests","parent":"neotropic-tropical-moist","colour":"#38491e","properties":{"terrain":"jungle"}}
+{"slug":"chiapas-montane-forests","name":"Chiapas montane forests","parent":"neotropic-tropical-moist","colour":"#374e1e","properties":{"terrain":"jungle"}}
+{"slug":"chimalapas-montane-forests","name":"Chimalapas montane forests","parent":"neotropic-tropical-moist","colour":"#32491b","properties":{"terrain":"jungle"}}
+{"slug":"choco-darien-moist-forests","name":"Chocó-Darién moist forests","parent":"neotropic-tropical-moist","colour":"#30441b","properties":{"terrain":"jungle"}}
+{"slug":"cocos-island-moist-forests","name":"Cocos Island moist forests","parent":"neotropic-tropical-moist","colour":"#325586","properties":{"terrain":"jungle"}}
+{"slug":"cordillera-la-costa-montane-forests","name":"Cordillera La Costa montane forests","parent":"neotropic-tropical-moist","colour":"#3a4e22","properties":{"terrain":"jungle"}}
+{"slug":"cordillera-oriental-montane-forests","name":"Cordillera Oriental montane forests","parent":"neotropic-tropical-moist","colour":"#394624","properties":{"terrain":"jungle"}}
+{"slug":"costa-rican-seasonal-moist-forests","name":"Costa Rican seasonal moist forests","parent":"neotropic-tropical-moist","colour":"#384f22","properties":{"terrain":"jungle"}}
+{"slug":"cuban-moist-forests","name":"Cuban moist forests","parent":"neotropic-tropical-moist","colour":"#415329","properties":{"terrain":"jungle"}}
+{"slug":"eastern-cordillera-real-montane-forests","name":"Eastern Cordillera Real montane forests","parent":"neotropic-tropical-moist","colour":"#40482b","properties":{"terrain":"jungle"}}
+{"slug":"eastern-panamanian-montane-forests","name":"Eastern Panamanian montane forests","parent":"neotropic-tropical-moist","colour":"#304218","properties":{"terrain":"jungle"}}
+{"slug":"fernando-de-noronha-atol-das-rocas-moist-forests","name":"Fernando de Noronha-Atol das Rocas moist forests","parent":"neotropic-tropical-moist","colour":"#2d4c72","properties":{"terrain":"jungle"}}
+{"slug":"guianan-highlands-moist-forests","name":"Guianan Highlands moist forests","parent":"neotropic-tropical-moist","colour":"#2b3b16","properties":{"terrain":"jungle"}}
+{"slug":"guianan-freshwater-swamp-forests","name":"Guianan freshwater swamp forests","parent":"neotropic-tropical-moist","colour":"#34461b","properties":{"terrain":"jungle"}}
+{"slug":"guianan-lowland-moist-forests","name":"Guianan lowland moist forests","parent":"neotropic-tropical-moist","colour":"#2d3f16","properties":{"terrain":"jungle"}}
+{"slug":"guianan-piedmont-moist-forests","name":"Guianan piedmont moist forests","parent":"neotropic-tropical-moist","colour":"#2d3e18","properties":{"terrain":"jungle"}}
+{"slug":"gurupa-varzea","name":"Gurupa várzea","parent":"neotropic-tropical-moist","colour":"#3c461b","properties":{"terrain":"jungle"}}
+{"slug":"hispaniolan-moist-forests","name":"Hispaniolan moist forests","parent":"neotropic-tropical-moist","colour":"#4d5e34","properties":{"terrain":"jungle"}}
+{"slug":"iquitos-varzea","name":"Iquitos várzea","parent":"neotropic-tropical-moist","colour":"#30411c","properties":{"terrain":"jungle"}}
+{"slug":"isthmian-atlantic-moist-forests","name":"Isthmian-Atlantic moist forests","parent":"neotropic-tropical-moist","colour":"#374d22","properties":{"terrain":"jungle"}}
+{"slug":"isthmian-pacific-moist-forests","name":"Isthmian-Pacific moist forests","parent":"neotropic-tropical-moist","colour":"#395123","properties":{"terrain":"jungle"}}
+{"slug":"jamaican-moist-forests","name":"Jamaican moist forests","parent":"neotropic-tropical-moist","colour":"#3c532c","properties":{"terrain":"jungle"}}
+{"slug":"japura-solimoes-negro-moist-forests","name":"Japurá-Solimões-Negro moist forests","parent":"neotropic-tropical-moist","colour":"#2a3c17","properties":{"terrain":"jungle"}}
+{"slug":"jurua-purus-moist-forests","name":"Juruá-Purus moist forests","parent":"neotropic-tropical-moist","colour":"#293b17","properties":{"terrain":"jungle"}}
+{"slug":"leeward-islands-moist-forests","name":"Leeward Islands moist forests","parent":"neotropic-tropical-moist","colour":"#2e5045","properties":{"terrain":"jungle"}}
+{"slug":"madeira-tapajos-moist-forests","name":"Madeira-Tapajós moist forests","parent":"neotropic-tropical-moist","colour":"#34431f","properties":{"terrain":"jungle"}}
+{"slug":"magdalena-valley-montane-forests","name":"Magdalena Valley montane forests","parent":"neotropic-tropical-moist","colour":"#3c4924","properties":{"terrain":"jungle"}}
+{"slug":"magdalena-uraba-moist-forests","name":"Magdalena-Urabá moist forests","parent":"neotropic-tropical-moist","colour":"#425827","properties":{"terrain":"jungle"}}
+{"slug":"marajo-varzea","name":"Marajó várzea","parent":"neotropic-tropical-moist","colour":"#364418","properties":{"terrain":"jungle"}}
+{"slug":"maranon-dry-forests","name":"Marañón dry forests","parent":"neotropic-tropical-moist","colour":"#4c4b2e","properties":{"terrain":"jungle"}}
+{"slug":"mato-grosso-tropical-dry-forests","name":"Mato Grosso tropical dry forests","parent":"neotropic-tropical-moist","colour":"#464c29","properties":{"terrain":"jungle"}}
+{"slug":"monte-alegre-varzea","name":"Monte Alegre várzea","parent":"neotropic-tropical-moist","colour":"#32421c","properties":{"terrain":"jungle"}}
+{"slug":"napo-moist-forests","name":"Napo moist forests","parent":"neotropic-tropical-moist","colour":"#2d3e19","properties":{"terrain":"jungle"}}
+{"slug":"negro-branco-moist-forests","name":"Negro-Branco moist forests","parent":"neotropic-tropical-moist","colour":"#2d3e19","properties":{"terrain":"jungle"}}
+{"slug":"northeast-brazil-restingas","name":"Northeast Brazil restingas","parent":"neotropic-tropical-moist","colour":"#576143","properties":{"terrain":"jungle"}}
+{"slug":"northwest-andean-montane-forests","name":"Northwest Andean montane forests","parent":"neotropic-tropical-moist","colour":"#394621","properties":{"terrain":"jungle"}}
+{"slug":"oaxacan-montane-forests","name":"Oaxacan montane forests","parent":"neotropic-tropical-moist","colour":"#364920","properties":{"terrain":"jungle"}}
+{"slug":"orinoco-delta-swamp-forests","name":"Orinoco Delta swamp forests","parent":"neotropic-tropical-moist","colour":"#2f4517","properties":{"terrain":"jungle"}}
+{"slug":"pantanos-de-centla","name":"Pantanos de Centla","parent":"neotropic-tropical-moist","colour":"#505e32","properties":{"terrain":"jungle"}}
+{"slug":"pantepui-forests-shrublands","name":"Pantepui forests & shrublands","parent":"neotropic-tropical-moist","colour":"#293714","properties":{"terrain":"jungle"}}
+{"slug":"pernambuco-coastal-forests","name":"Pernambuco coastal forests","parent":"neotropic-tropical-moist","colour":"#3c4d22","properties":{"terrain":"jungle"}}
+{"slug":"pernambuco-interior-forests","name":"Pernambuco interior forests","parent":"neotropic-tropical-moist","colour":"#425126","properties":{"terrain":"jungle"}}
+{"slug":"peruvian-yungas","name":"Peruvian Yungas","parent":"neotropic-tropical-moist","colour":"#474629","properties":{"terrain":"jungle"}}
+{"slug":"peten-veracruz-moist-forests","name":"Petén-Veracruz moist forests","parent":"neotropic-tropical-moist","colour":"#3b5321","properties":{"terrain":"jungle"}}
+{"slug":"puerto-rican-moist-forests","name":"Puerto Rican moist forests","parent":"neotropic-tropical-moist","colour":"#3f5530","properties":{"terrain":"jungle"}}
+{"slug":"purus-varzea","name":"Purus várzea","parent":"neotropic-tropical-moist","colour":"#2e3f1a","properties":{"terrain":"jungle"}}
+{"slug":"purus-madeira-moist-forests","name":"Purus-Madeira moist forests","parent":"neotropic-tropical-moist","colour":"#2c3e19","properties":{"terrain":"jungle"}}
+{"slug":"rio-negro-campinarana","name":"Rio Negro campinarana","parent":"neotropic-tropical-moist","colour":"#2b3b17","properties":{"terrain":"jungle"}}
+{"slug":"santa-marta-montane-forests","name":"Santa Marta montane forests","parent":"neotropic-tropical-moist","colour":"#36431d","properties":{"terrain":"jungle"}}
+{"slug":"serra-do-mar-coastal-forests","name":"Serra do Mar coastal forests","parent":"neotropic-tropical-moist","colour":"#3f4727","properties":{"terrain":"jungle"}}
+{"slug":"sierra-madre-de-chiapas-moist-forests","name":"Sierra Madre de Chiapas moist forests","parent":"neotropic-tropical-moist","colour":"#394e21","properties":{"terrain":"jungle"}}
+{"slug":"sierra-de-los-tuxtlas","name":"Sierra de los Tuxtlas","parent":"neotropic-tropical-moist","colour":"#3a522b","properties":{"terrain":"jungle"}}
+{"slug":"solimoes-japura-moist-forests","name":"Solimões-Japurá moist forests","parent":"neotropic-tropical-moist","colour":"#2b3b18","properties":{"terrain":"jungle"}}
+{"slug":"southern-andean-yungas","name":"Southern Andean Yungas","parent":"neotropic-tropical-moist","colour":"#464429","properties":{"terrain":"jungle"}}
+{"slug":"southwest-amazon-moist-forests","name":"Southwest Amazon moist forests","parent":"neotropic-tropical-moist","colour":"#2f3f1b","properties":{"terrain":"jungle"}}
+{"slug":"talamancan-montane-forests","name":"Talamancan montane forests","parent":"neotropic-tropical-moist","colour":"#31421d","properties":{"terrain":"jungle"}}
+{"slug":"tapajos-xingu-moist-forests","name":"Tapajós-Xingu moist forests","parent":"neotropic-tropical-moist","colour":"#2e401b","properties":{"terrain":"jungle"}}
+{"slug":"tocantins-pindare-moist-forests","name":"Tocantins/Pindare moist forests","parent":"neotropic-tropical-moist","colour":"#3a4a1f","properties":{"terrain":"jungle"}}
+{"slug":"trindade-martin-vaz-islands-tropical-forests","name":"Trindade-Martin Vaz Islands tropical forests","parent":"neotropic-tropical-moist","colour":"#07122f","properties":{"terrain":"jungle"}}
+{"slug":"trinidad-and-tobago-moist-forest","name":"Trinidad and Tobago moist forest","parent":"neotropic-tropical-moist","colour":"#384d2a","properties":{"terrain":"jungle"}}
+{"slug":"uatuma-trombetas-moist-forests","name":"Uatumã-Trombetas moist forests","parent":"neotropic-tropical-moist","colour":"#2c3d17","properties":{"terrain":"jungle"}}
+{"slug":"ucayali-moist-forests","name":"Ucayali moist forests","parent":"neotropic-tropical-moist","colour":"#2c3d18","properties":{"terrain":"jungle"}}
+{"slug":"venezuelan-andes-montane-forests","name":"Venezuelan Andes montane forests","parent":"neotropic-tropical-moist","colour":"#3c4923","properties":{"terrain":"jungle"}}
+{"slug":"veracruz-moist-forests","name":"Veracruz moist forests","parent":"neotropic-tropical-moist","colour":"#4d5e30","properties":{"terrain":"jungle"}}
+{"slug":"veracruz-montane-forests","name":"Veracruz montane forests","parent":"neotropic-tropical-moist","colour":"#394c1f","properties":{"terrain":"jungle"}}
+{"slug":"western-ecuador-moist-forests","name":"Western Ecuador moist forests","parent":"neotropic-tropical-moist","colour":"#46552b","properties":{"terrain":"jungle"}}
+{"slug":"windward-islands-moist-forests","name":"Windward Islands moist forests","parent":"neotropic-tropical-moist","colour":"#27494c","properties":{"terrain":"jungle"}}
+{"slug":"xingu-tocantins-araguaia-moist-forests","name":"Xingu-Tocantins-Araguaia moist forests","parent":"neotropic-tropical-moist","colour":"#394621","properties":{"terrain":"jungle"}}
+{"slug":"yucatan-moist-forests","name":"Yucatán moist forests","parent":"neotropic-tropical-moist","colour":"#36511e","properties":{"terrain":"jungle"}}
+{"slug":"neotropic-tropical-dry","name":"Neotropic tropical dry forests","parent":"neotropic","colour":"#525633"}
+{"slug":"apure-villavicencio-dry-forests","name":"Apure-Villavicencio dry forests","parent":"neotropic-tropical-dry","colour":"#415525","properties":{"terrain":"dryforest"}}
+{"slug":"bajio-dry-forests","name":"Bajío dry forests","parent":"neotropic-tropical-dry","colour":"#4d5e30","properties":{"terrain":"dryforest"}}
+{"slug":"balsas-dry-forests","name":"Balsas dry forests","parent":"neotropic-tropical-dry","colour":"#47582b","properties":{"terrain":"dryforest"}}
+{"slug":"bolivian-montane-dry-forests","name":"Bolivian montane dry forests","parent":"neotropic-tropical-dry","colour":"#67593c","properties":{"terrain":"dryforest"}}
+{"slug":"brazilian-atlantic-dry-forests","name":"Brazilian Atlantic dry forests","parent":"neotropic-tropical-dry","colour":"#5b5134","properties":{"terrain":"dryforest"}}
+{"slug":"caatinga","name":"Caatinga","parent":"neotropic-tropical-dry","colour":"#5c5738","properties":{"terrain":"dryforest"}}
+{"slug":"cauca-valley-dry-forests","name":"Cauca Valley dry forests","parent":"neotropic-tropical-dry","colour":"#4a552e","properties":{"terrain":"dryforest"}}
+{"slug":"central-american-dry-forests","name":"Central American dry forests","parent":"neotropic-tropical-dry","colour":"#44582d","properties":{"terrain":"dryforest"}}
+{"slug":"chiapas-depression-dry-forests","name":"Chiapas Depression dry forests","parent":"neotropic-tropical-dry","colour":"#47582a","properties":{"terrain":"dryforest"}}
+{"slug":"chiquitano-dry-forests","name":"Chiquitano dry forests","parent":"neotropic-tropical-dry","colour":"#474d2c","properties":{"terrain":"dryforest"}}
+{"slug":"cuban-dry-forests","name":"Cuban dry forests","parent":"neotropic-tropical-dry","colour":"#546138","properties":{"terrain":"dryforest"}}
+{"slug":"ecuadorian-dry-forests","name":"Ecuadorian dry forests","parent":"neotropic-tropical-dry","colour":"#4d5532","properties":{"terrain":"dryforest"}}
+{"slug":"hispaniolan-dry-forests","name":"Hispaniolan dry forests","parent":"neotropic-tropical-dry","colour":"#5c6645","properties":{"terrain":"dryforest"}}
+{"slug":"islas-revillagigedo-dry-forests","name":"Islas Revillagigedo dry forests","parent":"neotropic-tropical-dry","colour":"#122e5a","properties":{"terrain":"dryforest"}}
+{"slug":"jalisco-dry-forests","name":"Jalisco dry forests","parent":"neotropic-tropical-dry","colour":"#3a5328","properties":{"terrain":"dryforest"}}
+{"slug":"jamaican-dry-forests","name":"Jamaican dry forests","parent":"neotropic-tropical-dry","colour":"#475a3c","properties":{"terrain":"dryforest"}}
+{"slug":"lara-falcon-dry-forests","name":"Lara-Falcón dry forests","parent":"neotropic-tropical-dry","colour":"#4c5a30","properties":{"terrain":"dryforest"}}
+{"slug":"lesser-antillean-dry-forests","name":"Lesser Antillean dry forests","parent":"neotropic-tropical-dry","colour":"#29536d","properties":{"terrain":"dryforest"}}
+{"slug":"magdalena-valley-dry-forests","name":"Magdalena Valley dry forests","parent":"neotropic-tropical-dry","colour":"#545733","properties":{"terrain":"dryforest"}}
+{"slug":"maracaibo-dry-forests","name":"Maracaibo dry forests","parent":"neotropic-tropical-dry","colour":"#515e33","properties":{"terrain":"dryforest"}}
+{"slug":"maranhao-babacu-forests","name":"Maranhão Babaçu forests","parent":"neotropic-tropical-dry","colour":"#414c26","properties":{"terrain":"dryforest"}}
+{"slug":"panamanian-dry-forests","name":"Panamanian dry forests","parent":"neotropic-tropical-dry","colour":"#445a34","properties":{"terrain":"dryforest"}}
+{"slug":"patia-valley-dry-forests","name":"Patía valley dry forests","parent":"neotropic-tropical-dry","colour":"#515432","properties":{"terrain":"dryforest"}}
+{"slug":"puerto-rican-dry-forests","name":"Puerto Rican dry forests","parent":"neotropic-tropical-dry","colour":"#465e47","properties":{"terrain":"dryforest"}}
+{"slug":"sierra-de-la-laguna-dry-forests","name":"Sierra de la Laguna dry forests","parent":"neotropic-tropical-dry","colour":"#80775f","properties":{"terrain":"dryforest"}}
+{"slug":"sinaloan-dry-forests","name":"Sinaloan dry forests","parent":"neotropic-tropical-dry","colour":"#525d34","properties":{"terrain":"dryforest"}}
+{"slug":"sinu-valley-dry-forests","name":"Sinú Valley dry forests","parent":"neotropic-tropical-dry","colour":"#4a5a2e","properties":{"terrain":"dryforest"}}
+{"slug":"southern-pacific-dry-forests","name":"Southern Pacific dry forests","parent":"neotropic-tropical-dry","colour":"#41582e","properties":{"terrain":"dryforest"}}
+{"slug":"trinidad-and-tobago-dry-forest","name":"Trinidad and Tobago dry forest","parent":"neotropic-tropical-dry","colour":"#33566e","properties":{"terrain":"dryforest"}}
+{"slug":"tumbes-piura-dry-forests","name":"Tumbes-Piura dry forests","parent":"neotropic-tropical-dry","colour":"#7b7156","properties":{"terrain":"dryforest"}}
+{"slug":"veracruz-dry-forests","name":"Veracruz dry forests","parent":"neotropic-tropical-dry","colour":"#475c2c","properties":{"terrain":"dryforest"}}
+{"slug":"yucatan-dry-forests","name":"Yucatán dry forests","parent":"neotropic-tropical-dry","colour":"#3d5523","properties":{"terrain":"dryforest"}}
+{"slug":"neotropic-tropical-conifer","name":"Neotropic tropical conifer forests","parent":"neotropic","colour":"#425027"}
+{"slug":"bahamian-pineyards","name":"Bahamian pineyards","parent":"neotropic-tropical-conifer","colour":"#56654e","properties":{"terrain":"conifer"}}
+{"slug":"central-american-pine-oak-forests","name":"Central American pine-oak forests","parent":"neotropic-tropical-conifer","colour":"#3e4e24","properties":{"terrain":"conifer"}}
+{"slug":"cuban-pine-forests","name":"Cuban pine forests","parent":"neotropic-tropical-conifer","colour":"#475732","properties":{"terrain":"conifer"}}
+{"slug":"hispaniolan-pine-forests","name":"Hispaniolan pine forests","parent":"neotropic-tropical-conifer","colour":"#49542d","properties":{"terrain":"conifer"}}
+{"slug":"sierra-madre-de-oaxaca-pine-oak-forests","name":"Sierra Madre de Oaxaca pine-oak forests","parent":"neotropic-tropical-conifer","colour":"#3b4922","properties":{"terrain":"conifer"}}
+{"slug":"sierra-madre-del-sur-pine-oak-forests","name":"Sierra Madre del Sur pine-oak forests","parent":"neotropic-tropical-conifer","colour":"#3f4d25","properties":{"terrain":"conifer"}}
+{"slug":"sierra-de-la-laguna-pine-oak-forests","name":"Sierra de la Laguna pine-oak forests","parent":"neotropic-tropical-conifer","colour":"#675c33","properties":{"terrain":"conifer"}}
+{"slug":"trans-mexican-volcanic-belt-pine-oak-forests","name":"Trans-Mexican Volcanic Belt pine-oak forests","parent":"neotropic-tropical-conifer","colour":"#455228","properties":{"terrain":"conifer"}}
+{"slug":"neotropic-temperate-broadleaf","name":"Neotropic temperate broadleaf forests","parent":"neotropic","colour":"#72776f"}
+{"slug":"juan-fernandez-islands-temperate-forests","name":"Juan Fernández Islands temperate forests","parent":"neotropic-temperate-broadleaf","colour":"#0e2f52","properties":{"terrain":"broadleaf"}}
+{"slug":"magellanic-subpolar-forests","name":"Magellanic subpolar forests","parent":"neotropic-temperate-broadleaf","colour":"#909897","properties":{"terrain":"broadleaf"}}
+{"slug":"san-felix-san-ambrosio-islands-temperate-forests","name":"San Félix-San Ambrosio Islands temperate forests","parent":"neotropic-temperate-broadleaf","colour":"#031d3e","properties":{"terrain":"broadleaf"}}
+{"slug":"valdivian-temperate-forests","name":"Valdivian temperate forests","parent":"neotropic-temperate-broadleaf","colour":"#5f6356","properties":{"terrain":"broadleaf"}}
+{"slug":"neotropic-savanna","name":"Neotropic tropical grasslands and savannas","parent":"neotropic","colour":"#575434"}
+{"slug":"belizian-pine-savannas","name":"Belizian pine savannas","parent":"neotropic-savanna","colour":"#374c1e","properties":{"terrain":"savanna"}}
+{"slug":"beni-savanna","name":"Beni savanna","parent":"neotropic-savanna","colour":"#494e2d","properties":{"terrain":"savanna"}}
+{"slug":"campos-rupestres-montane-savanna","name":"Campos Rupestres montane savanna","parent":"neotropic-savanna","colour":"#4e4c2e","properties":{"terrain":"savanna"}}
+{"slug":"cerrado","name":"Cerrado","parent":"neotropic-savanna","colour":"#5e5637","properties":{"terrain":"savanna"}}
+{"slug":"clipperton-island-shrub-and-grasslands","name":"Clipperton Island shrub and grasslands","parent":"neotropic-savanna","colour":"#031e47","properties":{"terrain":"savanna"}}
+{"slug":"dry-chaco","name":"Dry Chaco","parent":"neotropic-savanna","colour":"#565235","properties":{"terrain":"savanna"}}
+{"slug":"guianan-savanna","name":"Guianan savanna","parent":"neotropic-savanna","colour":"#4a512b","properties":{"terrain":"savanna"}}
+{"slug":"humid-chaco","name":"Humid Chaco","parent":"neotropic-savanna","colour":"#505130","properties":{"terrain":"savanna"}}
+{"slug":"llanos","name":"Llanos","parent":"neotropic-savanna","colour":"#4d552c","properties":{"terrain":"savanna"}}
+{"slug":"miskito-pine-forests","name":"Miskito pine forests","parent":"neotropic-savanna","colour":"#394821","properties":{"terrain":"savanna"}}
+{"slug":"uruguayan-savanna","name":"Uruguayan savanna","parent":"neotropic-savanna","colour":"#565834","properties":{"terrain":"savanna"}}
+{"slug":"neotropic-grassland","name":"Neotropic temperate grasslands","parent":"neotropic","colour":"#686143"}
+{"slug":"espinal","name":"Espinal","parent":"neotropic-grassland","colour":"#645e3e","properties":{"terrain":"grassland"}}
+{"slug":"humid-pampas","name":"Humid Pampas","parent":"neotropic-grassland","colour":"#625d3b","properties":{"terrain":"grassland"}}
+{"slug":"low-monte","name":"Low Monte","parent":"neotropic-grassland","colour":"#695f43","properties":{"terrain":"grassland"}}
+{"slug":"patagonian-steppe","name":"Patagonian steppe","parent":"neotropic-grassland","colour":"#6f664d","properties":{"terrain":"grassland"}}
+{"slug":"neotropic-flooded-grassland","name":"Neotropic flooded grasslands","parent":"neotropic","colour":"#4e4f2e"}
+{"slug":"cuban-wetlands","name":"Cuban wetlands","parent":"neotropic-flooded-grassland","colour":"#435433","properties":{"terrain":"marsh"}}
+{"slug":"enriquillo-wetlands","name":"Enriquillo wetlands","parent":"neotropic-flooded-grassland","colour":"#6b6f44","properties":{"terrain":"marsh"}}
+{"slug":"everglades-flooded-grasslands","name":"Everglades flooded grasslands","parent":"neotropic-flooded-grassland","colour":"#4f552f","properties":{"terrain":"marsh"}}
+{"slug":"guayaquil-flooded-grasslands","name":"Guayaquil flooded grasslands","parent":"neotropic-flooded-grassland","colour":"#58643a","properties":{"terrain":"marsh"}}
+{"slug":"orinoco-wetlands","name":"Orinoco wetlands","parent":"neotropic-flooded-grassland","colour":"#334719","properties":{"terrain":"marsh"}}
+{"slug":"pantanal","name":"Pantanal","parent":"neotropic-flooded-grassland","colour":"#4b4d2d","properties":{"terrain":"marsh"}}
+{"slug":"parana-flooded-savanna","name":"Paraná flooded savanna","parent":"neotropic-flooded-grassland","colour":"#555232","properties":{"terrain":"marsh"}}
+{"slug":"southern-cone-mesopotamian-savanna","name":"Southern Cone Mesopotamian savanna","parent":"neotropic-flooded-grassland","colour":"#535132","properties":{"terrain":"marsh"}}
+{"slug":"neotropic-montane","name":"Neotropic montane grasslands","parent":"neotropic","colour":"#8b795f"}
+{"slug":"central-andean-dry-puna","name":"Central Andean dry puna","parent":"neotropic-montane","colour":"#9d876c","properties":{"terrain":"highland"}}
+{"slug":"central-andean-puna","name":"Central Andean puna","parent":"neotropic-montane","colour":"#8a7658","properties":{"terrain":"highland"}}
+{"slug":"central-andean-wet-puna","name":"Central Andean wet puna","parent":"neotropic-montane","colour":"#736448","properties":{"terrain":"highland"}}
+{"slug":"cordillera-central-paramo","name":"Cordillera Central páramo","parent":"neotropic-montane","colour":"#504b2f","properties":{"terrain":"highland"}}
+{"slug":"cordillera-de-merida-paramo","name":"Cordillera de Merida páramo","parent":"neotropic-montane","colour":"#43482c","properties":{"terrain":"highland"}}
+{"slug":"high-monte","name":"High Monte","parent":"neotropic-montane","colour":"#826f55","properties":{"terrain":"highland"}}
+{"slug":"northern-andean-paramo","name":"Northern Andean páramo","parent":"neotropic-montane","colour":"#45472b","properties":{"terrain":"highland"}}
+{"slug":"santa-marta-paramo","name":"Santa Marta páramo","parent":"neotropic-montane","colour":"#60644e","properties":{"terrain":"highland"}}
+{"slug":"southern-andean-steppe","name":"Southern Andean steppe","parent":"neotropic-montane","colour":"#978a78","properties":{"terrain":"highland"}}
+{"slug":"neotropic-mediterranean","name":"Neotropic mediterranean forests and scrub","parent":"neotropic","colour":"#686147"}
+{"slug":"chilean-matorral","name":"Chilean Matorral","parent":"neotropic-mediterranean","colour":"#686147","properties":{"terrain":"scrub"}}
+{"slug":"neotropic-desert","name":"Neotropic deserts","parent":"neotropic","colour":"#7b7659"}
+{"slug":"araya-and-paria-xeric-scrub","name":"Araya and Paria xeric scrub","parent":"neotropic-desert","colour":"#3c5537","properties":{"terrain":"desert"}}
+{"slug":"atacama-desert","name":"Atacama desert","parent":"neotropic-desert","colour":"#a08c77","properties":{"terrain":"desert"}}
+{"slug":"caribbean-shrublands","name":"Caribbean shrublands","parent":"neotropic-desert","colour":"#3d5d70","properties":{"terrain":"desert"}}
+{"slug":"cuban-cactus-scrub","name":"Cuban cactus scrub","parent":"neotropic-desert","colour":"#5a6046","properties":{"terrain":"desert"}}
+{"slug":"galapagos-islands-xeric-scrub","name":"Galápagos Islands xeric scrub","parent":"neotropic-desert","colour":"#363f33","properties":{"terrain":"desert"}}
+{"slug":"guajira-barranquilla-xeric-scrub","name":"Guajira-Barranquilla xeric scrub","parent":"neotropic-desert","colour":"#686e4a","properties":{"terrain":"desert"}}
+{"slug":"la-costa-xeric-shrublands","name":"La Costa xeric shrublands","parent":"neotropic-desert","colour":"#485b2a","properties":{"terrain":"desert"}}
+{"slug":"malpelo-island-xeric-scrub","name":"Malpelo Island xeric scrub","parent":"neotropic-desert","colour":"#032f67","properties":{"terrain":"desert"}}
+{"slug":"motagua-valley-thornscrub","name":"Motagua Valley thornscrub","parent":"neotropic-desert","colour":"#4a552f","properties":{"terrain":"desert"}}
+{"slug":"paraguana-xeric-scrub","name":"Paraguaná xeric scrub","parent":"neotropic-desert","colour":"#7d7655","properties":{"terrain":"desert"}}
+{"slug":"san-lucan-xeric-scrub","name":"San Lucan xeric scrub","parent":"neotropic-desert","colour":"#857a64","properties":{"terrain":"desert"}}
+{"slug":"sechura-desert","name":"Sechura desert","parent":"neotropic-desert","colour":"#887b65","properties":{"terrain":"desert"}}
+{"slug":"st-peter-and-st-paul-rocks","name":"St. Peter and St. Paul Rocks","parent":"neotropic-desert","colour":"#374d6f","properties":{"terrain":"desert"}}
+{"slug":"tehuacan-valley-matorral","name":"Tehuacán Valley matorral","parent":"neotropic-desert","colour":"#737251","properties":{"terrain":"desert"}}
+{"slug":"neotropic-mangrove","name":"Neotropic mangroves","parent":"neotropic","colour":"#445636"}
+{"slug":"amazon-orinoco-southern-caribbean-mangroves","name":"Amazon-Orinoco-Southern Caribbean mangroves","parent":"neotropic-mangrove","colour":"#3e4f28","properties":{"terrain":"mangrove"}}
+{"slug":"bahamian-antillean-mangroves","name":"Bahamian-Antillean mangroves","parent":"neotropic-mangrove","colour":"#546852","properties":{"terrain":"mangrove"}}
+{"slug":"mesoamerican-gulf-caribbean-mangroves","name":"Mesoamerican Gulf-Caribbean mangroves","parent":"neotropic-mangrove","colour":"#405633","properties":{"terrain":"mangrove"}}
+{"slug":"northern-mesoamerican-pacific-mangroves","name":"Northern Mesoamerican Pacific mangroves","parent":"neotropic-mangrove","colour":"#656853","properties":{"terrain":"mangrove"}}
+{"slug":"south-american-pacific-mangroves","name":"South American Pacific mangroves","parent":"neotropic-mangrove","colour":"#45543b","properties":{"terrain":"mangrove"}}
+{"slug":"southern-atlantic-brazilian-mangroves","name":"Southern Atlantic Brazilian mangroves","parent":"neotropic-mangrove","colour":"#3c4c33","properties":{"terrain":"mangrove"}}
+{"slug":"southern-mesoamerican-pacific-mangroves","name":"Southern Mesoamerican Pacific mangroves","parent":"neotropic-mangrove","colour":"#394f2e","properties":{"terrain":"mangrove"}}
+{"slug":"oceania","name":"Oceania","colour":"#324734"}
+{"slug":"oceania-tropical-moist","name":"Oceania tropical moist forests","parent":"oceania","colour":"#2a4232"}
+{"slug":"carolines-tropical-moist-forests","name":"Carolines tropical moist forests","parent":"oceania-tropical-moist","colour":"#1e4350","properties":{"terrain":"jungle"}}
+{"slug":"central-polynesian-tropical-moist-forests","name":"Central Polynesian tropical moist forests","parent":"oceania-tropical-moist","colour":"#1d3b66","properties":{"terrain":"jungle"}}
+{"slug":"cook-islands-tropical-moist-forests","name":"Cook Islands tropical moist forests","parent":"oceania-tropical-moist","colour":"#2e425e","properties":{"terrain":"jungle"}}
+{"slug":"eastern-micronesia-tropical-moist-forests","name":"Eastern Micronesia tropical moist forests","parent":"oceania-tropical-moist","colour":"#244466","properties":{"terrain":"jungle"}}
+{"slug":"fiji-tropical-moist-forests","name":"Fiji tropical moist forests","parent":"oceania-tropical-moist","colour":"#273f1e","properties":{"terrain":"jungle"}}
+{"slug":"hawaii-tropical-moist-forests","name":"Hawai'i tropical moist forests","parent":"oceania-tropical-moist","colour":"#3b4b30","properties":{"terrain":"jungle"}}
+{"slug":"kermadec-islands-subtropical-moist-forests","name":"Kermadec Islands subtropical moist forests","parent":"oceania-tropical-moist","colour":"#234777","properties":{"terrain":"jungle"}}
+{"slug":"marquesas-tropical-moist-forests","name":"Marquesas tropical moist forests","parent":"oceania-tropical-moist","colour":"#183e59","properties":{"terrain":"jungle"}}
+{"slug":"ogasawara-subtropical-moist-forests","name":"Ogasawara subtropical moist forests","parent":"oceania-tropical-moist","colour":"#375e93","properties":{"terrain":"jungle"}}
+{"slug":"palau-tropical-moist-forests","name":"Palau tropical moist forests","parent":"oceania-tropical-moist","colour":"#2a473d","properties":{"terrain":"jungle"}}
+{"slug":"rapa-nui-and-sala-y-gomez-subtropical-forests","name":"Rapa Nui and Sala y Gómez subtropical forests","parent":"oceania-tropical-moist","colour":"#33526a","properties":{"terrain":"jungle"}}
+{"slug":"samoan-tropical-moist-forests","name":"Samoan tropical moist forests","parent":"oceania-tropical-moist","colour":"#244438","properties":{"terrain":"jungle"}}
+{"slug":"society-islands-tropical-moist-forests","name":"Society Islands tropical moist forests","parent":"oceania-tropical-moist","colour":"#1a3d40","properties":{"terrain":"jungle"}}
+{"slug":"tongan-tropical-moist-forests","name":"Tongan tropical moist forests","parent":"oceania-tropical-moist","colour":"#19355d","properties":{"terrain":"jungle"}}
+{"slug":"tuamotu-tropical-moist-forests","name":"Tuamotu tropical moist forests","parent":"oceania-tropical-moist","colour":"#030738","properties":{"terrain":"jungle"}}
+{"slug":"tubuai-tropical-moist-forests","name":"Tubuai tropical moist forests","parent":"oceania-tropical-moist","colour":"#3b5985","properties":{"terrain":"jungle"}}
+{"slug":"western-polynesian-tropical-moist-forests","name":"Western Polynesian tropical moist forests","parent":"oceania-tropical-moist","colour":"#2d3b5a","properties":{"terrain":"jungle"}}
+{"slug":"oceania-tropical-dry","name":"Oceania tropical dry forests","parent":"oceania","colour":"#414f34"}
+{"slug":"fiji-tropical-dry-forests","name":"Fiji tropical dry forests","parent":"oceania-tropical-dry","colour":"#394c2d","properties":{"terrain":"dryforest"}}
+{"slug":"hawaii-tropical-dry-forests","name":"Hawai'i tropical dry forests","parent":"oceania-tropical-dry","colour":"#4f543a","properties":{"terrain":"dryforest"}}
+{"slug":"marianas-tropical-dry-forests","name":"Marianas tropical dry forests","parent":"oceania-tropical-dry","colour":"#2d524b","properties":{"terrain":"dryforest"}}
+{"slug":"yap-tropical-dry-forests","name":"Yap tropical dry forests","parent":"oceania-tropical-dry","colour":"#314b5a","properties":{"terrain":"dryforest"}}
+{"slug":"oceania-savanna","name":"Oceania tropical grasslands and savannas","parent":"oceania","colour":"#434c47"}
+{"slug":"hawaii-tropical-high-shrublands","name":"Hawai'i tropical high shrublands","parent":"oceania-savanna","colour":"#494225","properties":{"terrain":"savanna"}}
+{"slug":"hawaii-tropical-low-shrublands","name":"Hawai'i tropical low shrublands","parent":"oceania-savanna","colour":"#415863","properties":{"terrain":"savanna"}}
+{"slug":"northwest-hawaii-scrub","name":"Northwest Hawai'i scrub","parent":"oceania-savanna","colour":"#2b5380","properties":{"terrain":"savanna"}}
+{"slug":"palearctic","name":"Palearctic","colour":"#747250"}
+{"slug":"palearctic-tropical-moist","name":"Palearctic tropical moist forests","parent":"palearctic","colour":"#414f26"}
+{"slug":"guizhou-plateau-broadleaf-and-mixed-forests","name":"Guizhou Plateau broadleaf and mixed forests","parent":"palearctic-tropical-moist","colour":"#3f5025","properties":{"terrain":"jungle"}}
+{"slug":"yunnan-plateau-subtropical-evergreen-forests","name":"Yunnan Plateau subtropical evergreen forests","parent":"palearctic-tropical-moist","colour":"#444e28","properties":{"terrain":"jungle"}}
+{"slug":"palearctic-temperate-broadleaf","name":"Palearctic temperate broadleaf forests","parent":"palearctic","colour":"#4d5931"}
+{"slug":"appenine-deciduous-montane-forests","name":"Appenine deciduous montane forests","parent":"palearctic-temperate-broadleaf","colour":"#47512c","properties":{"terrain":"broadleaf"}}
+{"slug":"azores-temperate-mixed-forests","name":"Azores temperate mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#2b505a","properties":{"terrain":"broadleaf"}}
+{"slug":"balkan-mixed-forests","name":"Balkan mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#535a34","properties":{"terrain":"broadleaf"}}
+{"slug":"baltic-mixed-forests","name":"Baltic mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#46522d","properties":{"terrain":"broadleaf"}}
+{"slug":"cantabrian-mixed-forests","name":"Cantabrian mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#4a5130","properties":{"terrain":"broadleaf"}}
+{"slug":"caspian-hyrcanian-mixed-forests","name":"Caspian Hyrcanian mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#666643","properties":{"terrain":"broadleaf"}}
+{"slug":"caucasus-mixed-forests","name":"Caucasus mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#4d5833","properties":{"terrain":"broadleaf"}}
+{"slug":"celtic-broadleaf-forests","name":"Celtic broadleaf forests","parent":"palearctic-temperate-broadleaf","colour":"#45582c","properties":{"terrain":"broadleaf"}}
+{"slug":"central-anatolian-steppe-and-woodlands","name":"Central Anatolian steppe and woodlands","parent":"palearctic-temperate-broadleaf","colour":"#998866","properties":{"terrain":"broadleaf"}}
+{"slug":"central-china-loess-plateau-mixed-forests","name":"Central China Loess Plateau mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#595f3a","properties":{"terrain":"broadleaf"}}
+{"slug":"central-european-mixed-forests","name":"Central European mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#4a552c","properties":{"terrain":"broadleaf"}}
+{"slug":"central-korean-deciduous-forests","name":"Central Korean deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#41542a","properties":{"terrain":"broadleaf"}}
+{"slug":"changbai-mountains-mixed-forests","name":"Changbai Mountains mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#324b1d","properties":{"terrain":"broadleaf"}}
+{"slug":"changjiang-plain-evergreen-forests","name":"Changjiang Plain evergreen forests","parent":"palearctic-temperate-broadleaf","colour":"#515e33","properties":{"terrain":"broadleaf"}}
+{"slug":"crimean-submediterranean-forest-complex","name":"Crimean Submediterranean forest complex","parent":"palearctic-temperate-broadleaf","colour":"#3e5128","properties":{"terrain":"broadleaf"}}
+{"slug":"daba-mountains-evergreen-forests","name":"Daba Mountains evergreen forests","parent":"palearctic-temperate-broadleaf","colour":"#3f4f26","properties":{"terrain":"broadleaf"}}
+{"slug":"dinaric-mountains-mixed-forests","name":"Dinaric Mountains mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#3d4e26","properties":{"terrain":"broadleaf"}}
+{"slug":"east-european-forest-steppe","name":"East European forest steppe","parent":"palearctic-temperate-broadleaf","colour":"#44552a","properties":{"terrain":"broadleaf"}}
+{"slug":"eastern-anatolian-deciduous-forests","name":"Eastern Anatolian deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#8f7f5c","properties":{"terrain":"broadleaf"}}
+{"slug":"english-lowlands-beech-forests","name":"English Lowlands beech forests","parent":"palearctic-temperate-broadleaf","colour":"#545c33","properties":{"terrain":"broadleaf"}}
+{"slug":"european-atlantic-mixed-forests","name":"European Atlantic mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#595e35","properties":{"terrain":"broadleaf"}}
+{"slug":"euxine-colchic-broadleaf-forests","name":"Euxine-Colchic broadleaf forests","parent":"palearctic-temperate-broadleaf","colour":"#485532","properties":{"terrain":"broadleaf"}}
+{"slug":"hokkaido-deciduous-forests","name":"Hokkaido deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#374e25","properties":{"terrain":"broadleaf"}}
+{"slug":"huang-he-plain-mixed-forests","name":"Huang He Plain mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#5e643e","properties":{"terrain":"broadleaf"}}
+{"slug":"madeira-evergreen-forests","name":"Madeira evergreen forests","parent":"palearctic-temperate-broadleaf","colour":"#354f5d","properties":{"terrain":"broadleaf"}}
+{"slug":"manchurian-mixed-forests","name":"Manchurian mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#3a5024","properties":{"terrain":"broadleaf"}}
+{"slug":"nihonkai-evergreen-forests","name":"Nihonkai evergreen forests","parent":"palearctic-temperate-broadleaf","colour":"#394f2f","properties":{"terrain":"broadleaf"}}
+{"slug":"nihonkai-montane-deciduous-forests","name":"Nihonkai montane deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#324820","properties":{"terrain":"broadleaf"}}
+{"slug":"north-atlantic-moist-mixed-forests","name":"North Atlantic moist mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#3c4c2a","properties":{"terrain":"broadleaf"}}
+{"slug":"northeast-china-plain-deciduous-forests","name":"Northeast China Plain deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#5a613d","properties":{"terrain":"broadleaf"}}
+{"slug":"pannonian-mixed-forests","name":"Pannonian mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#4d582f","properties":{"terrain":"broadleaf"}}
+{"slug":"po-basin-mixed-forests","name":"Po Basin mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#5b623d","properties":{"terrain":"broadleaf"}}
+{"slug":"pyrenees-conifer-and-mixed-forests","name":"Pyrenees conifer and mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#4a522e","properties":{"terrain":"broadleaf"}}
+{"slug":"qin-ling-mountains-deciduous-forests","name":"Qin Ling Mountains deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#46512b","properties":{"terrain":"broadleaf"}}
+{"slug":"rodope-montane-mixed-forests","name":"Rodope montane mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#3e4a24","properties":{"terrain":"broadleaf"}}
+{"slug":"sarmatic-mixed-forests","name":"Sarmatic mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#34471e","properties":{"terrain":"broadleaf"}}
+{"slug":"sichuan-basin-evergreen-broadleaf-forests","name":"Sichuan Basin evergreen broadleaf forests","parent":"palearctic-temperate-broadleaf","colour":"#46542c","properties":{"terrain":"broadleaf"}}
+{"slug":"southern-korea-evergreen-forests","name":"Southern Korea evergreen forests","parent":"palearctic-temperate-broadleaf","colour":"#415433","properties":{"terrain":"broadleaf"}}
+{"slug":"taiheiyo-evergreen-forests","name":"Taiheiyo evergreen forests","parent":"palearctic-temperate-broadleaf","colour":"#3e502c","properties":{"terrain":"broadleaf"}}
+{"slug":"taiheiyo-montane-deciduous-forests","name":"Taiheiyo montane deciduous forests","parent":"palearctic-temperate-broadleaf","colour":"#32461f","properties":{"terrain":"broadleaf"}}
+{"slug":"tarim-basin-deciduous-forests-and-steppe","name":"Tarim Basin deciduous forests and steppe","parent":"palearctic-temperate-broadleaf","colour":"#b1a68b","properties":{"terrain":"broadleaf"}}
+{"slug":"ussuri-broadleaf-and-mixed-forests","name":"Ussuri broadleaf and mixed forests","parent":"palearctic-temperate-broadleaf","colour":"#2d451a","properties":{"terrain":"broadleaf"}}
+{"slug":"western-european-broadleaf-forests","name":"Western European broadleaf forests","parent":"palearctic-temperate-broadleaf","colour":"#4b552c","properties":{"terrain":"broadleaf"}}
+{"slug":"western-siberian-hemiboreal-forests","name":"Western Siberian hemiboreal forests","parent":"palearctic-temperate-broadleaf","colour":"#394c21","properties":{"terrain":"broadleaf"}}
+{"slug":"zagros-mountains-forest-steppe","name":"Zagros Mountains forest steppe","parent":"palearctic-temperate-broadleaf","colour":"#a08e6d","properties":{"terrain":"broadleaf"}}
+{"slug":"palearctic-temperate-conifer","name":"Palearctic temperate conifer forests","parent":"palearctic","colour":"#4a5431"}
+{"slug":"alps-conifer-and-mixed-forests","name":"Alps conifer and mixed forests","parent":"palearctic-temperate-conifer","colour":"#495336","properties":{"terrain":"conifer"}}
+{"slug":"altai-montane-forest-and-forest-steppe","name":"Altai montane forest and forest steppe","parent":"palearctic-temperate-conifer","colour":"#737050","properties":{"terrain":"conifer"}}
+{"slug":"caledon-conifer-forests","name":"Caledon conifer forests","parent":"palearctic-temperate-conifer","colour":"#3e4626","properties":{"terrain":"conifer"}}
+{"slug":"carpathian-montane-forests","name":"Carpathian montane forests","parent":"palearctic-temperate-conifer","colour":"#364a20","properties":{"terrain":"conifer"}}
+{"slug":"da-hinggan-dzhagdy-mountains-conifer-forests","name":"Da Hinggan-Dzhagdy Mountains conifer forests","parent":"palearctic-temperate-conifer","colour":"#33491e","properties":{"terrain":"conifer"}}
+{"slug":"east-afghan-montane-conifer-forests","name":"East Afghan montane conifer forests","parent":"palearctic-temperate-conifer","colour":"#9a8d70","properties":{"terrain":"conifer"}}
+{"slug":"elburz-range-forest-steppe","name":"Elburz Range forest steppe","parent":"palearctic-temperate-conifer","colour":"#918263","properties":{"terrain":"conifer"}}
+{"slug":"helanshan-montane-conifer-forests","name":"Helanshan montane conifer forests","parent":"palearctic-temperate-conifer","colour":"#9b8b6b","properties":{"terrain":"conifer"}}
+{"slug":"hengduan-mountains-subalpine-conifer-forests","name":"Hengduan Mountains subalpine conifer forests","parent":"palearctic-temperate-conifer","colour":"#40462a","properties":{"terrain":"conifer"}}
+{"slug":"hokkaido-montane-conifer-forests","name":"Hokkaido montane conifer forests","parent":"palearctic-temperate-conifer","colour":"#324920","properties":{"terrain":"conifer"}}
+{"slug":"honshu-alpine-conifer-forests","name":"Honshu alpine conifer forests","parent":"palearctic-temperate-conifer","colour":"#31461d","properties":{"terrain":"conifer"}}
+{"slug":"khangai-mountains-conifer-forests","name":"Khangai Mountains conifer forests","parent":"palearctic-temperate-conifer","colour":"#535336","properties":{"terrain":"conifer"}}
+{"slug":"mediterranean-conifer-and-mixed-forests","name":"Mediterranean conifer and mixed forests","parent":"palearctic-temperate-conifer","colour":"#807554","properties":{"terrain":"conifer"}}
+{"slug":"northeast-himalayan-subalpine-conifer-forests","name":"Northeast Himalayan subalpine conifer forests","parent":"palearctic-temperate-conifer","colour":"#646758","properties":{"terrain":"conifer"}}
+{"slug":"northern-anatolian-conifer-and-deciduous-forests","name":"Northern Anatolian conifer and deciduous forests","parent":"palearctic-temperate-conifer","colour":"#6d6846","properties":{"terrain":"conifer"}}
+{"slug":"nujiang-langcang-gorge-alpine-conifer-and-mixed-forests","name":"Nujiang Langcang Gorge alpine conifer and mixed forests","parent":"palearctic-temperate-conifer","colour":"#4f533a","properties":{"terrain":"conifer"}}
+{"slug":"qilian-mountains-conifer-forests","name":"Qilian Mountains conifer forests","parent":"palearctic-temperate-conifer","colour":"#4b552e","properties":{"terrain":"conifer"}}
+{"slug":"qionglai-minshan-conifer-forests","name":"Qionglai-Minshan conifer forests","parent":"palearctic-temperate-conifer","colour":"#384724","properties":{"terrain":"conifer"}}
+{"slug":"sayan-montane-conifer-forests","name":"Sayan montane conifer forests","parent":"palearctic-temperate-conifer","colour":"#374521","properties":{"terrain":"conifer"}}
+{"slug":"scandinavian-coastal-conifer-forests","name":"Scandinavian coastal conifer forests","parent":"palearctic-temperate-conifer","colour":"#3c4a35","properties":{"terrain":"conifer"}}
+{"slug":"tian-shan-montane-conifer-forests","name":"Tian Shan montane conifer forests","parent":"palearctic-temperate-conifer","colour":"#666948","properties":{"terrain":"conifer"}}
+{"slug":"palearctic-boreal","name":"Palearctic boreal forests","parent":"palearctic","colour":"#384722"}
+{"slug":"east-siberian-taiga","name":"East Siberian taiga","parent":"palearctic-boreal","colour":"#394822","properties":{"terrain":"taiga"}}
+{"slug":"iceland-boreal-birch-forests-and-alpine-tundra","name":"Iceland boreal birch forests and alpine tundra","parent":"palearctic-boreal","colour":"#5c5c45","properties":{"terrain":"taiga"}}
+{"slug":"kamchatka-taiga","name":"Kamchatka taiga","parent":"palearctic-boreal","colour":"#465934","properties":{"terrain":"taiga"}}
+{"slug":"kamchatka-kurile-meadows-and-sparse-forests","name":"Kamchatka-Kurile meadows and sparse forests","parent":"palearctic-boreal","colour":"#4c5f3b","properties":{"terrain":"taiga"}}
+{"slug":"northeast-siberian-taiga","name":"Northeast Siberian taiga","parent":"palearctic-boreal","colour":"#4a5331","properties":{"terrain":"taiga"}}
+{"slug":"okhotsk-manchurian-taiga","name":"Okhotsk-Manchurian taiga","parent":"palearctic-boreal","colour":"#32451f","properties":{"terrain":"taiga"}}
+{"slug":"sakhalin-island-taiga","name":"Sakhalin Island taiga","parent":"palearctic-boreal","colour":"#344722","properties":{"terrain":"taiga"}}
+{"slug":"scandinavian-and-russian-taiga","name":"Scandinavian and Russian taiga","parent":"palearctic-boreal","colour":"#31411b","properties":{"terrain":"taiga"}}
+{"slug":"trans-baikal-conifer-forests","name":"Trans-Baikal conifer forests","parent":"palearctic-boreal","colour":"#3a4824","properties":{"terrain":"taiga"}}
+{"slug":"urals-montane-forest-and-taiga","name":"Urals montane forest and taiga","parent":"palearctic-boreal","colour":"#2e411b","properties":{"terrain":"taiga"}}
+{"slug":"west-siberian-taiga","name":"West Siberian taiga","parent":"palearctic-boreal","colour":"#36431e","properties":{"terrain":"taiga"}}
+{"slug":"palearctic-grassland","name":"Palearctic temperate grasslands","parent":"palearctic","colour":"#6b6a47"}
+{"slug":"al-hajar-foothill-xeric-woodlands-and-shrublands","name":"Al-Hajar foothill xeric woodlands and shrublands","parent":"palearctic-grassland","colour":"#9d8e74","properties":{"terrain":"grassland"}}
+{"slug":"al-hajar-montane-woodlands-and-shrublands","name":"Al-Hajar montane woodlands and shrublands","parent":"palearctic-grassland","colour":"#9a896d","properties":{"terrain":"grassland"}}
+{"slug":"alai-western-tian-shan-steppe","name":"Alai-Western Tian Shan steppe","parent":"palearctic-grassland","colour":"#938662","properties":{"terrain":"grassland"}}
+{"slug":"altai-steppe-and-semi-desert","name":"Altai steppe and semi-desert","parent":"palearctic-grassland","colour":"#61623f","properties":{"terrain":"grassland"}}
+{"slug":"central-anatolian-steppe","name":"Central Anatolian steppe","parent":"palearctic-grassland","colour":"#a99a7b","properties":{"terrain":"grassland"}}
+{"slug":"daurian-forest-steppe","name":"Daurian forest steppe","parent":"palearctic-grassland","colour":"#5c5e3c","properties":{"terrain":"grassland"}}
+{"slug":"eastern-anatolian-montane-steppe","name":"Eastern Anatolian montane steppe","parent":"palearctic-grassland","colour":"#867b59","properties":{"terrain":"grassland"}}
+{"slug":"emin-valley-steppe","name":"Emin Valley steppe","parent":"palearctic-grassland","colour":"#787253","properties":{"terrain":"grassland"}}
+{"slug":"faroe-islands-boreal-grasslands","name":"Faroe Islands boreal grasslands","parent":"palearctic-grassland","colour":"#2d4f62","properties":{"terrain":"grassland"}}
+{"slug":"gissaro-alai-open-woodlands","name":"Gissaro-Alai open woodlands","parent":"palearctic-grassland","colour":"#7f7554","properties":{"terrain":"grassland"}}
+{"slug":"kazakh-forest-steppe","name":"Kazakh forest steppe","parent":"palearctic-grassland","colour":"#4a552e","properties":{"terrain":"grassland"}}
+{"slug":"kazakh-steppe","name":"Kazakh steppe","parent":"palearctic-grassland","colour":"#686544","properties":{"terrain":"grassland"}}
+{"slug":"kazakh-upland-steppe","name":"Kazakh upland steppe","parent":"palearctic-grassland","colour":"#666342","properties":{"terrain":"grassland"}}
+{"slug":"mongolian-manchurian-grassland","name":"Mongolian-Manchurian grassland","parent":"palearctic-grassland","colour":"#7b7454","properties":{"terrain":"grassland"}}
+{"slug":"pontic-steppe","name":"Pontic steppe","parent":"palearctic-grassland","colour":"#5a603a","properties":{"terrain":"grassland"}}
+{"slug":"sayan-intermontane-steppe","name":"Sayan Intermontane steppe","parent":"palearctic-grassland","colour":"#49502e","properties":{"terrain":"grassland"}}
+{"slug":"selenge-orkhon-forest-steppe","name":"Selenge-Orkhon forest steppe","parent":"palearctic-grassland","colour":"#636241","properties":{"terrain":"grassland"}}
+{"slug":"south-siberian-forest-steppe","name":"South Siberian forest steppe","parent":"palearctic-grassland","colour":"#3a4c23","properties":{"terrain":"grassland"}}
+{"slug":"syrian-xeric-grasslands-and-shrublands","name":"Syrian xeric grasslands and shrublands","parent":"palearctic-grassland","colour":"#bca784","properties":{"terrain":"grassland"}}
+{"slug":"tian-shan-foothill-arid-steppe","name":"Tian Shan foothill arid steppe","parent":"palearctic-grassland","colour":"#726f4d","properties":{"terrain":"grassland"}}
+{"slug":"palearctic-flooded-grassland","name":"Palearctic flooded grasslands","parent":"palearctic","colour":"#6d734c"}
+{"slug":"amur-meadow-steppe","name":"Amur meadow steppe","parent":"palearctic-flooded-grassland","colour":"#415629","properties":{"terrain":"marsh"}}
+{"slug":"bohai-sea-saline-meadow","name":"Bohai Sea saline meadow","parent":"palearctic-flooded-grassland","colour":"#656942","properties":{"terrain":"marsh"}}
+{"slug":"nenjiang-river-grassland","name":"Nenjiang River grassland","parent":"palearctic-flooded-grassland","colour":"#6f6e4e","properties":{"terrain":"marsh"}}
+{"slug":"nile-delta-flooded-savanna","name":"Nile Delta flooded savanna","parent":"palearctic-flooded-grassland","colour":"#8c8667","properties":{"terrain":"marsh"}}
+{"slug":"saharan-halophytics","name":"Saharan halophytics","parent":"palearctic-flooded-grassland","colour":"#cbb698","properties":{"terrain":"marsh"}}
+{"slug":"suiphun-khanka-meadows-and-forest-meadows","name":"Suiphun-Khanka meadows and forest meadows","parent":"palearctic-flooded-grassland","colour":"#475c2d","properties":{"terrain":"marsh"}}
+{"slug":"tigris-euphrates-alluvial-salt-marsh","name":"Tigris-Euphrates alluvial salt marsh","parent":"palearctic-flooded-grassland","colour":"#aea182","properties":{"terrain":"marsh"}}
+{"slug":"yellow-sea-saline-meadow","name":"Yellow Sea saline meadow","parent":"palearctic-flooded-grassland","colour":"#656842","properties":{"terrain":"marsh"}}
+{"slug":"palearctic-montane","name":"Palearctic montane grasslands","parent":"palearctic","colour":"#867e61"}
+{"slug":"altai-alpine-meadow-and-tundra","name":"Altai alpine meadow and tundra","parent":"palearctic-montane","colour":"#646545","properties":{"terrain":"highland"}}
+{"slug":"central-tibetan-plateau-alpine-steppe","name":"Central Tibetan Plateau alpine steppe","parent":"palearctic-montane","colour":"#9a8c6d","properties":{"terrain":"highland"}}
+{"slug":"eastern-himalayan-alpine-shrub-and-meadows","name":"Eastern Himalayan alpine shrub and meadows","parent":"palearctic-montane","colour":"#827e68","properties":{"terrain":"highland"}}
+{"slug":"ghorat-hazarajat-alpine-meadow","name":"Ghorat-Hazarajat alpine meadow","parent":"palearctic-montane","colour":"#9b8969","properties":{"terrain":"highland"}}
+{"slug":"hindu-kush-alpine-meadow","name":"Hindu Kush alpine meadow","parent":"palearctic-montane","colour":"#877e65","properties":{"terrain":"highland"}}
+{"slug":"karakoram-west-tibetan-plateau-alpine-steppe","name":"Karakoram-West Tibetan Plateau alpine steppe","parent":"palearctic-montane","colour":"#948c79","properties":{"terrain":"highland"}}
+{"slug":"khangai-mountains-alpine-meadow","name":"Khangai Mountains alpine meadow","parent":"palearctic-montane","colour":"#6a6545","properties":{"terrain":"highland"}}
+{"slug":"kopet-dag-woodlands-and-forest-steppe","name":"Kopet Dag woodlands and forest steppe","parent":"palearctic-montane","colour":"#9f906f","properties":{"terrain":"highland"}}
+{"slug":"kuh-rud-and-eastern-iran-montane-woodlands","name":"Kuh Rud and Eastern Iran montane woodlands","parent":"palearctic-montane","colour":"#9f8f74","properties":{"terrain":"highland"}}
+{"slug":"mediterranean-high-atlas-juniper-steppe","name":"Mediterranean High Atlas juniper steppe","parent":"palearctic-montane","colour":"#8b7a5a","properties":{"terrain":"highland"}}
+{"slug":"north-tibetan-plateau-kunlun-mountains-alpine-desert","name":"North Tibetan Plateau-Kunlun Mountains alpine desert","parent":"palearctic-montane","colour":"#a2947b","properties":{"terrain":"highland"}}
+{"slug":"northwestern-himalayan-alpine-shrub-and-meadows","name":"Northwestern Himalayan alpine shrub and meadows","parent":"palearctic-montane","colour":"#797661","properties":{"terrain":"highland"}}
+{"slug":"ordos-plateau-steppe","name":"Ordos Plateau steppe","parent":"palearctic-montane","colour":"#948767","properties":{"terrain":"highland"}}
+{"slug":"pamir-alpine-desert-and-tundra","name":"Pamir alpine desert and tundra","parent":"palearctic-montane","colour":"#9e9785","properties":{"terrain":"highland"}}
+{"slug":"qilian-mountains-subalpine-meadows","name":"Qilian Mountains subalpine meadows","parent":"palearctic-montane","colour":"#897f60","properties":{"terrain":"highland"}}
+{"slug":"sayan-alpine-meadows-and-tundra","name":"Sayan alpine meadows and tundra","parent":"palearctic-montane","colour":"#4a5232","properties":{"terrain":"highland"}}
+{"slug":"southeast-tibet-shrublands-and-meadows","name":"Southeast Tibet shrublands and meadows","parent":"palearctic-montane","colour":"#5d6141","properties":{"terrain":"highland"}}
+{"slug":"sulaiman-range-alpine-meadows","name":"Sulaiman Range alpine meadows","parent":"palearctic-montane","colour":"#a0957b","properties":{"terrain":"highland"}}
+{"slug":"tian-shan-montane-steppe-and-meadows","name":"Tian Shan montane steppe and meadows","parent":"palearctic-montane","colour":"#7d795e","properties":{"terrain":"highland"}}
+{"slug":"tibetan-plateau-alpine-shrublands-and-meadows","name":"Tibetan Plateau alpine shrublands and meadows","parent":"palearctic-montane","colour":"#7a724f","properties":{"terrain":"highland"}}
+{"slug":"western-himalayan-alpine-shrub-and-meadows","name":"Western Himalayan alpine shrub and meadows","parent":"palearctic-montane","colour":"#8c846b","properties":{"terrain":"highland"}}
+{"slug":"yarlung-zanbo-arid-steppe","name":"Yarlung Zanbo arid steppe","parent":"palearctic-montane","colour":"#7f7657","properties":{"terrain":"highland"}}
+{"slug":"palearctic-tundra","name":"Palearctic tundra","parent":"palearctic","colour":"#606348"}
+{"slug":"cherskii-kolyma-mountain-tundra","name":"Cherskii-Kolyma mountain tundra","parent":"palearctic-tundra","colour":"#606348","properties":{"terrain":"tundra"}}
+{"slug":"chukchi-peninsula-tundra","name":"Chukchi Peninsula tundra","parent":"palearctic-tundra","colour":"#5c5c3e","properties":{"terrain":"tundra"}}
+{"slug":"kamchatka-tundra","name":"Kamchatka tundra","parent":"palearctic-tundra","colour":"#69745a","properties":{"terrain":"tundra"}}
+{"slug":"kola-peninsula-tundra","name":"Kola Peninsula tundra","parent":"palearctic-tundra","colour":"#454d2d","properties":{"terrain":"tundra"}}
+{"slug":"northeast-siberian-coastal-tundra","name":"Northeast Siberian coastal tundra","parent":"palearctic-tundra","colour":"#4f4e2e","properties":{"terrain":"tundra"}}
+{"slug":"northwest-russian-novaya-zemlya-tundra","name":"Northwest Russian-Novaya Zemlya tundra","parent":"palearctic-tundra","colour":"#505638","properties":{"terrain":"tundra"}}
+{"slug":"novosibirsk-islands-arctic-desert","name":"Novosibirsk Islands Arctic desert","parent":"palearctic-tundra","colour":"#929387","properties":{"terrain":"tundra"}}
+{"slug":"russian-arctic-desert","name":"Russian Arctic desert","parent":"palearctic-tundra","colour":"#cfd4d6","properties":{"terrain":"tundra"}}
+{"slug":"russian-bering-tundra","name":"Russian Bering tundra","parent":"palearctic-tundra","colour":"#535939","properties":{"terrain":"tundra"}}
+{"slug":"scandinavian-montane-birch-forest-and-grasslands","name":"Scandinavian Montane Birch forest and grasslands","parent":"palearctic-tundra","colour":"#616853","properties":{"terrain":"tundra"}}
+{"slug":"taimyr-central-siberian-tundra","name":"Taimyr-Central Siberian tundra","parent":"palearctic-tundra","colour":"#68654b","properties":{"terrain":"tundra"}}
+{"slug":"trans-baikal-bald-mountain-tundra","name":"Trans-Baikal Bald Mountain tundra","parent":"palearctic-tundra","colour":"#4e583a","properties":{"terrain":"tundra"}}
+{"slug":"wrangel-island-arctic-desert","name":"Wrangel Island Arctic desert","parent":"palearctic-tundra","colour":"#787a6d","properties":{"terrain":"tundra"}}
+{"slug":"yamal-gydan-tundra","name":"Yamal-Gydan tundra","parent":"palearctic-tundra","colour":"#4e502f","properties":{"terrain":"tundra"}}
+{"slug":"palearctic-mediterranean","name":"Palearctic mediterranean forests and scrub","parent":"palearctic","colour":"#8c7e5d"}
+{"slug":"aegean-and-western-turkey-sclerophyllous-and-mixed-forests","name":"Aegean and Western Turkey sclerophyllous and mixed forests","parent":"palearctic-mediterranean","colour":"#6c6b52","properties":{"terrain":"scrub"}}
+{"slug":"anatolian-conifer-and-deciduous-mixed-forests","name":"Anatolian conifer and deciduous mixed forests","parent":"palearctic-mediterranean","colour":"#7c7250","properties":{"terrain":"scrub"}}
+{"slug":"canary-islands-dry-woodlands-and-forests","name":"Canary Islands dry woodlands and forests","parent":"palearctic-mediterranean","colour":"#6a6c5e","properties":{"terrain":"scrub"}}
+{"slug":"corsican-montane-broadleaf-and-mixed-forests","name":"Corsican montane broadleaf and mixed forests","parent":"palearctic-mediterranean","colour":"#4a4c2e","properties":{"terrain":"scrub"}}
+{"slug":"crete-mediterranean-forests","name":"Crete Mediterranean forests","parent":"palearctic-mediterranean","colour":"#767363","properties":{"terrain":"scrub"}}
+{"slug":"cyprus-mediterranean-forests","name":"Cyprus Mediterranean forests","parent":"palearctic-mediterranean","colour":"#887e63","properties":{"terrain":"scrub"}}
+{"slug":"eastern-mediterranean-conifer-broadleaf-forests","name":"Eastern Mediterranean conifer-broadleaf forests","parent":"palearctic-mediterranean","colour":"#9d8a68","properties":{"terrain":"scrub"}}
+{"slug":"iberian-conifer-forests","name":"Iberian conifer forests","parent":"palearctic-mediterranean","colour":"#7c6f4c","properties":{"terrain":"scrub"}}
+{"slug":"iberian-sclerophyllous-and-semi-deciduous-forests","name":"Iberian sclerophyllous and semi-deciduous forests","parent":"palearctic-mediterranean","colour":"#8c7b58","properties":{"terrain":"scrub"}}
+{"slug":"illyrian-deciduous-forests","name":"Illyrian deciduous forests","parent":"palearctic-mediterranean","colour":"#5a603f","properties":{"terrain":"scrub"}}
+{"slug":"italian-sclerophyllous-and-semi-deciduous-forests","name":"Italian sclerophyllous and semi-deciduous forests","parent":"palearctic-mediterranean","colour":"#62623f","properties":{"terrain":"scrub"}}
+{"slug":"mediterranean-acacia-argania-dry-woodlands-and-succulent-thickets","name":"Mediterranean Acacia-Argania dry woodlands and succulent thickets","parent":"palearctic-mediterranean","colour":"#a79174","properties":{"terrain":"scrub"}}
+{"slug":"mediterranean-dry-woodlands-and-steppe","name":"Mediterranean dry woodlands and steppe","parent":"palearctic-mediterranean","colour":"#bca17f","properties":{"terrain":"scrub"}}
+{"slug":"mediterranean-woodlands-and-forests","name":"Mediterranean woodlands and forests","parent":"palearctic-mediterranean","colour":"#9c8969","properties":{"terrain":"scrub"}}
+{"slug":"northeast-spain-and-southern-france-mediterranean-forests","name":"Northeast Spain and Southern France Mediterranean forests","parent":"palearctic-mediterranean","colour":"#646345","properties":{"terrain":"scrub"}}
+{"slug":"northwest-iberian-montane-forests","name":"Northwest Iberian montane forests","parent":"palearctic-mediterranean","colour":"#6d6441","properties":{"terrain":"scrub"}}
+{"slug":"pindus-mountains-mixed-forests","name":"Pindus Mountains mixed forests","parent":"palearctic-mediterranean","colour":"#535733","properties":{"terrain":"scrub"}}
+{"slug":"south-apennine-mixed-montane-forests","name":"South Apennine mixed montane forests","parent":"palearctic-mediterranean","colour":"#565732","properties":{"terrain":"scrub"}}
+{"slug":"southeast-iberian-shrubs-and-woodlands","name":"Southeast Iberian shrubs and woodlands","parent":"palearctic-mediterranean","colour":"#8c8670","properties":{"terrain":"scrub"}}
+{"slug":"southern-anatolian-montane-conifer-and-deciduous-forests","name":"Southern Anatolian montane conifer and deciduous forests","parent":"palearctic-mediterranean","colour":"#827656","properties":{"terrain":"scrub"}}
+{"slug":"southwest-iberian-mediterranean-sclerophyllous-and-mixed-forests","name":"Southwest Iberian Mediterranean sclerophyllous and mixed forests","parent":"palearctic-mediterranean","colour":"#7c7050","properties":{"terrain":"scrub"}}
+{"slug":"tyrrhenian-adriatic-sclerophyllous-and-mixed-forests","name":"Tyrrhenian-Adriatic sclerophyllous and mixed forests","parent":"palearctic-mediterranean","colour":"#736e52","properties":{"terrain":"scrub"}}
+{"slug":"palearctic-desert","name":"Palearctic deserts","parent":"palearctic","colour":"#b9a485"}
+{"slug":"afghan-mountains-semi-desert","name":"Afghan Mountains semi-desert","parent":"palearctic-desert","colour":"#968667","properties":{"terrain":"desert"}}
+{"slug":"alashan-plateau-semi-desert","name":"Alashan Plateau semi-desert","parent":"palearctic-desert","colour":"#a69579","properties":{"terrain":"desert"}}
+{"slug":"arabian-desert","name":"Arabian desert","parent":"palearctic-desert","colour":"#c5af91","properties":{"terrain":"desert"}}
+{"slug":"arabian-sand-desert","name":"Arabian sand desert","parent":"palearctic-desert","colour":"#cdb290","properties":{"terrain":"desert"}}
+{"slug":"arabian-persian-gulf-coastal-plain-desert","name":"Arabian-Persian Gulf coastal plain desert","parent":"palearctic-desert","colour":"#cabba1","properties":{"terrain":"desert"}}
+{"slug":"azerbaijan-shrub-desert-and-steppe","name":"Azerbaijan shrub desert and steppe","parent":"palearctic-desert","colour":"#827855","properties":{"terrain":"desert"}}
+{"slug":"badghyz-and-karabil-semi-desert","name":"Badghyz and Karabil semi-desert","parent":"palearctic-desert","colour":"#aa9878","properties":{"terrain":"desert"}}
+{"slug":"baluchistan-xeric-woodlands","name":"Baluchistan xeric woodlands","parent":"palearctic-desert","colour":"#a49980","properties":{"terrain":"desert"}}
+{"slug":"caspian-lowland-desert","name":"Caspian lowland desert","parent":"palearctic-desert","colour":"#8a8164","properties":{"terrain":"desert"}}
+{"slug":"central-afghan-mountains-xeric-woodlands","name":"Central Afghan Mountains xeric woodlands","parent":"palearctic-desert","colour":"#a49477","properties":{"terrain":"desert"}}
+{"slug":"central-asian-northern-desert","name":"Central Asian northern desert","parent":"palearctic-desert","colour":"#9e9073","properties":{"terrain":"desert"}}
+{"slug":"central-asian-riparian-woodlands","name":"Central Asian riparian woodlands","parent":"palearctic-desert","colour":"#8c8462","properties":{"terrain":"desert"}}
+{"slug":"central-asian-southern-desert","name":"Central Asian southern desert","parent":"palearctic-desert","colour":"#ab9b7b","properties":{"terrain":"desert"}}
+{"slug":"central-persian-desert-basins","name":"Central Persian desert basins","parent":"palearctic-desert","colour":"#aa997f","properties":{"terrain":"desert"}}
+{"slug":"east-arabian-fog-shrublands-and-sand-desert","name":"East Arabian fog shrublands and sand desert","parent":"palearctic-desert","colour":"#c3af94","properties":{"terrain":"desert"}}
+{"slug":"east-sahara-desert","name":"East Sahara Desert","parent":"palearctic-desert","colour":"#cfb490","properties":{"terrain":"desert"}}
+{"slug":"east-saharan-montane-xeric-woodlands","name":"East Saharan montane xeric woodlands","parent":"palearctic-desert","colour":"#bfa581","properties":{"terrain":"desert"}}
+{"slug":"eastern-gobi-desert-steppe","name":"Eastern Gobi desert steppe","parent":"palearctic-desert","colour":"#a79475","properties":{"terrain":"desert"}}
+{"slug":"gobi-lakes-valley-desert-steppe","name":"Gobi Lakes Valley desert steppe","parent":"palearctic-desert","colour":"#a29172","properties":{"terrain":"desert"}}
+{"slug":"great-lakes-basin-desert-steppe","name":"Great Lakes Basin desert steppe","parent":"palearctic-desert","colour":"#8e8263","properties":{"terrain":"desert"}}
+{"slug":"junggar-basin-semi-desert","name":"Junggar Basin semi-desert","parent":"palearctic-desert","colour":"#918669","properties":{"terrain":"desert"}}
+{"slug":"kazakh-semi-desert","name":"Kazakh semi-desert","parent":"palearctic-desert","colour":"#877b5c","properties":{"terrain":"desert"}}
+{"slug":"kopet-dag-semi-desert","name":"Kopet Dag semi-desert","parent":"palearctic-desert","colour":"#ada184","properties":{"terrain":"desert"}}
+{"slug":"mesopotamian-shrub-desert","name":"Mesopotamian shrub desert","parent":"palearctic-desert","colour":"#c2ab8a","properties":{"terrain":"desert"}}
+{"slug":"north-arabian-desert","name":"North Arabian desert","parent":"palearctic-desert","colour":"#c4ab8a","properties":{"terrain":"desert"}}
+{"slug":"north-arabian-highland-shrublands","name":"North Arabian highland shrublands","parent":"palearctic-desert","colour":"#ad9276","properties":{"terrain":"desert"}}
+{"slug":"north-saharan-xeric-steppe-and-woodland","name":"North Saharan Xeric Steppe and Woodland","parent":"palearctic-desert","colour":"#c7ad8c","properties":{"terrain":"desert"}}
+{"slug":"paropamisus-xeric-woodlands","name":"Paropamisus xeric woodlands","parent":"palearctic-desert","colour":"#9f8f6e","properties":{"terrain":"desert"}}
+{"slug":"qaidam-basin-semi-desert","name":"Qaidam Basin semi-desert","parent":"palearctic-desert","colour":"#ac9e84","properties":{"terrain":"desert"}}
+{"slug":"red-sea-coastal-desert","name":"Red Sea coastal desert","parent":"palearctic-desert","colour":"#a89b86","properties":{"terrain":"desert"}}
+{"slug":"red-sea-arabian-desert-shrublands","name":"Red Sea-Arabian Desert shrublands","parent":"palearctic-desert","colour":"#a49279","properties":{"terrain":"desert"}}
+{"slug":"registan-north-pakistan-sandy-desert","name":"Registan-North Pakistan sandy desert","parent":"palearctic-desert","colour":"#b3a58d","properties":{"terrain":"desert"}}
+{"slug":"saharan-atlantic-coastal-desert","name":"Saharan Atlantic coastal desert","parent":"palearctic-desert","colour":"#c8b89e","properties":{"terrain":"desert"}}
+{"slug":"south-arabian-plains-and-plateau-desert","name":"South Arabian plains and plateau desert","parent":"palearctic-desert","colour":"#c4b198","properties":{"terrain":"desert"}}
+{"slug":"south-iran-nubo-sindian-desert-and-semi-desert","name":"South Iran Nubo-Sindian desert and semi-desert","parent":"palearctic-desert","colour":"#ada28d","properties":{"terrain":"desert"}}
+{"slug":"south-sahara-desert","name":"South Sahara desert","parent":"palearctic-desert","colour":"#cbb290","properties":{"terrain":"desert"}}
+{"slug":"taklimakan-desert","name":"Taklimakan desert","parent":"palearctic-desert","colour":"#ab9f85","properties":{"terrain":"desert"}}
+{"slug":"tibesti-jebel-uweinat-montane-xeric-woodlands","name":"Tibesti-Jebel Uweinat montane xeric woodlands","parent":"palearctic-desert","colour":"#a38b6b","properties":{"terrain":"desert"}}
+{"slug":"west-sahara-desert","name":"West Sahara desert","parent":"palearctic-desert","colour":"#c9ad8a","properties":{"terrain":"desert"}}
+{"slug":"west-saharan-montane-xeric-woodlands","name":"West Saharan montane xeric woodlands","parent":"palearctic-desert","colour":"#b7a183","properties":{"terrain":"desert"}}
