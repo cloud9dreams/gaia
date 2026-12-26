@@ -1,0 +1,1238 @@
+{"slug":"sumerian-city-states","name":"Sumerian City-States","colour":"#add7a4","properties":{"from":-3400,"to":-1761}}
+{"slug":"elam","name":"Elam","colour":"#cb86a3","properties":{"from":-3200,"to":-601}}
+{"slug":"early-dynastic-period-of-egypt","name":"Early Dynastic Period of Egypt","colour":"#d7d5a4","properties":{"from":-3000,"to":-2501}}
+{"slug":"indus-valley-civilization","name":"Indus Valley Civilization","colour":"#86cbad","properties":{"from":-3000,"to":-1701}}
+{"slug":"old-kingdom-of-egypt","name":"Old Kingdom of Egypt","colour":"#add7a4","properties":{"from":-2500,"to":-2201}}
+{"slug":"akkadian-empire","name":"Akkadian Empire","colour":"#95abd3","properties":{"from":-2300,"to":-2101}}
+{"slug":"lower-egypt","name":"Lower Egypt","colour":"#cb86a3","properties":{"from":-2200,"to":-2001}}
+{"slug":"upper-egypt","name":"Upper Egypt","colour":"#ce95d3","properties":{"from":-2200,"to":-2001}}
+{"slug":"gutian-dynasty","name":"Gutian Dynasty","colour":"#cbc186","properties":{"from":-2100,"to":-2001}}
+{"slug":"middle-kingdom-of-egypt","name":"Middle Kingdom of Egypt","colour":"#cea4d7","properties":{"from":-2000,"to":-1601}}
+{"slug":"assyria","name":"Assyria","colour":"#95c6d3","properties":{"from":-1800,"to":-901}}
+{"slug":"babylonia","name":"Babylonia","colour":"#b495d3","properties":{"from":-1800,"to":-601}}
+{"slug":"hyksos","name":"Hyksos","colour":"#cbc186","properties":{"from":-1800,"to":-1401}}
+{"slug":"first-sealand-dynasty","name":"First Sealand Dynasty","colour":"#cb8686","properties":{"from":-1700,"to":-1401}}
+{"slug":"fifteenth-dynasty-of-egypt","name":"Fifteenth Dynasty of Egypt","colour":"#95d3ab","properties":{"from":-1600,"to":-1501}}
+{"slug":"hittites","name":"Hittites","colour":"#ced395","properties":{"from":-1600,"to":-1151}}
+{"slug":"minoan-civilization","name":"Minoan civilization","colour":"#d395a2","properties":{"from":-1600,"to":-1401}}
+{"slug":"seventeenth-dynasty-of-egypt","name":"Seventeenth Dynasty of Egypt","colour":"#86adcb","properties":{"from":-1600,"to":-1501}}
+{"slug":"shang-dynasty","name":"Shang Dynasty","colour":"#b9a4d7","properties":{"from":-1600,"to":-1001}}
+{"slug":"sixteenth-dynasty-of-egypt","name":"Sixteenth Dynasty of Egypt","colour":"#b9a4d7","properties":{"from":-1600,"to":-1501}}
+{"slug":"mitanni","name":"Mitanni","colour":"#cb8686","properties":{"from":-1500,"to":-1241}}
+{"slug":"mycenaean-greece","name":"Mycenaean Greece","colour":"#a4a6d7","properties":{"from":-1500,"to":-1101}}
+{"slug":"new-kingdom-of-egypt","name":"New Kingdom of Egypt","colour":"#95d3c6","properties":{"from":-1500,"to":-801}}
+{"slug":"philistia","name":"Philistia","colour":"#ced395","properties":{"from":-1150,"to":-701}}
+{"slug":"phoenicia","name":"Phoenicia","colour":"#9acb86","properties":{"from":-1150,"to":-501}}
+{"slug":"greek-dark-ages","name":"Greek Dark Ages","colour":"#a4d7b1","properties":{"from":-1100,"to":-801}}
+{"slug":"kingdom-of-israel","name":"Kingdom of Israel","colour":"#b786cb","properties":{"from":-1000,"to":-701}}
+{"slug":"kingdom-of-kush","name":"Kingdom of Kush","colour":"#9a86cb","properties":{"from":-1000,"to":346}}
+{"slug":"zhou-dynasty","name":"Zhou Dynasty","colour":"#9a86cb","properties":{"from":-1000,"to":-751}}
+{"slug":"kingdom-of-judah","name":"Kingdom of Judah","colour":"#95d3c6","properties":{"from":-900,"to":-701}}
+{"slug":"neo-assyrian-empire","name":"Neo-Assyrian Empire","colour":"#d7bfa4","properties":{"from":-900,"to":-601}}
+{"slug":"phrygia","name":"Phrygia","colour":"#b495d3","properties":{"from":-900,"to":-676}}
+{"slug":"greek-city-states","name":"Greek City-States","colour":"#cb8686","properties":{"from":-800,"to":83}}
+{"slug":"kingdom-of-urartu","name":"Kingdom of Urartu","colour":"#cb8686","properties":{"from":-800,"to":-551}}
+{"slug":"sabaeans","name":"Sabaeans","colour":"#95d3ab","properties":{"from":-800,"to":282}}
+{"slug":"twenty-second-dynasty-of-egypt","name":"Twenty-second Dynasty of Egypt","colour":"#d7a4cb","properties":{"from":-800,"to":-701}}
+{"slug":"twenty-third-dynasty-of-egypt","name":"Twenty-third Dynasty of Egypt","colour":"#cb8686","properties":{"from":-800,"to":-701}}
+{"slug":"spring-and-autumn-states","name":"Spring and Autumn States","colour":"#99d395","properties":{"from":-750,"to":-481}}
+{"slug":"cai","name":"Cai","parent":"spring-and-autumn-states","colour":"#cb8686","properties":{"from":-750,"to":-451}}
+{"slug":"cao","name":"Cao","parent":"spring-and-autumn-states","colour":"#86adcb","properties":{"from":-750,"to":-451}}
+{"slug":"chen","name":"Chen","parent":"spring-and-autumn-states","colour":"#86cb8f","properties":{"from":-750,"to":-451}}
+{"slug":"chu","name":"Chu","parent":"spring-and-autumn-states","colour":"#95c6d3","properties":{"from":-750,"to":-224}}
+{"slug":"etruscans","name":"Etruscans","colour":"#a4d7c6","properties":{"from":-750,"to":-265}}
+{"slug":"jin","name":"Jin","parent":"spring-and-autumn-states","colour":"#cb8686","properties":{"from":-750,"to":-405}}
+{"slug":"later-zhou","name":"Later Zhou","parent":"spring-and-autumn-states","colour":"#d7a4cb","properties":{"from":-750,"to":960}}
+{"slug":"lu","name":"Lu","parent":"spring-and-autumn-states","colour":"#99d395","properties":{"from":-750,"to":-248}}
+{"slug":"qi","name":"Qi","colour":"#868fcb","properties":{"from":-750,"to":-204}}
+{"slug":"qin","name":"Qin","parent":"spring-and-autumn-states","colour":"#d7a4cb","properties":{"from":-750,"to":-219}}
+{"slug":"song","name":"Song","parent":"spring-and-autumn-states","colour":"#d395a2","properties":{"from":-750,"to":-285}}
+{"slug":"teng","name":"Teng","parent":"spring-and-autumn-states","colour":"#d7d5a4","properties":{"from":-750,"to":-451}}
+{"slug":"wey","name":"Wey","parent":"spring-and-autumn-states","colour":"#d7bfa4","properties":{"from":-750,"to":-248}}
+{"slug":"wu","name":"Wu","parent":"spring-and-autumn-states","colour":"#d7bfa4","properties":{"from":-750,"to":-451}}
+{"slug":"xu","name":"Xu","parent":"spring-and-autumn-states","colour":"#95abd3","properties":{"from":-750,"to":-285}}
+{"slug":"yan","name":"Yan","parent":"spring-and-autumn-states","colour":"#ced395","properties":{"from":-750,"to":-204}}
+{"slug":"zheng","name":"Zheng","parent":"spring-and-autumn-states","colour":"#b786cb","properties":{"from":-750,"to":-367}}
+{"slug":"zhu","name":"Zhu","parent":"spring-and-autumn-states","colour":"#d3a295","properties":{"from":-750,"to":-405}}
+{"slug":"hadhramaut","name":"Hadhramaut","colour":"#cb8686","properties":{"from":-700,"to":305}}
+{"slug":"lydia","name":"Lydia","colour":"#add7a4","properties":{"from":-700,"to":-541}}
+{"slug":"phoenician-colonies","name":"Phoenician Colonies","colour":"#b495d3","properties":{"from":-700,"to":-616}}
+{"slug":"macedonian-empire","name":"Macedonian Empire","colour":"#d7aaa4","properties":{"from":-675,"to":-292}}
+{"slug":"carthage","name":"Carthage","colour":"#d7bfa4","properties":{"from":-650,"to":-145}}
+{"slug":"olmec-civilization","name":"Olmec Civilization","colour":"#cea4d7","properties":{"from":-650,"to":-351}}
+{"slug":"median-kingdom","name":"Median Kingdom","colour":"#868fcb","properties":{"from":-615,"to":-551}}
+{"slug":"twenty-sixth-dynasty-of-egypt","name":"Twenty-sixth Dynasty of Egypt","colour":"#cea4d7","properties":{"from":-615,"to":-501}}
+{"slug":"mahajanapadas","name":"Mahajanapadas","colour":"#cb8686","properties":{"from":-600,"to":-351}}
+{"slug":"janapada-of-anga","name":"Janapada of Anga","parent":"mahajanapadas","colour":"#b4d395","properties":{"from":-600,"to":-501}}
+{"slug":"janapada-of-avanti","name":"Janapada of Avanti","parent":"mahajanapadas","colour":"#a4d7c6","properties":{"from":-600,"to":-405}}
+{"slug":"janapada-of-asmaka","name":"Janapada of Aśmaka","parent":"mahajanapadas","colour":"#9995d3","properties":{"from":-600,"to":-351}}
+{"slug":"janapada-of-cedi","name":"Janapada of Cedī","parent":"mahajanapadas","colour":"#a4d1d7","properties":{"from":-600,"to":-451}}
+{"slug":"janapada-of-gandhara","name":"Janapada of Gandhāra","parent":"mahajanapadas","colour":"#b495d3","properties":{"from":-600,"to":-501}}
+{"slug":"janapada-of-kamboja","name":"Janapada of Kamboja","parent":"mahajanapadas","colour":"#9acb86","properties":{"from":-600,"to":-501}}
+{"slug":"janapada-of-kosala","name":"Janapada of Kosala","parent":"mahajanapadas","colour":"#a4d1d7","properties":{"from":-600,"to":-451}}
+{"slug":"janapada-of-kuru","name":"Janapada of Kuru","parent":"mahajanapadas","colour":"#d395a2","properties":{"from":-600,"to":-405}}
+{"slug":"janapada-of-kasi","name":"Janapada of Kāśī","parent":"mahajanapadas","colour":"#99d395","properties":{"from":-600,"to":-451}}
+{"slug":"janapada-of-magadha","name":"Janapada of Magadha","parent":"mahajanapadas","colour":"#d395bd","properties":{"from":-600,"to":-501}}
+{"slug":"janapada-of-malla","name":"Janapada of Malla","parent":"mahajanapadas","colour":"#86cbcb","properties":{"from":-600,"to":-451}}
+{"slug":"janapada-of-matsya","name":"Janapada of Matsya","parent":"mahajanapadas","colour":"#86adcb","properties":{"from":-600,"to":-405}}
+{"slug":"janapada-of-pancala","name":"Janapada of Pañcāla","parent":"mahajanapadas","colour":"#d7d5a4","properties":{"from":-600,"to":-405}}
+{"slug":"janapada-of-surasena","name":"Janapada of Surasena","parent":"mahajanapadas","colour":"#cb86c1","properties":{"from":-600,"to":-405}}
+{"slug":"janapada-of-vajji","name":"Janapada of Vajji","parent":"mahajanapadas","colour":"#cba386","properties":{"from":-600,"to":-481}}
+{"slug":"janapada-of-vatsa","name":"Janapada of Vatsa","parent":"mahajanapadas","colour":"#9995d3","properties":{"from":-600,"to":-451}}
+{"slug":"neo-babylonian-empire","name":"Neo-Babylonian Empire","colour":"#86cbcb","properties":{"from":-600,"to":-531}}
+{"slug":"achaemenid-empire","name":"Achaemenid Empire","colour":"#cbc186","properties":{"from":-550,"to":-327}}
+{"slug":"peloponnesian-league","name":"Peloponnesian League","colour":"#9995d3","properties":{"from":-550,"to":-338}}
+{"slug":"italics","name":"Italics","colour":"#86cbcb","properties":{"from":-540,"to":-265}}
+{"slug":"magadha-haryanka-dynasty","name":"Magadha - Haryanka dynasty","parent":"mahajanapadas","colour":"#d395a2","properties":{"from":-500,"to":-405}}
+{"slug":"roman-republic","name":"Roman Republic","colour":"#b7cb86","properties":{"from":-500,"to":-32}}
+{"slug":"warring-states-china","name":"Warring States China","colour":"#9995d3","properties":{"from":-480,"to":-219}}
+{"slug":"yue","name":"Yue","parent":"warring-states-china","colour":"#cb8686","properties":{"from":-500,"to":-334}}
+{"slug":"zapotec-civilization","name":"Zapotec Civilization","colour":"#a4d1d7","properties":{"from":-500,"to":895}}
+{"slug":"odrysian-kingdom","name":"Odrysian Kingdom","colour":"#b7cb86","properties":{"from":-450,"to":-338}}
+{"slug":"cimmerian-bosporus","name":"Cimmerian Bosporus","colour":"#b9a4d7","properties":{"from":-404,"to":372}}
+{"slug":"han","name":"Han","parent":"warring-states-china","colour":"#868fcb","properties":{"from":-404,"to":-203}}
+{"slug":"magadha-shaishunaga-dynasty","name":"Magadha - Shaishunaga dynasty","parent":"mahajanapadas","colour":"#a4d7b1","properties":{"from":-404,"to":-334}}
+{"slug":"wei","name":"Wei","parent":"warring-states-china","colour":"#cb8686","properties":{"from":-404,"to":-204}}
+{"slug":"yuezhi","name":"Yuezhi","colour":"#cb86a3","properties":{"from":-404,"to":42}}
+{"slug":"zhao","name":"Zhao","parent":"warring-states-china","colour":"#9acb86","properties":{"from":-404,"to":-226}}
+{"slug":"minaeans","name":"Minaeans","colour":"#cb86a3","properties":{"from":-383,"to":-26}}
+{"slug":"zhongshan","name":"Zhongshan","parent":"warring-states-china","colour":"#95c6d3","properties":{"from":-366,"to":-292}}
+{"slug":"qataban","name":"Qataban","colour":"#cbc186","properties":{"from":-350,"to":183}}
+{"slug":"kingdom-of-bithynia","name":"Kingdom of Bithynia","colour":"#9995d3","properties":{"from":-333,"to":-67}}
+{"slug":"minyue","name":"Minyue","colour":"#d7a4cb","properties":{"from":-333,"to":-111}}
+{"slug":"cyrenaica","name":"Cyrenaica","colour":"#cba386","properties":{"from":-331,"to":-92}}
+{"slug":"ptolemaic-kingdom","name":"Ptolemaic Kingdom","colour":"#95c6d3","properties":{"from":-331,"to":-28}}
+{"slug":"epirote-league","name":"Epirote League","colour":"#cb8686","properties":{"from":-326,"to":-171}}
+{"slug":"kingdom-of-armenia","name":"Kingdom of Armenia","colour":"#9acb86","properties":{"from":-326,"to":646}}
+{"slug":"kingdom-of-lysimachus","name":"Kingdom of Lysimachus","colour":"#9acb86","properties":{"from":-323,"to":-282}}
+{"slug":"kalinga","name":"Kalinga","colour":"#d7a4cb","properties":{"from":-318,"to":-171}}
+{"slug":"maurya-empire","name":"Maurya Empire","colour":"#95abd3","properties":{"from":-318,"to":-171}}
+{"slug":"seleucid-empire","name":"Seleucid Empire","colour":"#d3bd95","properties":{"from":-318,"to":-64}}
+{"slug":"atropatene","name":"Atropatene","colour":"#86cbcb","properties":{"from":-307,"to":-165}}
+{"slug":"colchis","name":"Colchis","colour":"#9a86cb","properties":{"from":-301,"to":-231}}
+{"slug":"anuradhapura","name":"Anurādhapura","colour":"#cb86a3","properties":{"from":-291,"to":1017}}
+{"slug":"early-cheras","name":"Early Cheras","colour":"#cb8686","properties":{"from":-291,"to":305}}
+{"slug":"early-cholas","name":"Early Cholas","colour":"#cea4d7","properties":{"from":-291,"to":305}}
+{"slug":"early-pandyas","name":"Early Pandyas","colour":"#86cb8f","properties":{"from":-291,"to":305}}
+{"slug":"aetolian-league","name":"Aetolian League","colour":"#d3bd95","properties":{"from":-284,"to":-189}}
+{"slug":"kingdom-of-pontus","name":"Kingdom of Pontus","colour":"#95d3c6","properties":{"from":-281,"to":67}}
+{"slug":"achaean-league","name":"Achaean League","colour":"#9a86cb","properties":{"from":-279,"to":-145}}
+{"slug":"galatia","name":"Galatia","colour":"#cb8686","properties":{"from":-279,"to":-26}}
+{"slug":"kingdom-of-pergamon","name":"Kingdom of Pergamon","colour":"#cb86c1","properties":{"from":-279,"to":-127}}
+{"slug":"paphlagonia","name":"Paphlagonia","colour":"#d3bd95","properties":{"from":-279,"to":-127}}
+{"slug":"antigonid-macedonia","name":"Antigonid Macedonia","colour":"#a4d7c6","properties":{"from":-277,"to":-165}}
+{"slug":"kingdom-of-sophene","name":"Kingdom of Sophene","colour":"#9a86cb","properties":{"from":-256,"to":113}}
+{"slug":"greco-bactrian-kingdom","name":"Greco-Bactrian Kingdom","colour":"#ce95d3","properties":{"from":-247,"to":-127}}
+{"slug":"mayan-city-states","name":"Mayan City-States","colour":"#868fcb","properties":{"from":-247,"to":849}}
+{"slug":"kingdom-of-cappadocia","name":"Kingdom of Cappadocia","colour":"#9acb86","properties":{"from":-239,"to":22}}
+{"slug":"parthian-empire","name":"Parthian Empire","colour":"#86adcb","properties":{"from":-239,"to":237}}
+{"slug":"satavahana-dynasty","name":"Satavahana Dynasty","colour":"#99d395","properties":{"from":-225,"to":223}}
+{"slug":"mauretania","name":"Mauretania","colour":"#86cbcb","properties":{"from":-212,"to":42}}
+{"slug":"xiongnu","name":"Xiongnu","colour":"#cea4d7","properties":{"from":-208,"to":153}}
+{"slug":"nanyue","name":"Nanyue","colour":"#9995d3","properties":{"from":-206,"to":-111}}
+{"slug":"han-dynasty","name":"Han Dynasty","colour":"#95d3c6","properties":{"from":-202,"to":237}}
+{"slug":"gojoseon","name":"Gojoseon","colour":"#cb8686","properties":{"from":-197,"to":-92}}
+{"slug":"kingdom-of-numidia","name":"Kingdom of Numidia","colour":"#b495d3","properties":{"from":-197,"to":-47}}
+{"slug":"korean-jin","name":"Korean Jin","colour":"#d7aaa4","properties":{"from":-197,"to":-92}}
+{"slug":"shunga-empire","name":"Shunga Empire","colour":"#a4d1d7","properties":{"from":-170,"to":-67}}
+{"slug":"wusun","name":"Wusun","colour":"#86adcb","properties":{"from":-170,"to":450}}
+{"slug":"nabataeans","name":"Nabataeans","colour":"#9acb86","properties":{"from":-164,"to":105}}
+{"slug":"indo-scythians","name":"Indo-Scythians","colour":"#d7bfa4","properties":{"from":-144,"to":282}}
+{"slug":"judea","name":"Judea","colour":"#95d3c6","properties":{"from":-144,"to":5}}
+{"slug":"indo-greeks","name":"Indo-Greeks","colour":"#cbc186","properties":{"from":-126,"to":237}}
+{"slug":"great-yuan","name":"Great Yuan","colour":"#d7a4b4","properties":{"from":-110,"to":50}}
+{"slug":"himyarite-kingdom","name":"Himyarite Kingdom","colour":"#d7a4cb","properties":{"from":-110,"to":601}}
+{"slug":"byeonhan","name":"Byeonhan","colour":"#cb8686","properties":{"from":-91,"to":566}}
+{"slug":"dongye","name":"Dongye","colour":"#cbc186","properties":{"from":-91,"to":391}}
+{"slug":"jinhan","name":"Jinhan","colour":"#95c6d3","properties":{"from":-91,"to":377}}
+{"slug":"mahan","name":"Mahan","colour":"#b495d3","properties":{"from":-91,"to":346}}
+{"slug":"thracian-kingdom","name":"Thracian Kingdom","colour":"#cbc186","properties":{"from":-87,"to":50}}
+{"slug":"caucasian-albania","name":"Caucasian Albania","colour":"#86cbcb","properties":{"from":-63,"to":509}}
+{"slug":"caucasian-iberia","name":"Caucasian Iberia","colour":"#868fcb","properties":{"from":-63,"to":533}}
+{"slug":"kingdom-of-adiabene","name":"Kingdom of Adiabene","colour":"#b7cb86","properties":{"from":-63,"to":370}}
+{"slug":"kingdom-of-commagene","name":"Kingdom of Commagene","colour":"#86cbcb","properties":{"from":-63,"to":77}}
+{"slug":"kingdom-of-gordyene","name":"Kingdom of Gordyene","colour":"#a4d1d7","properties":{"from":-63,"to":259}}
+{"slug":"kingdom-of-osroene","name":"Kingdom of Osroene","colour":"#cb8686","properties":{"from":-63,"to":214}}
+{"slug":"lazica","name":"Lazica","colour":"#ced395","properties":{"from":-63,"to":545}}
+{"slug":"kingdom-of-axum","name":"Kingdom of Axum","colour":"#95c6d3","properties":{"from":-50,"to":946}}
+{"slug":"teotihuacan","name":"Teotihuacan","colour":"#a4bcd7","properties":{"from":-50,"to":704}}
+{"slug":"dong-okjeo","name":"Dong-okjeo","colour":"#cea4d7","properties":{"from":-36,"to":153}}
+{"slug":"goguryeo","name":"Goguryeo","colour":"#cb86a3","properties":{"from":-36,"to":681}}
+{"slug":"roman-empire","name":"Roman Empire","colour":"#d395bd","properties":{"from":-31,"to":394}}
+{"slug":"goths","name":"Goths","colour":"#b4d395","properties":{"from":30,"to":206}}
+{"slug":"kushan-empire","name":"Kushan Empire","colour":"#ce95d3","properties":{"from":43,"to":237}}
+{"slug":"western-satraps","name":"Western Satraps","colour":"#9a86cb","properties":{"from":43,"to":489}}
+{"slug":"southern-xiongnu","name":"Southern Xiongnu","colour":"#cb8686","properties":{"from":51,"to":105}}
+{"slug":"xianbei","name":"Xianbei","colour":"#86adcb","properties":{"from":60,"to":237}}
+{"slug":"pyu-city-states","name":"Pyu City-States","colour":"#d395a2","properties":{"from":84,"to":1045}}
+{"slug":"huns","name":"Huns","colour":"#d395a2","properties":{"from":106,"to":425}}
+{"slug":"protectorate-of-the-western-regions","name":"Protectorate of the Western Regions","colour":"#cb86a3","properties":{"from":117,"to":601}}
+{"slug":"burgundians","name":"Burgundians","colour":"#99d395","properties":{"from":154,"to":409}}
+{"slug":"norse","name":"Norse","colour":"#b495d3","properties":{"from":161,"to":522}}
+{"slug":"cao-cao","name":"Cao Cao","colour":"#d3bd95","properties":{"from":197,"to":223}}
+{"slug":"champa","name":"Champa","colour":"#d395bd","properties":{"from":197,"to":1652}}
+{"slug":"champa-2","name":"Chámpa","colour":"#cba386","properties":{"from":207,"to":874}}
+{"slug":"gothia","name":"Gothia","colour":"#d7d5a4","properties":{"from":207,"to":382}}
+{"slug":"alemanni","name":"Alemanni","colour":"#d7d5a4","properties":{"from":215,"to":461}}
+{"slug":"sasanian-empire","name":"Sasanian Empire","colour":"#a4d7c6","properties":{"from":215,"to":643}}
+{"slug":"eastern-kushans","name":"Eastern Kushans","colour":"#cb8686","properties":{"from":238,"to":346}}
+{"slug":"ripuarian-franks","name":"Ripuarian Franks","colour":"#cbc186","properties":{"from":238,"to":509}}
+{"slug":"indo-sasanian-empire","name":"Indo-Sasanian Empire","colour":"#ce95d3","properties":{"from":260,"to":357}}
+{"slug":"vakataka-kingdom","name":"Vakataka Kingdom","colour":"#d3bd95","properties":{"from":260,"to":554}}
+{"slug":"tamna","name":"Tamna","colour":"#d395bd","properties":{"from":263,"to":1278}}
+{"slug":"western-jin","name":"Western Jin","colour":"#add7a4","properties":{"from":265,"to":425}}
+{"slug":"lakhmid-kingdom","name":"Lakhmid Kingdom","colour":"#cb8686","properties":{"from":270,"to":633}}
+{"slug":"late-pallava-empire","name":"Late Pallava Empire","colour":"#9a86cb","properties":{"from":283,"to":805}}
+{"slug":"saxons","name":"Saxons","colour":"#cb8686","properties":{"from":283,"to":799}}
+{"slug":"tuyuhun","name":"Tuyuhun","colour":"#9acb86","properties":{"from":287,"to":665}}
+{"slug":"gupta-empire","name":"Gupta Empire","colour":"#cb8686","properties":{"from":324,"to":554}}
+{"slug":"vandals","name":"Vandals","colour":"#a4d7c6","properties":{"from":337,"to":438}}
+{"slug":"alodia","name":"Alodia","colour":"#a4d1d7","properties":{"from":347,"to":1506}}
+{"slug":"baekje","name":"Baekje","colour":"#95abd3","properties":{"from":347,"to":660}}
+{"slug":"makuria","name":"Makuria","colour":"#9995d3","properties":{"from":347,"to":1414}}
+{"slug":"nobatia","name":"Nobatia","colour":"#d7d5a4","properties":{"from":347,"to":655}}
+{"slug":"kadamba-empire","name":"Kadamba Empire","colour":"#86cb8f","properties":{"from":353,"to":554}}
+{"slug":"kalabhra-dynasty","name":"Kalabhra Dynasty","colour":"#9acb86","properties":{"from":353,"to":601}}
+{"slug":"kamarupa-kingdom","name":"Kamarupa Kingdom","colour":"#86cbad","properties":{"from":353,"to":1138}}
+{"slug":"kidarites","name":"Kidarites","colour":"#9995d3","properties":{"from":358,"to":450}}
+{"slug":"salian-franks","name":"Salian Franks","colour":"#cb8686","properties":{"from":358,"to":509}}
+{"slug":"tarumanagara","name":"Tarumanagara","colour":"#b4d395","properties":{"from":367,"to":673}}
+{"slug":"silla","name":"Silla","colour":"#d3bd95","properties":{"from":378,"to":681}}
+{"slug":"angles","name":"Angles","colour":"#b495d3","properties":{"from":387,"to":479}}
+{"slug":"later-liang","name":"Later Liang","colour":"#868fcb","properties":{"from":387,"to":406}}
+{"slug":"later-qin","name":"Later Qin","colour":"#86cb8f","properties":{"from":387,"to":416}}
+{"slug":"later-yan","name":"Later Yan","colour":"#cbc186","properties":{"from":387,"to":1219}}
+{"slug":"northern-wei","name":"Northern Wei","colour":"#b495d3","properties":{"from":387,"to":533}}
+{"slug":"western-qin","name":"Western Qin","colour":"#cb8686","properties":{"from":387,"to":438}}
+{"slug":"xionites","name":"Xionites","colour":"#cbc186","properties":{"from":387,"to":401}}
+{"slug":"eastern-roman-empire","name":"Eastern Roman Empire","colour":"#86cbad","properties":{"from":395,"to":632}}
+{"slug":"western-roman-empire","name":"Western Roman Empire","colour":"#9995d3","properties":{"from":395,"to":475}}
+{"slug":"visigoths","name":"Visigoths","colour":"#cba386","properties":{"from":396,"to":425}}
+{"slug":"northern-liang","name":"Northern Liang","colour":"#95c6d3","properties":{"from":397,"to":440}}
+{"slug":"southern-liang","name":"Southern Liang","colour":"#86cbcb","properties":{"from":397,"to":413}}
+{"slug":"rouran-khaganate","name":"Rouran Khaganate","colour":"#86cbcb","properties":{"from":402,"to":554}}
+{"slug":"white-huns","name":"White Huns","colour":"#ce95d3","properties":{"from":410,"to":560}}
+{"slug":"burgundian-kingdom","name":"Burgundian Kingdom","colour":"#d3bd95","properties":{"from":414,"to":660}}
+{"slug":"kingdom-of-the-suebi","name":"Kingdom of the Suebi","colour":"#ce95d3","properties":{"from":414,"to":586}}
+{"slug":"hunnic-empire","name":"Hunnic Empire","colour":"#99d395","properties":{"from":426,"to":673}}
+{"slug":"visigothic-kingdom","name":"Visigothic Kingdom","colour":"#868fcb","properties":{"from":426,"to":723}}
+{"slug":"brythonic-kingdoms","name":"Brythonic Kingdoms","colour":"#a4d7b1","properties":{"from":439,"to":1284}}
+{"slug":"brythons","name":"Brythons","parent":"brythonic-kingdoms","colour":"#d7d5a4","properties":{"from":439,"to":1235}}
+{"slug":"gaels","name":"Gaels","colour":"#9995d3","properties":{"from":439,"to":1608}}
+{"slug":"vandal-kingdom","name":"Vandal Kingdom","colour":"#868fcb","properties":{"from":439,"to":533}}
+{"slug":"anglo-saxon-england","name":"Anglo-Saxon England","colour":"#95c6d3","properties":{"from":441,"to":935}}
+{"slug":"merovingian-empire","name":"Merovingian Empire","colour":"#ce95d3","properties":{"from":462,"to":717}}
+{"slug":"kingdom-of-the-franks","name":"Kingdom of the Franks","parent":"merovingian-empire","colour":"#add7a4","properties":{"from":462,"to":849}}
+{"slug":"kingdom-of-thuringia","name":"Kingdom of Thuringia","colour":"#86cb8f","properties":{"from":476,"to":533}}
+{"slug":"maitraka-dynasty","name":"Maitraka Dynasty","colour":"#cb8686","properties":{"from":476,"to":731}}
+{"slug":"lombards","name":"Lombards","colour":"#86adcb","properties":{"from":480,"to":586}}
+{"slug":"southern-qi","name":"Southern Qi","colour":"#a4d7b1","properties":{"from":480,"to":509}}
+{"slug":"kingdom-of-kent","name":"Kingdom of Kent","parent":"anglo-saxon-england","colour":"#d7bfa4","properties":{"from":490,"to":762}}
+{"slug":"kingdom-of-sussex","name":"Kingdom of Sussex","parent":"anglo-saxon-england","colour":"#cb86c1","properties":{"from":490,"to":771}}
+{"slug":"ostrogothic-kingdom","name":"Ostrogothic Kingdom","colour":"#ce95d3","properties":{"from":500,"to":560}}
+{"slug":"ghassanids","name":"Ghassanids","colour":"#cbc186","properties":{"from":510,"to":633}}
+{"slug":"wihtgar","name":"Wihtgar","colour":"#868fcb","properties":{"from":523,"to":792}}
+{"slug":"kingdom-of-deira","name":"Kingdom of Deira","parent":"anglo-saxon-england","colour":"#b7cb86","properties":{"from":534,"to":633}}
+{"slug":"kingdom-of-east-anglia","name":"Kingdom of East Anglia","parent":"anglo-saxon-england","colour":"#95d3ab","properties":{"from":534,"to":869}}
+{"slug":"kingdom-of-essex","name":"Kingdom of Essex","parent":"anglo-saxon-england","colour":"#86adcb","properties":{"from":534,"to":665}}
+{"slug":"kingdom-of-lindsey","name":"Kingdom of Lindsey","colour":"#a4bcd7","properties":{"from":534,"to":625}}
+{"slug":"kingdom-of-mercia","name":"Kingdom of Mercia","parent":"anglo-saxon-england","colour":"#cb8686","properties":{"from":534,"to":925}}
+{"slug":"kingdom-of-wessex","name":"Kingdom of Wessex","parent":"anglo-saxon-england","colour":"#cbc186","properties":{"from":534,"to":935}}
+{"slug":"bavarians","name":"Bavarians","colour":"#86cb8f","properties":{"from":540,"to":787}}
+{"slug":"dal-riata","name":"Dál Riata","colour":"#cb86a3","properties":{"from":540,"to":899}}
+{"slug":"kingdom-of-brycheiniog","name":"Kingdom of Brycheiniog","parent":"brythonic-kingdoms","colour":"#86adcb","properties":{"from":540,"to":1084}}
+{"slug":"kingdom-of-gwent","name":"Kingdom of Gwent","parent":"brythonic-kingdoms","colour":"#b786cb","properties":{"from":540,"to":1055}}
+{"slug":"kingdom-of-gwynedd","name":"Kingdom of Gwynedd","parent":"brythonic-kingdoms","colour":"#86adcb","properties":{"from":540,"to":1284}}
+{"slug":"kingdom-of-morgannwg","name":"Kingdom of Morgannwg","parent":"brythonic-kingdoms","colour":"#d3a295","properties":{"from":540,"to":1055}}
+{"slug":"kingdom-of-powys","name":"Kingdom of Powys","parent":"brythonic-kingdoms","colour":"#b786cb","properties":{"from":540,"to":1168}}
+{"slug":"yamato","name":"Yamato","colour":"#d7bfa4","properties":{"from":540,"to":1187}}
+{"slug":"early-ly-dynasty","name":"Early Lý Dynasty","colour":"#b786cb","properties":{"from":546,"to":601}}
+{"slug":"chalukya-dynasty","name":"Chalukya Dynasty","colour":"#95abd3","properties":{"from":555,"to":756}}
+{"slug":"classic-veracruz-culture","name":"Classic Veracruz Culture","colour":"#c3d7a4","properties":{"from":555,"to":1235}}
+{"slug":"kingdom-of-bernicia","name":"Kingdom of Bernicia","parent":"anglo-saxon-england","colour":"#9995d3","properties":{"from":555,"to":633}}
+{"slug":"maukhari-dynasty","name":"Maukhari Dynasty","colour":"#d3bd95","properties":{"from":555,"to":611}}
+{"slug":"yenisei-kyrgyz","name":"Yenisei Kyrgyz","colour":"#b786cb","properties":{"from":555,"to":1219}}
+{"slug":"avar-khaganate","name":"Avar Khaganate","colour":"#cb8686","properties":{"from":561,"to":805}}
+{"slug":"turk-shahis","name":"Turk Shahis","colour":"#b7cb86","properties":{"from":561,"to":874}}
+{"slug":"duchy-of-thuringia","name":"Duchy of Thuringia","colour":"#a4d7c6","properties":{"from":567,"to":723}}
+{"slug":"georgia","name":"Georgia","colour":"#95d3ab","properties":{"from":567,"to":2024}}
+{"slug":"duchy-of-benevento","name":"Duchy of Benevento","colour":"#86cb8f","properties":{"from":577,"to":1084}}
+{"slug":"hwicce","name":"Hwicce","parent":"anglo-saxon-england","colour":"#86cb8f","properties":{"from":577,"to":627}}
+{"slug":"breton-kingdoms","name":"Breton Kingdoms","colour":"#868fcb","properties":{"from":587,"to":824}}
+{"slug":"eastern-gokturks","name":"Eastern Göktürks","colour":"#cb8686","properties":{"from":587,"to":632}}
+{"slug":"kingdom-of-italy","name":"Kingdom of Italy","colour":"#cbc186","properties":{"from":587,"to":1946}}
+{"slug":"sui-dynasty","name":"Sui Dynasty","colour":"#d7a4cb","properties":{"from":587,"to":627}}
+{"slug":"western-gokturks","name":"Western Göktürks","colour":"#d3bd95","properties":{"from":587,"to":660}}
+{"slug":"karkota-dynasty","name":"Karkota Dynasty","colour":"#cb8686","properties":{"from":592,"to":859}}
+{"slug":"kingdom-of-dunoting","name":"Kingdom of Dunoting","parent":"brythonic-kingdoms","colour":"#cb8686","properties":{"from":592,"to":625}}
+{"slug":"kingdom-of-rheged","name":"Kingdom of Rheged","parent":"brythonic-kingdoms","colour":"#b786cb","properties":{"from":592,"to":646}}
+{"slug":"pandya-dynasty","name":"Pandya Dynasty","colour":"#ced395","properties":{"from":592,"to":921}}
+{"slug":"dumnonia","name":"Dumnonia","parent":"brythonic-kingdoms","colour":"#cea4d7","properties":{"from":602,"to":709}}
+{"slug":"magna-frisia","name":"Magna Frisia","colour":"#d7bfa4","properties":{"from":602,"to":771}}
+{"slug":"frisia-kingdom","name":"Frisia Kingdom","colour":"#cb8686","properties":{"from":612,"to":717}}
+{"slug":"kingdom-of-northumbria","name":"Kingdom of Northumbria","parent":"anglo-saxon-england","colour":"#99d395","properties":{"from":612,"to":935}}
+{"slug":"chenla","name":"Chenla","colour":"#ced395","properties":{"from":617,"to":717}}
+{"slug":"tang-dynasty","name":"Tang Dynasty","colour":"#95abd3","properties":{"from":623,"to":910}}
+{"slug":"tibetan-empire","name":"Tibetan Empire","colour":"#d7aaa4","properties":{"from":623,"to":849}}
+{"slug":"kashmir","name":"Kashmir","colour":"#95d3ab","properties":{"from":626,"to":1343}}
+{"slug":"aquitaine","name":"Aquitaine","colour":"#d7bfa4","properties":{"from":629,"to":895}}
+{"slug":"khazaria","name":"Khazaria","colour":"#ce95d3","properties":{"from":630,"to":979}}
+{"slug":"byzantine-empire","name":"Byzantine Empire","colour":"#868fcb","properties":{"from":633,"to":1474}}
+{"slug":"kingdom-of-lazica","name":"Kingdom of Lazica","colour":"#cb8686","properties":{"from":638,"to":777}}
+{"slug":"lavo-kingdom","name":"Lavo Kingdom","colour":"#ce95d3","properties":{"from":638,"to":1394}}
+{"slug":"dabuyid-dynasty","name":"Dabuyid Dynasty","colour":"#cb8686","properties":{"from":644,"to":756}}
+{"slug":"strathclyde","name":"Strathclyde","parent":"brythonic-kingdoms","colour":"#ce95d3","properties":{"from":644,"to":1033}}
+{"slug":"khadga-dynasty","name":"Khadga Dynasty","colour":"#86adcb","properties":{"from":656,"to":704}}
+{"slug":"umayyad-caliphate","name":"Umayyad Caliphate","colour":"#a4bcd7","properties":{"from":656,"to":756}}
+{"slug":"carantania","name":"Carantania","colour":"#c3d7a4","properties":{"from":661,"to":749}}
+{"slug":"haripunjaya","name":"Haripuñjaya","colour":"#95d3c6","properties":{"from":661,"to":1293}}
+{"slug":"turks","name":"Turks","colour":"#9a86cb","properties":{"from":666,"to":756}}
+{"slug":"galuh-kingdom","name":"Galuh Kingdom","colour":"#d7aaa4","properties":{"from":674,"to":1481}}
+{"slug":"srivijaya","name":"Srivijaya","colour":"#a4d7c6","properties":{"from":674,"to":1293}}
+{"slug":"sunda-kingdom","name":"Sunda Kingdom","colour":"#b786cb","properties":{"from":674,"to":1578}}
+{"slug":"volga-bulgaria","name":"Volga Bulgaria","colour":"#add7a4","properties":{"from":674,"to":1235}}
+{"slug":"abd-allah-ibn-al-zubayr","name":"Abd Allah ibn al-Zubayr","colour":"#cb8686","properties":{"from":682,"to":704}}
+{"slug":"first-bulgarian-empire","name":"First Bulgarian Empire","colour":"#95d3c6","properties":{"from":682,"to":1017}}
+{"slug":"principality-of-iberia","name":"Principality of Iberia","colour":"#ced395","properties":{"from":682,"to":740}}
+{"slug":"unified-silla","name":"Unified Silla","colour":"#d3a295","properties":{"from":682,"to":935}}
+{"slug":"cyprus-condominium","name":"Cyprus Condominium","colour":"#cbc186","properties":{"from":692,"to":959}}
+{"slug":"turgesh","name":"Türgesh","colour":"#d7a4cb","properties":{"from":692,"to":749}}
+{"slug":"balhae","name":"Balhae","colour":"#9a86cb","properties":{"from":705,"to":925}}
+{"slug":"republic-of-venice","name":"Republic of Venice","colour":"#86adcb","properties":{"from":705,"to":1796}}
+{"slug":"cornwall","name":"Cornwall","parent":"brythonic-kingdoms","colour":"#95d3ab","properties":{"from":710,"to":946}}
+{"slug":"carolingian-empire","name":"Carolingian Empire","colour":"#d7bfa4","properties":{"from":718,"to":989}}
+{"slug":"land-chenla","name":"Land Chenla","colour":"#d7bfa4","properties":{"from":718,"to":805}}
+{"slug":"water-chenla","name":"Water Chenla","colour":"#86cbcb","properties":{"from":718,"to":805}}
+{"slug":"kingdom-of-asturias","name":"Kingdom of Asturias","colour":"#d7a4cb","properties":{"from":724,"to":925}}
+{"slug":"gurjara-pratihara-dynasty","name":"Gurjara-Pratihara Dynasty","colour":"#86adcb","properties":{"from":732,"to":1039}}
+{"slug":"duchy-of-croatia","name":"Duchy of Croatia","colour":"#cb8686","properties":{"from":741,"to":925}}
+{"slug":"mataram-kingdom","name":"Mataram Kingdom","colour":"#b7cb86","properties":{"from":741,"to":1009}}
+{"slug":"nanzhao","name":"Nanzhao","colour":"#cb8686","properties":{"from":741,"to":910}}
+{"slug":"abbasid-caliphate","name":"Abbasid Caliphate","colour":"#cb86a3","properties":{"from":750,"to":1259}}
+{"slug":"emirate-of-nekor","name":"Emirate of Nekor","colour":"#a4a6d7","properties":{"from":750,"to":1027}}
+{"slug":"kimek-kipchak-confederation","name":"Kimek-Kipchak confederation","colour":"#868fcb","properties":{"from":750,"to":1235}}
+{"slug":"oghuz-turks","name":"Oghuz Turks","colour":"#d3bd95","properties":{"from":750,"to":1055}}
+{"slug":"pala-empire","name":"Pala Empire","colour":"#add7a4","properties":{"from":750,"to":1168}}
+{"slug":"uyghur-khaganate","name":"Uyghur Khaganate","colour":"#b7cb86","properties":{"from":750,"to":849}}
+{"slug":"papal-states","name":"Papal States","colour":"#cb8686","properties":{"from":755,"to":1870}}
+{"slug":"rashtrakuta-dynasty","name":"Rashtrakuta Dynasty","colour":"#95d3c6","properties":{"from":755,"to":989}}
+{"slug":"emirate-of-cordoba","name":"Emirate of Córdoba","colour":"#95abd3","properties":{"from":757,"to":935}}
+{"slug":"duchy-of-naples","name":"Duchy of Naples","colour":"#cea4d7","properties":{"from":763,"to":1138}}
+{"slug":"kingdom-of-france","name":"Kingdom of France","colour":"#95d3c6","properties":{"from":990,"to":1791}}
+{"slug":"duchy-of-gascony","name":"Duchy of Gascony","parent":"kingdom-of-france","colour":"#cb8686","properties":{"from":768,"to":1065}}
+{"slug":"principality-of-serbia","name":"Principality of Serbia","colour":"#ce95d3","properties":{"from":768,"to":961}}
+{"slug":"barghawata-conference","name":"Barghawata Conference","colour":"#b4d395","properties":{"from":793,"to":1065}}
+{"slug":"ghana-empire","name":"Ghana Empire","colour":"#b7cb86","properties":{"from":793,"to":1235}}
+{"slug":"idrisids","name":"Idrisids","colour":"#d3a295","properties":{"from":793,"to":979}}
+{"slug":"obotrites","name":"Obotrites","colour":"#95abd3","properties":{"from":793,"to":946}}
+{"slug":"qarlugs","name":"Qarlugs","colour":"#86cbcb","properties":{"from":793,"to":849}}
+{"slug":"viking-city-states","name":"Viking City-States","colour":"#cb86a3","properties":{"from":793,"to":1332}}
+{"slug":"aghlabid-dynasty","name":"Aghlabid Dynasty","colour":"#95d3ab","properties":{"from":800,"to":910}}
+{"slug":"khmer-empire","name":"Khmer Empire","colour":"#b7cb86","properties":{"from":800,"to":1867}}
+{"slug":"great-moravia","name":"Great Moravia","colour":"#9a86cb","properties":{"from":814,"to":910}}
+{"slug":"kingdom-of-the-iberians","name":"Kingdom of the Iberians","colour":"#cbc186","properties":{"from":814,"to":999}}
+{"slug":"kingdom-of-brittany","name":"Kingdom of Brittany","colour":"#b786cb","properties":{"from":825,"to":921}}
+{"slug":"shirvan","name":"Shirvan","colour":"#9a86cb","properties":{"from":825,"to":1539}}
+{"slug":"county-of-aragon","name":"County of Aragon","colour":"#d395bd","properties":{"from":830,"to":921}}
+{"slug":"emirate-of-crete","name":"Emirate of Crete","colour":"#d7a4b4","properties":{"from":830,"to":960}}
+{"slug":"magyars","name":"Magyars","colour":"#d3bd95","properties":{"from":840,"to":910}}
+{"slug":"principality-of-capua","name":"Principality of Capua","colour":"#9a86cb","properties":{"from":840,"to":1065}}
+{"slug":"principality-of-salerno","name":"Principality of Salerno","colour":"#95d3c6","properties":{"from":840,"to":1084}}
+{"slug":"chola-empire","name":"Chola Empire","colour":"#d395a2","properties":{"from":850,"to":1259}}
+{"slug":"east-franks","name":"East Franks","parent":"carolingian-empire","colour":"#a4d7b1","properties":{"from":850,"to":910}}
+{"slug":"emirate-of-sicily","name":"Emirate of Sicily","colour":"#ce95d3","properties":{"from":850,"to":1093}}
+{"slug":"kara-khanids","name":"Kara-Khanids","colour":"#cb8686","properties":{"from":850,"to":1045}}
+{"slug":"later-mayan-city-states","name":"Later Mayan City-States","colour":"#b4d395","properties":{"from":850,"to":1546}}
+{"slug":"pagan-kingdom","name":"Pagan Kingdom","colour":"#9a86cb","properties":{"from":850,"to":1293}}
+{"slug":"tibetans","name":"Tibetans","colour":"#9a86cb","properties":{"from":850,"to":1259}}
+{"slug":"west-franks","name":"West Franks","parent":"carolingian-empire","colour":"#86adcb","properties":{"from":850,"to":989}}
+{"slug":"ganzhou-kingdom","name":"Ganzhou Kingdom","colour":"#cbc186","properties":{"from":860,"to":1039}}
+{"slug":"qocho-kingdom","name":"Qocho Kingdom","colour":"#a4d7c6","properties":{"from":860,"to":1138}}
+{"slug":"sind-habbari-dynasty","name":"Sind-Habbari Dynasty","colour":"#cb8686","properties":{"from":860,"to":1201}}
+{"slug":"county-of-ribagorza","name":"County of Ribagorza","colour":"#cbc186","properties":{"from":866,"to":1084}}
+{"slug":"giudicato-of-arborea","name":"Giudicato of Arborea","colour":"#d7bfa4","properties":{"from":866,"to":1421}}
+{"slug":"giudicato-of-cagliari","name":"Giudicato of Cagliari","colour":"#95d3ab","properties":{"from":866,"to":1187}}
+{"slug":"giudicato-of-gallura","name":"Giudicato of Gallura","colour":"#d7aaa4","properties":{"from":866,"to":1209}}
+{"slug":"giudicato-of-logudoro","name":"Giudicato of Logudoro","colour":"#b786cb","properties":{"from":866,"to":1259}}
+{"slug":"old-kingdom-of-norway","name":"Old Kingdom of Norway","colour":"#95d3ab","properties":{"from":866,"to":1401}}
+{"slug":"zaydi-alid-dynasties","name":"Zaydi Alid dynasties","colour":"#95c6d3","properties":{"from":866,"to":935}}
+{"slug":"ziyadid-dynasty","name":"Ziyadid dynasty","colour":"#86cb8f","properties":{"from":866,"to":1138}}
+{"slug":"county-of-urgell","name":"County of Urgell","colour":"#9acb86","properties":{"from":870,"to":1808}}
+{"slug":"county-of-pallars","name":"County of Pallars","colour":"#d395bd","properties":{"from":875,"to":1014}}
+{"slug":"toltec","name":"Toltec","colour":"#cb86c1","properties":{"from":875,"to":1187}}
+{"slug":"tulunids","name":"Tulunids","colour":"#d3bd95","properties":{"from":875,"to":910}}
+{"slug":"danelaw","name":"Danelaw","colour":"#cb8686","properties":{"from":878,"to":959}}
+{"slug":"kingdom-of-seisyllwg","name":"Kingdom of Seisyllwg","parent":"brythonic-kingdoms","colour":"#95d3ab","properties":{"from":878,"to":959}}
+{"slug":"kievan-rus","name":"Kievan Rus'","colour":"#99d395","properties":{"from":882,"to":1240}}
+{"slug":"bagratid-armenia","name":"Bagratid Armenia","colour":"#d7bfa4","properties":{"from":886,"to":1045}}
+{"slug":"samanid-empire","name":"Samanid Empire","colour":"#d7aaa4","properties":{"from":886,"to":999}}
+{"slug":"upper-burgundy","name":"Upper Burgundy","parent":"carolingian-empire","colour":"#ce95d3","properties":{"from":887,"to":959}}
+{"slug":"kingdom-of-khotan","name":"Kingdom of Khotan","colour":"#b7cb86","properties":{"from":888,"to":1009}}
+{"slug":"hubaekje","name":"Hubaekje","colour":"#9acb86","properties":{"from":892,"to":935}}
+{"slug":"county-of-rosellon","name":"County of Rosellón","colour":"#ce95d3","properties":{"from":896,"to":1176}}
+{"slug":"duchy-of-bohemia","name":"Duchy of Bohemia","colour":"#cb8686","properties":{"from":896,"to":1002}}
+{"slug":"county-of-barcelona","name":"County of Barcelona","colour":"#9a86cb","properties":{"from":898,"to":1168}}
+{"slug":"county-of-berga","name":"County of Berga","colour":"#ced395","properties":{"from":898,"to":1235}}
+{"slug":"county-of-besalu","name":"County of Besalú","colour":"#cb8686","properties":{"from":898,"to":989}}
+{"slug":"nitra","name":"Nitra","colour":"#95abd3","properties":{"from":898,"to":910}}
+{"slug":"sajid-dynasty","name":"Sajid Dynasty","colour":"#cbc186","properties":{"from":898,"to":935}}
+{"slug":"qarmatians","name":"Qarmatians","colour":"#d7aaa4","properties":{"from":899,"to":1071}}
+{"slug":"chandra-dynasty","name":"Chandra Dynasty","colour":"#86cbcb","properties":{"from":900,"to":1055}}
+{"slug":"kingdom-of-alba","name":"Kingdom of Alba","colour":"#868fcb","properties":{"from":900,"to":1293}}
+{"slug":"kingdom-of-lower-burgundy","name":"Kingdom of Lower Burgundy","parent":"carolingian-empire","colour":"#cbc186","properties":{"from":900,"to":935}}
+{"slug":"principality-of-hungary","name":"Principality of Hungary","colour":"#cb86c1","properties":{"from":900,"to":999}}
+{"slug":"chimor","name":"Chimor","colour":"#c3d7a4","properties":{"from":911,"to":1187}}
+{"slug":"fatimid-caliphate","name":"Fatimid Caliphate","colour":"#cbc186","properties":{"from":911,"to":1176}}
+{"slug":"kingdom-of-leon","name":"Kingdom of León","colour":"#cb8686","properties":{"from":911,"to":1235}}
+{"slug":"kingdom-of-vaspurakan","name":"Kingdom of Vaspurakan","colour":"#cb8686","properties":{"from":911,"to":1027}}
+{"slug":"liao-dynasty","name":"Liao Dynasty","colour":"#cb8686","properties":{"from":911,"to":1125}}
+{"slug":"duchy-of-normandy","name":"Duchy of Normandy","parent":"kingdom-of-france","colour":"#cb86a3","properties":{"from":922,"to":1071}}
+{"slug":"early-balinese-kingdoms","name":"Early Balinese Kingdoms","colour":"#cb8686","properties":{"from":922,"to":1343}}
+{"slug":"goryeo","name":"Goryeo","colour":"#ced395","properties":{"from":922,"to":1394}}
+{"slug":"holy-roman-empire","name":"Holy Roman Empire","colour":"#d3bd95","properties":{"from":922,"to":1806}}
+{"slug":"kingdom-of-croatia","name":"Kingdom of Croatia","colour":"#ce95d3","properties":{"from":926,"to":1098}}
+{"slug":"buyid-dynasty","name":"Buyid Dynasty","colour":"#c3d7a4","properties":{"from":936,"to":1055}}
+{"slug":"caliphate-of-cordoba","name":"Caliphate of Córdoba","colour":"#86cbcb","properties":{"from":936,"to":1071}}
+{"slug":"hamdanid-emirates","name":"Hamdanid Emirates","colour":"#ce95d3","properties":{"from":936,"to":1259}}
+{"slug":"icelandic-commonwealth","name":"Icelandic Commonwealth","colour":"#b4d395","properties":{"from":936,"to":1271}}
+{"slug":"kingdom-of-arles","name":"Kingdom of Arles","parent":"kingdom-of-france","colour":"#cb8686","properties":{"from":936,"to":1384}}
+{"slug":"kingdom-of-denmark","name":"Kingdom of Denmark","colour":"#b9a4d7","properties":{"from":936,"to":1406}}
+{"slug":"kingdom-of-england","name":"Kingdom of England","colour":"#86cb8f","properties":{"from":936,"to":1708}}
+{"slug":"chaulukya-dynasty","name":"Chaulukya Dynasty","colour":"#cbc186","properties":{"from":947,"to":1249}}
+{"slug":"duchy-of-brittany","name":"Duchy of Brittany","parent":"kingdom-of-france","colour":"#ce95d3","properties":{"from":947,"to":1491}}
+{"slug":"jaemtland","name":"Jaemtland","colour":"#9995d3","properties":{"from":947,"to":1187}}
+{"slug":"kingdom-of-dali","name":"Kingdom of Dali","colour":"#d395bd","properties":{"from":947,"to":1259}}
+{"slug":"ngo-dynasty","name":"Ngô Dynasty","colour":"#cb8686","properties":{"from":947,"to":1406}}
+{"slug":"zagwe-dynasty","name":"Zagwe dynasty","colour":"#cb8686","properties":{"from":947,"to":1271}}
+{"slug":"chandela-kingdom","name":"Chandela Kingdom","colour":"#cb8686","properties":{"from":960,"to":1313}}
+{"slug":"republic-of-amalfi","name":"Republic of Amalfi","colour":"#cb8686","properties":{"from":960,"to":1033}}
+{"slug":"utpala-dynasty","name":"Utpala Dynasty","colour":"#9a86cb","properties":{"from":960,"to":1002}}
+{"slug":"kingdom-of-castile","name":"Kingdom of Castile","colour":"#d7a4cb","properties":{"from":961,"to":1235}}
+{"slug":"northern-song","name":"Northern Song","colour":"#95c6d3","properties":{"from":961,"to":1027}}
+{"slug":"ghaznavid-empire","name":"Ghaznavid Empire","colour":"#95abd3","properties":{"from":962,"to":1209}}
+{"slug":"kingdom-of-poland","name":"Kingdom of Poland","colour":"#a4d1d7","properties":{"from":962,"to":1449}}
+{"slug":"chauhan-dynasty","name":"Chauhan Dynasty","colour":"#d7bfa4","properties":{"from":980,"to":1201}}
+{"slug":"kingdom-of-sweden","name":"Kingdom of Sweden","colour":"#cbc186","properties":{"from":980,"to":2024}}
+{"slug":"paramara-dynasty","name":"Paramara Dynasty","colour":"#b786cb","properties":{"from":980,"to":1235}}
+{"slug":"western-chalukya-empire","name":"Western Chalukya Empire","colour":"#c3d7a4","properties":{"from":980,"to":1187}}
+{"slug":"county-of-anjou","name":"County of Anjou","parent":"kingdom-of-france","colour":"#d7bfa4","properties":{"from":990,"to":1332}}
+{"slug":"county-of-blois","name":"County of Blôis","parent":"kingdom-of-france","colour":"#ce95d3","properties":{"from":990,"to":1401}}
+{"slug":"county-of-champagne","name":"County of Champagne","parent":"kingdom-of-france","colour":"#86adcb","properties":{"from":990,"to":1284}}
+{"slug":"county-of-flanders","name":"County of Flanders","parent":"kingdom-of-france","colour":"#cb8686","properties":{"from":990,"to":1384}}
+{"slug":"county-of-maine","name":"County of Maine","parent":"kingdom-of-france","colour":"#95d3c6","properties":{"from":990,"to":1481}}
+{"slug":"county-of-osona","name":"County of Osona","colour":"#a4d1d7","properties":{"from":990,"to":1110}}
+{"slug":"county-of-rouergue","name":"County of Rouergue","parent":"kingdom-of-france","colour":"#d3bd95","properties":{"from":990,"to":1065}}
+{"slug":"county-of-toulouse","name":"County of Toulouse","parent":"kingdom-of-france","colour":"#86cbcb","properties":{"from":990,"to":1249}}
+{"slug":"county-of-vermandois","name":"County of Vermandois","parent":"kingdom-of-france","colour":"#ce95d3","properties":{"from":990,"to":1215}}
+{"slug":"county-of-vexin","name":"County of Vexin","parent":"kingdom-of-france","colour":"#d7bfa4","properties":{"from":990,"to":1084}}
+{"slug":"duchy-of-aquitaine","name":"Duchy of Aquitaine","parent":"kingdom-of-france","colour":"#868fcb","properties":{"from":990,"to":1439}}
+{"slug":"seljuk-dynasty","name":"Seljuk Dynasty","colour":"#9acb86","properties":{"from":990,"to":1039}}
+{"slug":"western-xia","name":"Western Xia","colour":"#868fcb","properties":{"from":990,"to":1226}}
+{"slug":"county-of-ampuria","name":"County of Ampuria","colour":"#95d3c6","properties":{"from":1000,"to":1414}}
+{"slug":"kingdom-of-hungary","name":"Kingdom of Hungary","colour":"#86cb8f","properties":{"from":1000,"to":1546}}
+{"slug":"duchy-of-burgundy","name":"Duchy of Burgundy","parent":"kingdom-of-france","colour":"#cea4d7","properties":{"from":1003,"to":1481}}
+{"slug":"lohara-dynasty","name":"Lohara Dynasty","colour":"#9a86cb","properties":{"from":1003,"to":1259}}
+{"slug":"county-of-nevers","name":"County of Nevers","parent":"kingdom-of-france","colour":"#d3bd95","properties":{"from":1010,"to":1520}}
+{"slug":"kingdom-of-georgia","name":"Kingdom of Georgia","colour":"#95abd3","properties":{"from":1010,"to":1802}}
+{"slug":"republic-of-genoa","name":"Republic of Genoa","colour":"#cb8686","properties":{"from":1010,"to":1795}}
+{"slug":"republic-of-pisa","name":"Republic of Pisa","colour":"#86adcb","properties":{"from":1010,"to":1401}}
+{"slug":"taifas-of-iberia","name":"Taifas of Iberia","colour":"#d395a2","properties":{"from":1010,"to":1249}}
+{"slug":"taifa-of-alpuente","name":"Taifa of Alpuente","parent":"taifas-of-iberia","colour":"#868fcb","properties":{"from":1010,"to":1110}}
+{"slug":"taifa-of-denia","name":"Taifa of Dénia","parent":"taifas-of-iberia","colour":"#868fcb","properties":{"from":1010,"to":1249}}
+{"slug":"taifa-of-tortosa","name":"Taifa of Tortosa","parent":"taifas-of-iberia","colour":"#86cbcb","properties":{"from":1010,"to":1110}}
+{"slug":"kingdom-of-aragon","name":"Kingdom of Aragon","colour":"#b4d395","properties":{"from":1015,"to":1168}}
+{"slug":"taifa-of-albarracin","name":"Taifa of Albarracín","parent":"taifas-of-iberia","colour":"#cbc186","properties":{"from":1015,"to":1110}}
+{"slug":"taifa-of-zaragoza","name":"Taifa of Zaragoza","parent":"taifas-of-iberia","colour":"#cb8686","properties":{"from":1015,"to":1110}}
+{"slug":"hammadid-dynasty","name":"Hammadid Dynasty","colour":"#cba386","properties":{"from":1018,"to":1151}}
+{"slug":"southern-song","name":"Southern Song","colour":"#a4bcd7","properties":{"from":1028,"to":1278}}
+{"slug":"norman-italy","name":"Norman Italy","colour":"#b786cb","properties":{"from":1034,"to":1138}}
+{"slug":"county-of-pallars-jussa","name":"County of Pallars Jussà","colour":"#86cbcb","properties":{"from":1040,"to":1191}}
+{"slug":"county-of-pallars-sobira","name":"County of Pallars Sobirà","colour":"#a4a6d7","properties":{"from":1040,"to":1201}}
+{"slug":"great-seljuk-empire","name":"Great Seljuk Empire","colour":"#ced395","properties":{"from":1040,"to":1201}}
+{"slug":"takrur","name":"Takrur","colour":"#cba386","properties":{"from":1040,"to":1235}}
+{"slug":"eastern-kara-khanids","name":"Eastern Kara-Khanids","colour":"#cb8686","properties":{"from":1046,"to":1138}}
+{"slug":"kediri-kingdom","name":"Kediri Kingdom","colour":"#d7aaa4","properties":{"from":1046,"to":1226}}
+{"slug":"kingdom-of-janggala","name":"Kingdom of Janggala","colour":"#b7cb86","properties":{"from":1046,"to":1138}}
+{"slug":"almoravid-dynasty","name":"Almoravid Dynasty","colour":"#95c6d3","properties":{"from":1056,"to":1205}}
+{"slug":"eastern-ganga-kingdom","name":"Eastern Ganga Kingdom","colour":"#86adcb","properties":{"from":1056,"to":1351}}
+{"slug":"halych-volhynia-occupation","name":"Halych-Volhynia occupation","colour":"#a4bcd7","properties":{"from":1056,"to":1240}}
+{"slug":"novgorod-republic","name":"Novgorod Republic","colour":"#86cb8f","properties":{"from":1056,"to":1481}}
+{"slug":"principality-of-chernigov","name":"Principality of Chernigov","colour":"#cb86c1","properties":{"from":1056,"to":1240}}
+{"slug":"principality-of-kiev","name":"Principality of Kiev","colour":"#cba386","properties":{"from":1056,"to":1240}}
+{"slug":"principality-of-peremyshl","name":"Principality of Peremyshl","colour":"#b786cb","properties":{"from":1056,"to":1146}}
+{"slug":"principality-of-pereyaslavl","name":"Principality of Pereyaslavl","colour":"#9acb86","properties":{"from":1056,"to":1240}}
+{"slug":"principality-of-polotsky","name":"Principality of Polotsky","colour":"#95d3c6","properties":{"from":1056,"to":1249}}
+{"slug":"principality-of-rostov-suzdal","name":"Principality of Rostov-Suzdal","colour":"#cbc186","properties":{"from":1056,"to":1240}}
+{"slug":"principality-of-smolensk","name":"Principality of Smolensk","colour":"#86adcb","properties":{"from":1056,"to":1406}}
+{"slug":"principality-of-volhynia","name":"Principality of Volhynia","colour":"#ced395","properties":{"from":1056,"to":1201}}
+{"slug":"zirid-dynasty","name":"Zirid dynasty","colour":"#86cb8f","properties":{"from":1056,"to":1151}}
+{"slug":"najahid-dynasty","name":"Najahid Dynasty","colour":"#d7a4cb","properties":{"from":1066,"to":1168}}
+{"slug":"empire-of-kanem","name":"Empire of Kanem","colour":"#d7d5a4","properties":{"from":1072,"to":1384}}
+{"slug":"kingdom-of-duklja","name":"Kingdom of Duklja","colour":"#d7aaa4","properties":{"from":1072,"to":1138}}
+{"slug":"kingdom-of-polonnaruwa","name":"Kingdom of Polonnaruwa","colour":"#a4bcd7","properties":{"from":1072,"to":1259}}
+{"slug":"norman-england","name":"Norman England","parent":"kingdom-of-england","colour":"#86cb8f","properties":{"from":1072,"to":1168}}
+{"slug":"norse-greenland","name":"Norse Greenland","colour":"#add7a4","properties":{"from":1072,"to":1384}}
+{"slug":"sena-dynasty","name":"Sena Dynasty","colour":"#b786cb","properties":{"from":1072,"to":1235}}
+{"slug":"uyunid-emirate","name":"Uyunid Emirate","colour":"#86cbad","properties":{"from":1072,"to":1235}}
+{"slug":"gahadavala-dynasty","name":"Gahadavala Dynasty","colour":"#95abd3","properties":{"from":1085,"to":1201}}
+{"slug":"kingdom-of-the-isles","name":"Kingdom of the Isles","colour":"#c3d7a4","properties":{"from":1085,"to":1176}}
+{"slug":"principality-of-terebovlia","name":"Principality of Terebovlia","colour":"#86adcb","properties":{"from":1085,"to":1146}}
+{"slug":"zurayid-dynasty","name":"Zurayid dynasty","colour":"#cba386","properties":{"from":1085,"to":1176}}
+{"slug":"danishmendids","name":"Danishmendids","colour":"#86cb8f","properties":{"from":1094,"to":1187}}
+{"slug":"grand-principality-of-serbia","name":"Grand Principality of Serbia","colour":"#cb86c1","properties":{"from":1094,"to":1168}}
+{"slug":"khwarezmid-dynasty","name":"Khwarezmid Dynasty","colour":"#a4d1d7","properties":{"from":1094,"to":1201}}
+{"slug":"northern-fujiwara","name":"Northern Fujiwara","colour":"#86cb8f","properties":{"from":1094,"to":1191}}
+{"slug":"principality-of-ryazan","name":"Principality of Ryazan","colour":"#95d3ab","properties":{"from":1094,"to":1240}}
+{"slug":"sultanate-of-rum","name":"Sultanate of Rum","colour":"#cb86a3","properties":{"from":1094,"to":1313}}
+{"slug":"armenian-kingdom-of-cilicia","name":"Armenian Kingdom of Cilicia","colour":"#cbc186","properties":{"from":1099,"to":1374}}
+{"slug":"county-of-edessa","name":"County of Edessa","colour":"#9acb86","properties":{"from":1099,"to":1151}}
+{"slug":"kingdom-of-jerusalem","name":"Kingdom of Jerusalem","colour":"#cb8686","properties":{"from":1099,"to":1293}}
+{"slug":"principality-of-antioch","name":"Principality of Antioch","colour":"#86cbcb","properties":{"from":1099,"to":1271}}
+{"slug":"county-of-tripoli","name":"County of Tripoli","colour":"#cb8686","properties":{"from":1111,"to":1293}}
+{"slug":"hoysala-kingdom","name":"Hoysala Kingdom","colour":"#cb8686","properties":{"from":1111,"to":1351}}
+{"slug":"principality-of-drutsk","name":"Principality of Drutsk","colour":"#d7a4cb","properties":{"from":1111,"to":1249}}
+{"slug":"principality-of-jersika","name":"Principality of Jersika","colour":"#d7aaa4","properties":{"from":1111,"to":1215}}
+{"slug":"principality-of-koknese","name":"Principality of Koknese","colour":"#cb8686","properties":{"from":1111,"to":1209}}
+{"slug":"principality-of-minsk","name":"Principality of Minsk","colour":"#b786cb","properties":{"from":1111,"to":1313}}
+{"slug":"great-jin","name":"Great Jin","colour":"#d395bd","properties":{"from":1126,"to":1235}}
+{"slug":"kara-khitans","name":"Kara-Khitans","colour":"#d3a295","properties":{"from":1126,"to":1219}}
+{"slug":"almohad-caliphate","name":"Almohad Caliphate","colour":"#b7cb86","properties":{"from":1139,"to":1343}}
+{"slug":"duchies-of-poland","name":"Duchies of Poland","colour":"#d7bfa4","properties":{"from":1139,"to":1304}}
+{"slug":"duchy-of-greater-poland","name":"Duchy of Greater Poland","parent":"duchies-of-poland","colour":"#b7cb86","properties":{"from":1139,"to":1304}}
+{"slug":"duchy-of-masovia","name":"Duchy of Masovia","parent":"duchies-of-poland","colour":"#86cb8f","properties":{"from":1139,"to":1351}}
+{"slug":"duchy-of-sandomierz","name":"Duchy of Sandomierz","parent":"duchies-of-poland","colour":"#d395a2","properties":{"from":1139,"to":1304}}
+{"slug":"duchy-of-silesia","name":"Duchy of Silesia","parent":"duchies-of-poland","colour":"#95d3c6","properties":{"from":1139,"to":1304}}
+{"slug":"kingdom-of-navarre","name":"Kingdom of Navarre","colour":"#95d3c6","properties":{"from":1139,"to":1428}}
+{"slug":"kingdom-of-sicily","name":"Kingdom of Sicily","colour":"#a4d1d7","properties":{"from":1139,"to":1384}}
+{"slug":"sultanate-of-kedah","name":"Sultanate of Kedah","colour":"#cb8686","properties":{"from":1139,"to":1910}}
+{"slug":"angevin-empire","name":"Angevin Empire","parent":"kingdom-of-england","colour":"#9acb86","properties":{"from":1147,"to":1209}}
+{"slug":"kingdom-of-portugal","name":"Kingdom of Portugal","colour":"#868fcb","properties":{"from":1147,"to":1911}}
+{"slug":"principality-of-halych","name":"Principality of Halych","colour":"#86adcb","properties":{"from":1147,"to":1201}}
+{"slug":"ghurid-dynasty","name":"Ghurid Dynasty","colour":"#9acb86","properties":{"from":1152,"to":1209}}
+{"slug":"crown-of-aragon","name":"Crown of Aragon","colour":"#cb8686","properties":{"from":1169,"to":1515}}
+{"slug":"duchy-of-wroclaw","name":"Duchy of Wrocław","parent":"duchies-of-poland","colour":"#9acb86","properties":{"from":1169,"to":1201}}
+{"slug":"kingdom-of-powys-fadog","name":"Kingdom of Powys Fadog","parent":"brythonic-kingdoms","colour":"#a4d7b1","properties":{"from":1169,"to":1215}}
+{"slug":"kingdom-of-powys-wenwynwyn","name":"Kingdom of Powys Wenwynwyn","parent":"brythonic-kingdoms","colour":"#cba386","properties":{"from":1169,"to":1209}}
+{"slug":"mahdids","name":"Mahdids","colour":"#cea4d7","properties":{"from":1169,"to":1506}}
+{"slug":"ayyubid-sultanate","name":"Ayyubid Sultanate","colour":"#a4d1d7","properties":{"from":1177,"to":1249}}
+{"slug":"duchy-of-opole","name":"Duchy of Opole","parent":"duchies-of-poland","colour":"#cea4d7","properties":{"from":1177,"to":1304}}
+{"slug":"kakatiya-dynasty","name":"Kakatiya Dynasty","colour":"#86cb8f","properties":{"from":1177,"to":1325}}
+{"slug":"kingdom-of-mann","name":"Kingdom of Mann","colour":"#ce95d3","properties":{"from":1177,"to":1271}}
+{"slug":"banate-of-bosnia","name":"Banate of Bosnia","colour":"#cb8686","properties":{"from":1188,"to":1384}}
+{"slug":"chimu-empire","name":"Chimu Empire","colour":"#b9a4d7","properties":{"from":1188,"to":1481}}
+{"slug":"county-of-boulogne","name":"County of Boulogne","parent":"kingdom-of-france","colour":"#cea4d7","properties":{"from":1188,"to":1259}}
+{"slug":"duchy-of-kuyavia","name":"Duchy of Kuyavia","parent":"duchies-of-poland","colour":"#95d3ab","properties":{"from":1188,"to":1205}}
+{"slug":"kamakura-shogunate","name":"Kamakura Shogunate","colour":"#b495d3","properties":{"from":1188,"to":1332}}
+{"slug":"kingdom-of-serbia","name":"Kingdom of Serbia","colour":"#a4d1d7","properties":{"from":1188,"to":1884}}
+{"slug":"principality-of-turov-and-pinsk","name":"Principality of Turov and Pinsk","colour":"#9acb86","properties":{"from":1188,"to":1240}}
+{"slug":"second-bulgarian-empire","name":"Second Bulgarian Empire","colour":"#d395bd","properties":{"from":1188,"to":1394}}
+{"slug":"shunten-dynasty","name":"Shunten Dynasty","colour":"#95d3ab","properties":{"from":1188,"to":1313}}
+{"slug":"yadava-dynasty","name":"Yadava Dynasty","colour":"#c3d7a4","properties":{"from":1188,"to":1325}}
+{"slug":"kingdom-of-cyprus","name":"Kingdom of Cyprus","colour":"#a4d7c6","properties":{"from":1192,"to":1491}}
+{"slug":"kathmandu","name":"Kathmandu","colour":"#b9a4d7","properties":{"from":1202,"to":1774}}
+{"slug":"kingdom-of-bohemia","name":"Kingdom of Bohemia","parent":"holy-roman-empire","colour":"#86adcb","properties":{"from":1202,"to":1528}}
+{"slug":"namayan","name":"Namayan","colour":"#cb86a3","properties":{"from":1202,"to":1571}}
+{"slug":"texcoco","name":"Texcoco","colour":"#9acb86","properties":{"from":1202,"to":1428}}
+{"slug":"county-of-armagnac","name":"County of Armagnac","parent":"kingdom-of-france","colour":"#d7bfa4","properties":{"from":1206,"to":1496}}
+{"slug":"county-of-auvergne","name":"County of Auvergne","parent":"kingdom-of-france","colour":"#cbc186","properties":{"from":1206,"to":1501}}
+{"slug":"county-of-perigord","name":"County of Périgord","parent":"kingdom-of-france","colour":"#d7bfa4","properties":{"from":1206,"to":1481}}
+{"slug":"county-of-touraine","name":"County of Touraine","parent":"kingdom-of-france","colour":"#cea4d7","properties":{"from":1206,"to":1491}}
+{"slug":"despotate-of-epirus","name":"Despotate of Epirus","colour":"#a4bcd7","properties":{"from":1206,"to":1481}}
+{"slug":"duchy-of-athens","name":"Duchy of Athens","colour":"#9acb86","properties":{"from":1206,"to":1313}}
+{"slug":"empire-of-trebizond","name":"Empire of Trebizond","colour":"#d7a4cb","properties":{"from":1206,"to":1462}}
+{"slug":"principality-of-achaea","name":"Principality of Achaea","colour":"#d3bd95","properties":{"from":1206,"to":1439}}
+{"slug":"delhi-sultanate","name":"Delhi Sultanate","colour":"#cea4d7","properties":{"from":1210,"to":1528}}
+{"slug":"duchy-of-the-archipelago","name":"Duchy of the Archipelago","colour":"#95d3c6","properties":{"from":1210,"to":1313}}
+{"slug":"pandya-empire","name":"Pandya Empire","colour":"#a4d7b1","properties":{"from":1216,"to":1325}}
+{"slug":"grand-duchy-of-lithuania","name":"Grand Duchy of Lithuania","colour":"#cb8686","properties":{"from":1220,"to":1496}}
+{"slug":"ceylon","name":"Ceylon","colour":"#cea4d7","properties":{"from":1236,"to":1506}}
+{"slug":"county-of-foix","name":"County of Foix","parent":"kingdom-of-france","colour":"#9995d3","properties":{"from":1236,"to":1555}}
+{"slug":"crown-of-castile","name":"Crown of Castile","colour":"#cea4d7","properties":{"from":1236,"to":1515}}
+{"slug":"hafsid-dynasty","name":"Hafsid Dynasty","colour":"#d7aaa4","properties":{"from":1236,"to":1571}}
+{"slug":"mali-empire","name":"Mali Empire","colour":"#95d3ab","properties":{"from":1236,"to":1611}}
+{"slug":"rasulid-dynasty","name":"Rasulid Dynasty","colour":"#b9a4d7","properties":{"from":1236,"to":1458}}
+{"slug":"teutonic-order","name":"Teutonic Order","parent":"holy-roman-empire","colour":"#cbc186","properties":{"from":1236,"to":1525}}
+{"slug":"zayyanid-dynasty","name":"Zayyanid dynasty","colour":"#86adcb","properties":{"from":1236,"to":1705}}
+{"slug":"county-of-artois","name":"County of Artois","parent":"kingdom-of-france","colour":"#86cb8f","properties":{"from":1241,"to":1332}}
+{"slug":"emirate-of-granada","name":"Emirate of Granada","colour":"#cb8686","properties":{"from":1241,"to":1491}}
+{"slug":"mamluk-sultanate","name":"Mamluk Sultanate","colour":"#86cbad","properties":{"from":1241,"to":1518}}
+{"slug":"sukhothai-kingdom","name":"Sukhothai Kingdom","colour":"#95d3c6","properties":{"from":1241,"to":1458}}
+{"slug":"capetian-house-of-anjou","name":"Capetian House of Anjou","parent":"kingdom-of-france","colour":"#d7aaa4","properties":{"from":1250,"to":1384}}
+{"slug":"duchy-of-glogow","name":"Duchy of Głogów","parent":"duchies-of-poland","colour":"#d7a4cb","properties":{"from":1250,"to":1313}}
+{"slug":"marinid-sultanate","name":"Marinid Sultanate","colour":"#d7a4cb","properties":{"from":1250,"to":1467}}
+{"slug":"bahrani-dynasty","name":"Bahrani Dynasty","colour":"#95d3c6","properties":{"from":1260,"to":1520}}
+{"slug":"county-of-brabant","name":"County of Brabant","parent":"holy-roman-empire","colour":"#cbc186","properties":{"from":1260,"to":1430}}
+{"slug":"county-of-holland","name":"County of Holland","parent":"holy-roman-empire","colour":"#d7a4cb","properties":{"from":1260,"to":1362}}
+{"slug":"county-of-savoy","name":"County of Savoy","parent":"holy-roman-empire","colour":"#86cb8f","properties":{"from":1260,"to":1539}}
+{"slug":"dauphine","name":"Dauphiné","parent":"kingdom-of-france","colour":"#86adcb","properties":{"from":1260,"to":1351}}
+{"slug":"duchy-of-bavaria","name":"Duchy of Bavaria","colour":"#cb8686","properties":{"from":1260,"to":1805}}
+{"slug":"duchy-of-styria","name":"Duchy of Styria","colour":"#95d3c6","properties":{"from":1260,"to":1304}}
+{"slug":"holy-roman-empire-minor-states","name":"Holy Roman Empire Minor States","parent":"holy-roman-empire","colour":"#b786cb","properties":{"from":1260,"to":1806}}
+{"slug":"house-of-ascania","name":"House of Ascania","parent":"holy-roman-empire","colour":"#d3bd95","properties":{"from":1260,"to":1486}}
+{"slug":"house-of-habsburg","name":"House of Habsburg","parent":"holy-roman-empire","colour":"#95d3c6","properties":{"from":1260,"to":1515}}
+{"slug":"house-of-luxembourg","name":"House of Luxembourg","parent":"holy-roman-empire","colour":"#95d3ab","properties":{"from":1260,"to":1414}}
+{"slug":"house-of-wittelsbach","name":"House of Wittelsbach","parent":"holy-roman-empire","colour":"#d3bd95","properties":{"from":1260,"to":1332}}
+{"slug":"margraviate-of-brandenburg","name":"Margraviate of Brandenburg","parent":"holy-roman-empire","colour":"#cb8686","properties":{"from":1260,"to":1414}}
+{"slug":"patriarchate-of-aquileia","name":"Patriarchate of Aquileia","parent":"holy-roman-empire","colour":"#d3bd95","properties":{"from":1260,"to":1449}}
+{"slug":"principality-of-orange","name":"Principality of Orange","parent":"holy-roman-empire","colour":"#9995d3","properties":{"from":1260,"to":1571}}
+{"slug":"republic-of-florence","name":"Republic of Florence","colour":"#95d3ab","properties":{"from":1260,"to":1737}}
+{"slug":"comtat-venaissin","name":"Comtat Venaissin","colour":"#cb8686","properties":{"from":1272,"to":1790}}
+{"slug":"ethiopian-empire","name":"Ethiopian Empire","colour":"#cbc186","properties":{"from":1272,"to":1935}}
+{"slug":"house-of-anjou-sicily","name":"House of Anjou-Sicily","colour":"#b9a4d7","properties":{"from":1272,"to":1384}}
+{"slug":"samudera-pasai-sultanate","name":"Samudera Pasai Sultanate","colour":"#95c6d3","properties":{"from":1272,"to":1520}}
+{"slug":"thessaly","name":"Thessaly","colour":"#cb86c1","properties":{"from":1272,"to":1332}}
+{"slug":"duchy-of-jawor","name":"Duchy of Jawor","parent":"duchies-of-poland","colour":"#86adcb","properties":{"from":1279,"to":1313}}
+{"slug":"duchy-of-legnica","name":"Duchy of Legnica","parent":"duchies-of-poland","colour":"#9acb86","properties":{"from":1279,"to":1313}}
+{"slug":"kingdom-of-majorca","name":"Kingdom of Majorca","colour":"#9995d3","properties":{"from":1279,"to":1343}}
+{"slug":"duchy-of-bytom","name":"Duchy of Bytom","parent":"duchies-of-poland","colour":"#cb8686","properties":{"from":1285,"to":1304}}
+{"slug":"duchy-of-raciborz","name":"Duchy of Racibórz","parent":"duchies-of-poland","colour":"#b786cb","properties":{"from":1285,"to":1304}}
+{"slug":"ifat-sultanate","name":"Ifat Sultanate","colour":"#b495d3","properties":{"from":1285,"to":1414}}
+{"slug":"kampili-kingdom","name":"Kampili Kingdom","colour":"#cea4d7","properties":{"from":1285,"to":1332}}
+{"slug":"kingdom-of-naples","name":"Kingdom of Naples","colour":"#b786cb","properties":{"from":1285,"to":1501}}
+{"slug":"kingdom-of-syrmia","name":"Kingdom of Syrmia","colour":"#cbc186","properties":{"from":1285,"to":1325}}
+{"slug":"pskov-republic","name":"Pskov Republic","colour":"#86adcb","properties":{"from":1285,"to":1511}}
+{"slug":"chagatai-khanate","name":"Chagatai Khanate","colour":"#cb8686","properties":{"from":1294,"to":1462}}
+{"slug":"cuzco","name":"Cuzco","colour":"#9995d3","properties":{"from":1294,"to":1439}}
+{"slug":"galicia-volhynia","name":"Galicia-Volhynia","colour":"#a4d7b1","properties":{"from":1294,"to":1351}}
+{"slug":"golden-horde","name":"Golden Horde","colour":"#cbc186","properties":{"from":1294,"to":1695}}
+{"slug":"grand-principality-of-moscow","name":"Grand Principality of Moscow","colour":"#b786cb","properties":{"from":1294,"to":1546}}
+{"slug":"hanthawaddy-kingdom","name":"Hanthawaddy Kingdom","colour":"#cbc186","properties":{"from":1294,"to":1546}}
+{"slug":"ilkhanate","name":"Ilkhanate","colour":"#cb86c1","properties":{"from":1294,"to":1343}}
+{"slug":"khalji-dynasty","name":"Khalji Dynasty","parent":"delhi-sultanate","colour":"#d7aaa4","properties":{"from":1294,"to":1325}}
+{"slug":"kingdom-of-scotland","name":"Kingdom of Scotland","colour":"#d7bfa4","properties":{"from":1294,"to":1608}}
+{"slug":"lan-na-kingdom","name":"Lan Na Kingdom","colour":"#d7bfa4","properties":{"from":1294,"to":1563}}
+{"slug":"majapahit","name":"Majapahit","colour":"#d7d5a4","properties":{"from":1294,"to":1518}}
+{"slug":"malaya","name":"Malaya","colour":"#86cb8f","properties":{"from":1294,"to":1351}}
+{"slug":"myinsaing-kingdom","name":"Myinsaing Kingdom","colour":"#b9a4d7","properties":{"from":1294,"to":1313}}
+{"slug":"nizhny-novgorod","name":"Nizhny Novgorod","colour":"#cb8686","properties":{"from":1294,"to":1394}}
+{"slug":"phayao-kingdom","name":"Phayao Kingdom","colour":"#cb8686","properties":{"from":1294,"to":1343}}
+{"slug":"principality-of-beloozero","name":"Principality of Beloozero","colour":"#cb8686","properties":{"from":1294,"to":1343}}
+{"slug":"principality-of-pinsk","name":"Principality of Pinsk","colour":"#86cb8f","properties":{"from":1294,"to":1325}}
+{"slug":"principality-of-turov","name":"Principality of Turov","colour":"#d7bfa4","properties":{"from":1294,"to":1325}}
+{"slug":"principality-of-vladimir-suzdal","name":"Principality of Vladimir-Suzdal","colour":"#d7d5a4","properties":{"from":1294,"to":1486}}
+{"slug":"shan-states","name":"Shan States","colour":"#cb8686","properties":{"from":1294,"to":1563}}
+{"slug":"swiss-confederation","name":"Swiss Confederation","colour":"#cb8686","properties":{"from":1294,"to":2024}}
+{"slug":"tver","name":"Tver","colour":"#95d3c6","properties":{"from":1294,"to":1486}}
+{"slug":"yuan-dynasty","name":"Yuan Dynasty","colour":"#86adcb","properties":{"from":1294,"to":1374}}
+{"slug":"beylik-of-aydin","name":"Beylik of Aydin","colour":"#b495d3","properties":{"from":1305,"to":1428}}
+{"slug":"beylik-of-isfendiyar","name":"Beylik of Isfendiyar","colour":"#cbc186","properties":{"from":1305,"to":1462}}
+{"slug":"beylik-of-karaman","name":"Beylik of Karaman","colour":"#95d3ab","properties":{"from":1305,"to":1467}}
+{"slug":"beylik-of-menteshe","name":"Beylik of Menteshe","colour":"#ced395","properties":{"from":1305,"to":1414}}
+{"slug":"germiyanids","name":"Germiyanids","colour":"#d7bfa4","properties":{"from":1305,"to":1439}}
+{"slug":"kingdom-of-singapura","name":"Kingdom of Singapura","colour":"#ce95d3","properties":{"from":1305,"to":1401}}
+{"slug":"michoacan","name":"Michoacán","colour":"#9a86cb","properties":{"from":1305,"to":1533}}
+{"slug":"ottoman-empire","name":"Ottoman Empire","colour":"#cb86a3","properties":{"from":1305,"to":1923}}
+{"slug":"beylik-of-saruhan","name":"Beylik of Saruhan","colour":"#99d395","properties":{"from":1314,"to":1414}}
+{"slug":"chuzan","name":"Chüzan","colour":"#b9a4d7","properties":{"from":1314,"to":1428}}
+{"slug":"hokuzan","name":"Hokuzan","colour":"#cb8686","properties":{"from":1314,"to":1421}}
+{"slug":"jaffna-kingdom","name":"Jaffna kingdom","colour":"#cb8686","properties":{"from":1314,"to":1594}}
+{"slug":"knights-hospitaller","name":"Knights Hospitaller","colour":"#d3bd95","properties":{"from":1314,"to":1798}}
+{"slug":"nanzan","name":"Nanzan","colour":"#cb8686","properties":{"from":1314,"to":1401}}
+{"slug":"principality-of-wallachia","name":"Principality of Wallachia","colour":"#d7bfa4","properties":{"from":1314,"to":1858}}
+{"slug":"beylik-of-teke","name":"Beylik of Teke","colour":"#cba386","properties":{"from":1326,"to":1428}}
+{"slug":"tenochtitlan","name":"Tenochtitlan","colour":"#95d3c6","properties":{"from":1326,"to":1428}}
+{"slug":"tughlaq-dynasty","name":"Tughlaq Dynasty","parent":"delhi-sultanate","colour":"#b9a4d7","properties":{"from":1326,"to":1414}}
+{"slug":"earldom-of-desmond","name":"Earldom of Desmond","parent":"kingdom-of-england","colour":"#cb8686","properties":{"from":1333,"to":1458}}
+{"slug":"electorate-of-trier","name":"Electorate of Trier","colour":"#86cb8f","properties":{"from":1333,"to":1618}}
+{"slug":"house-of-bourbon","name":"House of Bourbon","parent":"kingdom-of-france","colour":"#cb8686","properties":{"from":1333,"to":1594}}
+{"slug":"principality-of-theodoro","name":"Principality of Theodoro","colour":"#cbc186","properties":{"from":1333,"to":1474}}
+{"slug":"ashikaga-shogunate","name":"Ashikaga Shogunate","colour":"#95d3c6","properties":{"from":1344,"to":1571}}
+{"slug":"beylik-of-dulkadir","name":"Beylik of Dulkadir","colour":"#ce95d3","properties":{"from":1344,"to":1515}}
+{"slug":"isle-of-man","name":"Isle of Man","colour":"#cb86c1","properties":{"from":1344,"to":1401}}
+{"slug":"jalayirid-sultanate","name":"Jalayirid Sultanate","colour":"#d395a2","properties":{"from":1344,"to":1401}}
+{"slug":"kashmiri-sultanate","name":"Kashmiri Sultanate","colour":"#86adcb","properties":{"from":1344,"to":1587}}
+{"slug":"sind-samma-dynasty","name":"Sind-Samma Dynasty","colour":"#86adcb","properties":{"from":1344,"to":1525}}
+{"slug":"sultanate-of-bengal","name":"Sultanate of Bengal","colour":"#a4a6d7","properties":{"from":1344,"to":1533}}
+{"slug":"vijayanagara-empire","name":"Vijayanagara Empire","colour":"#86cb8f","properties":{"from":1344,"to":1571}}
+{"slug":"ayutthaya-kingdom","name":"Ayutthaya Kingdom","colour":"#cb86c1","properties":{"from":1352,"to":1768}}
+{"slug":"bahmani-sultanate","name":"Bahmani Sultanate","colour":"#95c6d3","properties":{"from":1352,"to":1491}}
+{"slug":"serbian-empire","name":"Serbian Empire","colour":"#86adcb","properties":{"from":1352,"to":1458}}
+{"slug":"blue-horde","name":"Blue Horde","colour":"#d7bfa4","properties":{"from":1363,"to":1449}}
+{"slug":"despotate-of-vidin","name":"Despotate of Vidin","colour":"#cbc186","properties":{"from":1363,"to":1401}}
+{"slug":"electorate-of-saxony","name":"Electorate of Saxony","colour":"#95d3c6","properties":{"from":1363,"to":1805}}
+{"slug":"house-of-tocco","name":"House of Tocco","colour":"#d395a2","properties":{"from":1363,"to":1414}}
+{"slug":"house-of-valois-anjou","name":"House of Valois-Anjou","parent":"kingdom-of-france","colour":"#d3bd95","properties":{"from":1363,"to":1486}}
+{"slug":"lan-xang","name":"Lan Xang","colour":"#868fcb","properties":{"from":1363,"to":1708}}
+{"slug":"principality-of-moldavia","name":"Principality of Moldavia","colour":"#ce95d3","properties":{"from":1363,"to":1858}}
+{"slug":"sultanate-of-brunei","name":"Sultanate of Brunei","colour":"#9995d3","properties":{"from":1363,"to":2024}}
+{"slug":"tibet","name":"Tibet","colour":"#d395bd","properties":{"from":1363,"to":1952}}
+{"slug":"albanian-principalities","name":"Albanian Principalities","colour":"#a4d7b1","properties":{"from":1375,"to":1421}}
+{"slug":"ava-kingdom","name":"Ava Kingdom","colour":"#a4d1d7","properties":{"from":1375,"to":1528}}
+{"slug":"despotate-of-arta","name":"Despotate of Arta","colour":"#9acb86","properties":{"from":1375,"to":1421}}
+{"slug":"ming-dynasty","name":"Ming Dynasty","colour":"#d7d5a4","properties":{"from":1375,"to":1644}}
+{"slug":"northern-yuan","name":"Northern Yuan","colour":"#86cb8f","properties":{"from":1375,"to":1467}}
+{"slug":"qara-qoyunlu","name":"Qara Qoyunlu","colour":"#86adcb","properties":{"from":1375,"to":1467}}
+{"slug":"serbian-despots","name":"Serbian Despots","colour":"#9acb86","properties":{"from":1375,"to":1421}}
+{"slug":"timurid-empire","name":"Timurid Empire","colour":"#95d3ab","properties":{"from":1375,"to":1506}}
+{"slug":"tondo","name":"Tondo","colour":"#86cb8f","properties":{"from":1375,"to":1571}}
+{"slug":"bornu-empire","name":"Bornu Empire","colour":"#d7a4b4","properties":{"from":1385,"to":1894}}
+{"slug":"county-of-bearn","name":"County of Béarn","parent":"kingdom-of-france","colour":"#cbc186","properties":{"from":1385,"to":1452}}
+{"slug":"kingdom-of-bosnia","name":"Kingdom of Bosnia","colour":"#d3bd95","properties":{"from":1385,"to":1481}}
+{"slug":"margraviate-of-moravia","name":"Margraviate of Moravia","parent":"kingdom-of-bohemia","colour":"#cba386","properties":{"from":1385,"to":1414}}
+{"slug":"ramadanid-emirate","name":"Ramadanid Emirate","colour":"#cbc186","properties":{"from":1385,"to":1515}}
+{"slug":"republic-of-ragusa","name":"Republic of Ragusa","colour":"#a4d7c6","properties":{"from":1385,"to":1808}}
+{"slug":"jaunpur-sultanate","name":"Jaunpur Sultanate","colour":"#d395a2","properties":{"from":1395,"to":1481}}
+{"slug":"joseon","name":"Joseon","colour":"#cbc186","properties":{"from":1395,"to":1897}}
+{"slug":"principality-of-valona-and-kanina","name":"Principality of Valona and Kanina","colour":"#9995d3","properties":{"from":1395,"to":1421}}
+{"slug":"duchy-of-milan","name":"Duchy of Milan","parent":"holy-roman-empire","colour":"#d3bd95","properties":{"from":1402,"to":1539}}
+{"slug":"four-oirats","name":"Four Oirats","colour":"#86cbad","properties":{"from":1402,"to":1515}}
+{"slug":"kalmar-union","name":"Kalmar Union","colour":"#d3a295","properties":{"from":1402,"to":1525}}
+{"slug":"aq-qoyunlu","name":"Aq Qoyunlu","colour":"#cbc186","properties":{"from":1407,"to":1511}}
+{"slug":"adal-sultanate","name":"Adal Sultanate","colour":"#ce95d3","properties":{"from":1415,"to":1546}}
+{"slug":"makuria-kingdom","name":"Makuria Kingdom","colour":"#868fcb","properties":{"from":1415,"to":1518}}
+{"slug":"electorate-of-brandenburg","name":"Electorate of Brandenburg","colour":"#86cb8f","properties":{"from":1422,"to":1618}}
+{"slug":"livonian-conference","name":"Livonian Conference","colour":"#d7aaa4","properties":{"from":1422,"to":1563}}
+{"slug":"aztec-triple-alliance","name":"Aztec Triple Alliance","colour":"#86cbcb","properties":{"from":1429,"to":1520}}
+{"slug":"khanate-of-sibir","name":"Khanate of Sibir","colour":"#95abd3","properties":{"from":1429,"to":1611}}
+{"slug":"kingdom-of-mrauk-u","name":"Kingdom of Mrauk U","colour":"#b495d3","properties":{"from":1429,"to":1787}}
+{"slug":"le-dynasty","name":"Lê Dynasty","colour":"#cb8686","properties":{"from":1429,"to":1571}}
+{"slug":"ryukyu-kingdom","name":"Ryukyu Kingdom","colour":"#a4d1d7","properties":{"from":1429,"to":1520}}
+{"slug":"duchy-of-lorraine","name":"Duchy of Lorraine","colour":"#cb8686","properties":{"from":1431,"to":1768}}
+{"slug":"inca-empire","name":"Inca Empire","colour":"#cb86a3","properties":{"from":1440,"to":1571}}
+{"slug":"khanate-of-kazan","name":"Khanate of Kazan","colour":"#95d3c6","properties":{"from":1440,"to":1551}}
+{"slug":"kingdom-of-kongo","name":"Kingdom of Kongo","colour":"#86cbad","properties":{"from":1440,"to":1669}}
+{"slug":"crimean-khanate","name":"Crimean Khanate","colour":"#86adcb","properties":{"from":1450,"to":1782}}
+{"slug":"haudenosaunee","name":"Haudenosaunee","colour":"#d7bfa4","properties":{"from":1450,"to":1782}}
+{"slug":"house-of-jagiellon","name":"House of Jagiellon","colour":"#cb8686","properties":{"from":1450,"to":1652}}
+{"slug":"nogai-horde","name":"Nogai Horde","colour":"#d7bfa4","properties":{"from":1450,"to":1563}}
+{"slug":"lodi-dynasty","name":"Lodi Dynasty","parent":"delhi-sultanate","colour":"#86cb8f","properties":{"from":1453,"to":1528}}
+{"slug":"qasim-khanate","name":"Qasim Khanate","colour":"#86adcb","properties":{"from":1453,"to":1551}}
+{"slug":"ryazan","name":"Ryazan","colour":"#d7a4cb","properties":{"from":1453,"to":1520}}
+{"slug":"habsburg-monarchy","name":"Habsburg Monarchy","colour":"#cbc186","properties":{"from":1459,"to":1805}}
+{"slug":"sultanate-of-malacca","name":"Sultanate of Malacca","colour":"#86adcb","properties":{"from":1459,"to":1861}}
+{"slug":"sultanate-of-palembang","name":"Sultanate of Palembang","colour":"#9995d3","properties":{"from":1459,"to":1821}}
+{"slug":"sultanate-of-sulu","name":"Sultanate of Sulu","colour":"#cea4d7","properties":{"from":1459,"to":1879}}
+{"slug":"tahirid-sultanate","name":"Tahirid Sultanate","colour":"#868fcb","properties":{"from":1459,"to":1515}}
+{"slug":"kingdom-of-kartli","name":"Kingdom of Kartli","colour":"#86cb8f","properties":{"from":1463,"to":1705}}
+{"slug":"moghulistan","name":"Moghulistan","colour":"#95d3ab","properties":{"from":1463,"to":1518}}
+{"slug":"republic-of-san-marino","name":"Republic of San Marino","colour":"#d7bfa4","properties":{"from":1463,"to":1799}}
+{"slug":"songhai-empire","name":"Songhai Empire","colour":"#d7d5a4","properties":{"from":1463,"to":1608}}
+{"slug":"astrakhan-khanate","name":"Astrakhan Khanate","colour":"#ce95d3","properties":{"from":1468,"to":1768}}
+{"slug":"kazakh-khanate","name":"Kazakh Khanate","colour":"#b786cb","properties":{"from":1468,"to":1847}}
+{"slug":"kingdom-of-imereti","name":"Kingdom of Imereti","colour":"#cbc186","properties":{"from":1468,"to":1810}}
+{"slug":"kingdom-of-kakheti","name":"Kingdom of Kakheti","colour":"#cb8686","properties":{"from":1468,"to":1762}}
+{"slug":"mongol-khanate","name":"Mongol Khanate","colour":"#cb8686","properties":{"from":1468,"to":1635}}
+{"slug":"principality-of-abkhazia","name":"Principality of Abkhazia","colour":"#cbc186","properties":{"from":1468,"to":1829}}
+{"slug":"principality-of-guria","name":"Principality of Guria","colour":"#86adcb","properties":{"from":1468,"to":1829}}
+{"slug":"principality-of-mingrelia","name":"Principality of Mingrelia","colour":"#95d3ab","properties":{"from":1468,"to":1810}}
+{"slug":"samtskhe-saatabago","name":"Samtskhe-Saatabago","colour":"#d7bfa4","properties":{"from":1468,"to":1506}}
+{"slug":"warring-states-japan","name":"Warring States Japan","colour":"#b7cb86","properties":{"from":1468,"to":1601}}
+{"slug":"wattasid-dynasty","name":"Wattasid dynasty","colour":"#cb8686","properties":{"from":1468,"to":1555}}
+{"slug":"demak-sultanate","name":"Demak Sultanate","colour":"#9acb86","properties":{"from":1475,"to":1551}}
+{"slug":"kapisa","name":"Kapisa","colour":"#86adcb","properties":{"from":1475,"to":1506}}
+{"slug":"prome-kingdom","name":"Prome Kingdom","colour":"#cb86a3","properties":{"from":1482,"to":1546}}
+{"slug":"sultanate-of-cirebon","name":"Sultanate of Cirebon","colour":"#95d3c6","properties":{"from":1482,"to":1676}}
+{"slug":"ahmadnagar-sultanate","name":"Ahmadnagar Sultanate","colour":"#86adcb","properties":{"from":1492,"to":1652}}
+{"slug":"berar-sultanate","name":"Berar Sultanate","colour":"#86cb8f","properties":{"from":1492,"to":1578}}
+{"slug":"bidar-sultanate","name":"Bidar Sultanate","colour":"#b786cb","properties":{"from":1492,"to":1618}}
+{"slug":"bijapur-sultanate","name":"Bijapur Sultanate","colour":"#a4bcd7","properties":{"from":1492,"to":1686}}
+{"slug":"eastern-chagatai-khanate","name":"Eastern Chagatai Khanate","colour":"#b9a4d7","properties":{"from":1492,"to":1511}}
+{"slug":"hojo-clan","name":"Hōjō clan","parent":"warring-states-japan","colour":"#86cbcb","properties":{"from":1497,"to":1594}}
+{"slug":"mughal-empire","name":"Mughal Empire","colour":"#cb8686","properties":{"from":1497,"to":1858}}
+{"slug":"rajahnate-of-cebu","name":"Rajahnate of Cebu","colour":"#a4d1d7","properties":{"from":1497,"to":1571}}
+{"slug":"shaybanids","name":"Shaybanids","colour":"#86adcb","properties":{"from":1497,"to":1511}}
+{"slug":"first-toungoo-empire","name":"First Toungoo Empire","colour":"#86cbcb","properties":{"from":1502,"to":1761}}
+{"slug":"portuguese-empire","name":"Portuguese Empire","colour":"#cb8686","properties":{"from":1502,"to":1823}}
+{"slug":"safavid-dynasty","name":"Safavid Dynasty","colour":"#a4d7b1","properties":{"from":1502,"to":1737}}
+{"slug":"funj-sultanate","name":"Funj Sultanate","colour":"#b495d3","properties":{"from":1507,"to":1821}}
+{"slug":"portuguese-africa","name":"Portuguese Africa","colour":"#d7aaa4","properties":{"from":1507,"to":1581}}
+{"slug":"portuguese-ceylon","name":"Portuguese Ceylon","colour":"#95c6d3","properties":{"from":1507,"to":1686}}
+{"slug":"ouchi-clan","name":"Ōuchi clan","parent":"warring-states-japan","colour":"#a4d7c6","properties":{"from":1507,"to":1563}}
+{"slug":"amago-clan","name":"Amago clan","parent":"warring-states-japan","colour":"#9995d3","properties":{"from":1512,"to":1563}}
+{"slug":"khanate-of-khiva","name":"Khanate of Khiva","colour":"#cba386","properties":{"from":1512,"to":1919}}
+{"slug":"sultanate-of-bone","name":"Sultanate of Bone","colour":"#a4bcd7","properties":{"from":1512,"to":1858}}
+{"slug":"sultanate-of-gowa","name":"Sultanate of Gowa","colour":"#cea4d7","properties":{"from":1512,"to":1669}}
+{"slug":"khanate-of-bukhara","name":"Khanate of Bukhara","colour":"#86adcb","properties":{"from":1516,"to":1787}}
+{"slug":"spanish-empire","name":"Spanish Empire","colour":"#86cb8f","properties":{"from":1516,"to":1931}}
+{"slug":"kingdom-of-spain","name":"Kingdom of Spain","parent":"spanish-empire","colour":"#d7a4b4","properties":{"from":1516,"to":2024}}
+{"slug":"sultanate-of-aceh","name":"Sultanate of Aceh","colour":"#b786cb","properties":{"from":1516,"to":1959}}
+{"slug":"balinese-kingdom","name":"Balinese Kingdom","colour":"#cea4d7","properties":{"from":1519,"to":1686}}
+{"slug":"blambangan-kingdom","name":"Blambangan Kingdom","colour":"#d3a295","properties":{"from":1519,"to":1743}}
+{"slug":"eastern-moghulistan","name":"Eastern Moghulistan","colour":"#95d3c6","properties":{"from":1519,"to":1686}}
+{"slug":"golconda-sultanate","name":"Golconda Sultanate","colour":"#cbc186","properties":{"from":1519,"to":1686}}
+{"slug":"western-moghulistan","name":"Western Moghulistan","colour":"#d7aaa4","properties":{"from":1519,"to":1635}}
+{"slug":"maynila","name":"Maynila","colour":"#95d3c6","properties":{"from":1521,"to":1599}}
+{"slug":"sultanate-of-maguindanao","name":"Sultanate of Maguindanao","colour":"#86adcb","properties":{"from":1521,"to":1852}}
+{"slug":"denmark-norway","name":"Denmark-Norway","colour":"#cb8686","properties":{"from":1526,"to":1940}}
+{"slug":"duchy-of-prussia","name":"Duchy of Prussia","colour":"#b9a4d7","properties":{"from":1526,"to":1618}}
+{"slug":"mori-clan","name":"Mōri clan","parent":"warring-states-japan","colour":"#a4d7b1","properties":{"from":1526,"to":1587}}
+{"slug":"shimazu-clan","name":"Shimazu clan","parent":"warring-states-japan","colour":"#d395a2","properties":{"from":1526,"to":1587}}
+{"slug":"sultanate-of-banjar","name":"Sultanate of Banjar","colour":"#a4d1d7","properties":{"from":1526,"to":1859}}
+{"slug":"takeda-clan","name":"Takeda clan","parent":"warring-states-japan","colour":"#868fcb","properties":{"from":1526,"to":1581}}
+{"slug":"eastern-hungarian-kingdom","name":"Eastern Hungarian Kingdom","colour":"#95d3ab","properties":{"from":1529,"to":1571}}
+{"slug":"great-viet","name":"Great Việt","colour":"#86cbad","properties":{"from":1529,"to":1833}}
+{"slug":"nayaks-of-madurai","name":"Nayaks of Madurai","colour":"#cb86a3","properties":{"from":1529,"to":1737}}
+{"slug":"sultanate-of-banten","name":"Sultanate of Banten","colour":"#cb8686","properties":{"from":1529,"to":1808}}
+{"slug":"sultanate-of-johor","name":"Sultanate of Johor","colour":"#a4d7c6","properties":{"from":1529,"to":1884}}
+{"slug":"sultanate-of-perak","name":"Sultanate of Perak","colour":"#86cb8f","properties":{"from":1529,"to":1876}}
+{"slug":"nayaks-of-thanjavur","name":"Nayaks of Thanjavur","colour":"#86adcb","properties":{"from":1534,"to":1676}}
+{"slug":"imagawa-clan","name":"Imagawa clan","parent":"warring-states-japan","colour":"#cb86c1","properties":{"from":1540,"to":1571}}
+{"slug":"miyoshi-clan","name":"Miyoshi clan","parent":"warring-states-japan","colour":"#d395a2","properties":{"from":1540,"to":1587}}
+{"slug":"sur-empire","name":"Sur Empire","colour":"#ced395","properties":{"from":1540,"to":1594}}
+{"slug":"itza-mayans","name":"Itza Mayans","colour":"#9995d3","properties":{"from":1547,"to":1699}}
+{"slug":"sultanate-of-harar","name":"Sultanate of Harar","colour":"#d7a4cb","properties":{"from":1547,"to":1578}}
+{"slug":"tsardom-of-russia","name":"Tsardom of Russia","colour":"#86cb8f","properties":{"from":1547,"to":1720}}
+{"slug":"tumed","name":"Tümed","colour":"#86cb8f","properties":{"from":1547,"to":1699}}
+{"slug":"uesugi-clan","name":"Uesugi clan","parent":"warring-states-japan","colour":"#cb86a3","properties":{"from":1547,"to":1587}}
+{"slug":"asakura-clan","name":"Asakura clan","parent":"warring-states-japan","colour":"#b495d3","properties":{"from":1552,"to":1578}}
+{"slug":"don-cossacks","name":"Don Cossacks","colour":"#95d3c6","properties":{"from":1552,"to":1641}}
+{"slug":"otomo-clan","name":"Ōtomo clan","parent":"warring-states-japan","colour":"#9a86cb","properties":{"from":1552,"to":1587}}
+{"slug":"saadi-sultanate","name":"Saadi Sultanate","colour":"#95d3c6","properties":{"from":1556,"to":1740}}
+{"slug":"azai-clan","name":"Azai clan","parent":"warring-states-japan","colour":"#d7bfa4","properties":{"from":1564,"to":1578}}
+{"slug":"chosokame-clan","name":"Chosokame clan","parent":"warring-states-japan","colour":"#9995d3","properties":{"from":1564,"to":1587}}
+{"slug":"house-of-savoy","name":"House of Savoy","colour":"#cbc186","properties":{"from":1564,"to":1720}}
+{"slug":"oda-clan","name":"Oda clan","parent":"warring-states-japan","colour":"#86cbcb","properties":{"from":1564,"to":1578}}
+{"slug":"portuguese-colonies","name":"Portuguese Colonies","colour":"#9acb86","properties":{"from":1564,"to":1910}}
+{"slug":"small-horde","name":"Small Horde","colour":"#cbc186","properties":{"from":1564,"to":1737}}
+{"slug":"kingdom-of-mysore","name":"Kingdom of Mysore","colour":"#86adcb","properties":{"from":1572,"to":1799}}
+{"slug":"kingdom-of-pajana","name":"Kingdom of Pajana","colour":"#d7d5a4","properties":{"from":1572,"to":1587}}
+{"slug":"nguyen-lords","name":"Nguyễn lords","colour":"#a4d1d7","properties":{"from":1572,"to":1775}}
+{"slug":"patani-kingdom","name":"Patani Kingdom","colour":"#cbc186","properties":{"from":1572,"to":1690}}
+{"slug":"polish-lithuanian-commonwealth","name":"Polish-Lithuanian Commonwealth","colour":"#86adcb","properties":{"from":1572,"to":1793}}
+{"slug":"principality-of-transylvania","name":"Principality of Transylvania","colour":"#86cb8f","properties":{"from":1572,"to":1695}}
+{"slug":"tokugawa-clan","name":"Tokugawa clan","parent":"warring-states-japan","colour":"#c3d7a4","properties":{"from":1572,"to":1587}}
+{"slug":"trinh-lords","name":"Trịnh lords","colour":"#ce95d3","properties":{"from":1572,"to":1787}}
+{"slug":"dutch-republic","name":"Dutch Republic","colour":"#86adcb","properties":{"from":1582,"to":1795}}
+{"slug":"iberian-union","name":"Iberian Union","parent":"spanish-empire","colour":"#d7bfa4","properties":{"from":1582,"to":1639}}
+{"slug":"khoshut-khanate","name":"Khoshut Khanate","colour":"#9995d3","properties":{"from":1582,"to":1695}}
+{"slug":"gorkha-kingdom","name":"Gorkha Kingdom","colour":"#86cb8f","properties":{"from":1588,"to":1787}}
+{"slug":"mataram-sultanate","name":"Mataram Sultanate","colour":"#86cb8f","properties":{"from":1588,"to":1743}}
+{"slug":"jesuit-reducciones","name":"Jesuit Reducciones","colour":"#95d3c6","properties":{"from":1595,"to":1768}}
+{"slug":"dutch-east-india-company","name":"Dutch East India Company","parent":"dutch-republic","colour":"#d3bd95","properties":{"from":1600,"to":1799}}
+{"slug":"lan-na","name":"Lan Na","colour":"#86cb8f","properties":{"from":1600,"to":1761}}
+{"slug":"tokugawa-shogunate","name":"Tokugawa Shogunate","colour":"#d7a4cb","properties":{"from":1600,"to":1869}}
+{"slug":"dzungar-khanate","name":"Dzungar Khanate","colour":"#86cb8f","properties":{"from":1609,"to":1756}}
+{"slug":"english-colonial-empire","name":"English Colonial Empire","parent":"kingdom-of-england","colour":"#95d3c6","properties":{"from":1609,"to":1779}}
+{"slug":"moroccan-pretenders","name":"Moroccan Pretenders","colour":"#86adcb","properties":{"from":1609,"to":1628}}
+{"slug":"new-france","name":"New France","parent":"kingdom-of-france","colour":"#86adcb","properties":{"from":1609,"to":1791}}
+{"slug":"oyo-empire","name":"Oyo Empire","colour":"#86cb8f","properties":{"from":1609,"to":1835}}
+{"slug":"sultanate-of-darfur","name":"Sultanate of Darfur","colour":"#cbc186","properties":{"from":1609,"to":1876}}
+{"slug":"swedish-empire","name":"Swedish Empire","colour":"#cbc186","properties":{"from":1612,"to":1814}}
+{"slug":"brandenburg-prussia","name":"Brandenburg-Prussia","colour":"#cb8686","properties":{"from":1619,"to":1720}}
+{"slug":"later-jin-dynasty","name":"Later Jin Dynasty","colour":"#cb86a3","properties":{"from":1619,"to":1644}}
+{"slug":"oirat-confederation","name":"Oirat Confederation","colour":"#d7bfa4","properties":{"from":1619,"to":1676}}
+{"slug":"sultanate-of-mempawah","name":"Sultanate of Mempawah","colour":"#cbc186","properties":{"from":1619,"to":1827}}
+{"slug":"sultanate-of-sambas","name":"Sultanate of Sambas","colour":"#9acb86","properties":{"from":1619,"to":1821}}
+{"slug":"sultanate-of-sukadana","name":"Sultanate of Sukadana","colour":"#cb8686","properties":{"from":1619,"to":1833}}
+{"slug":"huguenots","name":"Huguenots","colour":"#cba386","properties":{"from":1622,"to":1631}}
+{"slug":"new-netherland","name":"New Netherland","colour":"#9acb86","properties":{"from":1622,"to":1802}}
+{"slug":"sultanate-of-bima","name":"Sultanate of Bima","colour":"#9995d3","properties":{"from":1626,"to":1889}}
+{"slug":"yarubid-dynasty","name":"Yarubid dynasty","colour":"#86cbcb","properties":{"from":1626,"to":1743}}
+{"slug":"kalmyk-khanate","name":"Kalmyk Khanate","colour":"#cb86a3","properties":{"from":1632,"to":1771}}
+{"slug":"kingdom-of-bhutan","name":"Kingdom of Bhutan","colour":"#99d395","properties":{"from":1636,"to":2024}}
+{"slug":"qasimids","name":"Qasimids","colour":"#86cbad","properties":{"from":1636,"to":1802}}
+{"slug":"wadai-empire","name":"Wadai Empire","colour":"#cb86a3","properties":{"from":1636,"to":1910}}
+{"slug":"bani-khalid","name":"Bani Khalid","colour":"#b4d395","properties":{"from":1640,"to":1790}}
+{"slug":"new-sweden","name":"New Sweden","colour":"#86cbcb","properties":{"from":1640,"to":1658}}
+{"slug":"scottish-covenanters","name":"Scottish Covenanters","colour":"#9a86cb","properties":{"from":1640,"to":1652}}
+{"slug":"irish-catholic-confederation","name":"Irish Catholic Confederation","colour":"#cb8686","properties":{"from":1642,"to":1652}}
+{"slug":"principality-of-monaco","name":"Principality of Monaco","colour":"#d7a4cb","properties":{"from":1642,"to":2024}}
+{"slug":"commonwealth-of-england","name":"Commonwealth of England","colour":"#d7a4b4","properties":{"from":1645,"to":1661}}
+{"slug":"english-royalists","name":"English Royalists","parent":"kingdom-of-england","colour":"#cbc186","properties":{"from":1645,"to":1652}}
+{"slug":"qing-dynasty","name":"Qing Dynasty","colour":"#cb8686","properties":{"from":1645,"to":1911}}
+{"slug":"southern-ming","name":"Southern Ming","colour":"#d7d5a4","properties":{"from":1645,"to":1682}}
+{"slug":"kutai-kingdom","name":"Kutai Kingdom","colour":"#cbc186","properties":{"from":1648,"to":1733}}
+{"slug":"dutch-cape-coast","name":"Dutch Cape Coast","parent":"dutch-republic","colour":"#9995d3","properties":{"from":1653,"to":1795}}
+{"slug":"danish-india","name":"Danish India","colour":"#cbc186","properties":{"from":1659,"to":1852}}
+{"slug":"zaporozhian-cossacks","name":"Zaporozhian Cossacks","colour":"#cbc186","properties":{"from":1662,"to":1774}}
+{"slug":"morocco","name":"Morocco","colour":"#cbc186","properties":{"from":1670,"to":2024}}
+{"slug":"sloboda-ukraine","name":"Sloboda Ukraine","colour":"#9a86cb","properties":{"from":1670,"to":1768}}
+{"slug":"sultanate-of-jambi","name":"Sultanate of Jambi","colour":"#d395a2","properties":{"from":1670,"to":1904}}
+{"slug":"french-india","name":"French India","colour":"#a4d1d7","properties":{"from":1673,"to":1847}}
+{"slug":"maratha-empire","name":"Maratha Empire","colour":"#ce95d3","properties":{"from":1677,"to":1845}}
+{"slug":"thanjavur-maratha-kingdom","name":"Thanjavur Maratha Kingdom","colour":"#add7a4","properties":{"from":1677,"to":1799}}
+{"slug":"bali","name":"Bali","colour":"#86adcb","properties":{"from":1687,"to":1907}}
+{"slug":"dutch-ceylon","name":"Dutch Ceylon","parent":"dutch-republic","colour":"#9acb86","properties":{"from":1687,"to":1795}}
+{"slug":"french-colonial-vietnam","name":"French Colonial Vietnam","colour":"#868fcb","properties":{"from":1700,"to":1802}}
+{"slug":"ashanti-empire","name":"Ashanti Empire","colour":"#d7a4b4","properties":{"from":1702,"to":1897}}
+{"slug":"kingdom-of-prussia","name":"Kingdom of Prussia","colour":"#86cb8f","properties":{"from":1702,"to":1863}}
+{"slug":"beylik-of-tunis","name":"Beylik of Tunis","colour":"#b495d3","properties":{"from":1706,"to":1884}}
+{"slug":"british-empire","name":"British Empire","colour":"#9acb86","properties":{"from":1706,"to":1999}}
+{"slug":"british-colonial-empire","name":"British Colonial Empire","parent":"british-empire","colour":"#cbc186","properties":{"from":1706,"to":1999}}
+{"slug":"regency-of-algiers","name":"Regency of Algiers","colour":"#d7bfa4","properties":{"from":1706,"to":1845}}
+{"slug":"electorate-of-hanover","name":"Electorate of Hanover","colour":"#b9a4d7","properties":{"from":1709,"to":1802}}
+{"slug":"hotaki-dynasty","name":"Hotaki Dynasty","colour":"#b786cb","properties":{"from":1709,"to":1737}}
+{"slug":"khanate-of-kokand","name":"Khanate of Kokand","colour":"#ced395","properties":{"from":1709,"to":1876}}
+{"slug":"kingdom-of-champasak","name":"Kingdom of Champasak","colour":"#868fcb","properties":{"from":1709,"to":1894}}
+{"slug":"kingdom-of-great-britain","name":"Kingdom of Great Britain","parent":"british-empire","colour":"#9995d3","properties":{"from":1709,"to":2024}}
+{"slug":"kingdom-of-luang-phrabang","name":"Kingdom of Luang Phrabang","colour":"#868fcb","properties":{"from":1709,"to":1894}}
+{"slug":"kingdom-of-lunda","name":"Kingdom of Lunda","colour":"#86cbcb","properties":{"from":1709,"to":1889}}
+{"slug":"vientiane","name":"Vientiane","colour":"#cb8686","properties":{"from":1709,"to":1827}}
+{"slug":"bamana-empire","name":"Bamana Empire","colour":"#86adcb","properties":{"from":1713,"to":1821}}
+{"slug":"carnatic-sultanate","name":"Carnatic Sultanate","colour":"#ce95d3","properties":{"from":1713,"to":1802}}
+{"slug":"karamanli-dynasty","name":"Karamanli Dynasty","colour":"#ced395","properties":{"from":1713,"to":1839}}
+{"slug":"nawabs-of-bengal","name":"Nawabs of Bengal","colour":"#b786cb","properties":{"from":1718,"to":1761}}
+{"slug":"kingdom-of-sardinia","name":"Kingdom of Sardinia","colour":"#86cb8f","properties":{"from":1721,"to":1861}}
+{"slug":"principality-of-liechtenstein","name":"Principality of Liechtenstein","colour":"#95d3ab","properties":{"from":1721,"to":1814}}
+{"slug":"principality-of-svaneti","name":"Principality of Svaneti","colour":"#cb8686","properties":{"from":1721,"to":1833}}
+{"slug":"russian-empire","name":"Russian Empire","colour":"#a4d1d7","properties":{"from":1721,"to":1916}}
+{"slug":"hyderabad-state","name":"Hyderabad State","colour":"#cbc186","properties":{"from":1727,"to":1947}}
+{"slug":"nawab-of-awadh","name":"Nawab of Awadh","colour":"#95d3c6","properties":{"from":1727,"to":1802}}
+{"slug":"sultanate-of-terengganu","name":"Sultanate of Terengganu","colour":"#cb8686","properties":{"from":1727,"to":1904}}
+{"slug":"afsharid-iran","name":"Afsharid Iran","colour":"#d7d5a4","properties":{"from":1734,"to":1756}}
+{"slug":"duchy-of-courland","name":"Duchy of Courland","colour":"#9acb86","properties":{"from":1734,"to":1793}}
+{"slug":"greenland","name":"Greenland","colour":"#9995d3","properties":{"from":1734,"to":1940}}
+{"slug":"sultanate-of-kutai-kartanegara","name":"Sultanate of Kutai Kartanegara","colour":"#d3bd95","properties":{"from":1734,"to":1845}}
+{"slug":"konbaung-dynasty","name":"Konbaung Dynasty","colour":"#cbc186","properties":{"from":1741,"to":1819}}
+{"slug":"emirate-of-diriyah","name":"Emirate of Diriyah","colour":"#a4a6d7","properties":{"from":1744,"to":1819}}
+{"slug":"gurkha-kingdom","name":"Gurkha Kingdom","colour":"#cb8686","properties":{"from":1744,"to":1768}}
+{"slug":"sultan-of-yogyakarta","name":"Sultan of Yogyakarta","colour":"#cb8686","properties":{"from":1744,"to":1829}}
+{"slug":"sultanate-of-oman","name":"Sultanate of Oman","colour":"#cb8686","properties":{"from":1744,"to":2024}}
+{"slug":"sultanate-of-selangor","name":"Sultanate of Selangor","colour":"#cb8686","properties":{"from":1744,"to":1876}}
+{"slug":"surakarta-sunanate","name":"Surakarta Sunanate","colour":"#9995d3","properties":{"from":1744,"to":1829}}
+{"slug":"durrani-empire","name":"Durrani Empire","colour":"#b4d395","properties":{"from":1748,"to":1827}}
+{"slug":"khanates-of-the-caucasus","name":"Khanates of the Caucasus","colour":"#99d395","properties":{"from":1748,"to":1796}}
+{"slug":"zand-dynasty","name":"Zand Dynasty","colour":"#a4a6d7","properties":{"from":1748,"to":1793}}
+{"slug":"bahrain","name":"Bahrain","colour":"#9acb86","properties":{"from":1757,"to":1845}}
+{"slug":"british-east-india-company","name":"British East India Company","parent":"british-empire","colour":"#86adcb","properties":{"from":1757,"to":1858}}
+{"slug":"kuwait","name":"Kuwait","colour":"#86cbcb","properties":{"from":1757,"to":2024}}
+{"slug":"kelantan","name":"Kelantan","colour":"#868fcb","properties":{"from":1762,"to":1904}}
+{"slug":"kingdom-of-naples-napoleonic","name":"Kingdom of Naples (Napoleonic)","colour":"#9995d3","properties":{"from":1762,"to":1814}}
+{"slug":"sikh-confederacy","name":"Sikh Confederacy","colour":"#86cbcb","properties":{"from":1762,"to":1806}}
+{"slug":"thonburi-kingdom","name":"Thonburi Kingdom","colour":"#86cbcb","properties":{"from":1769,"to":1782}}
+{"slug":"pontianak-kadriyah-sultanate","name":"Pontianak Kadriyah Sultanate","colour":"#a4d7c6","properties":{"from":1772,"to":1827}}
+{"slug":"americans","name":"Americans","colour":"#ce95d3","properties":{"from":1775,"to":1775}}
+{"slug":"chiangmai","name":"Chiangmai","colour":"#86cb8f","properties":{"from":1775,"to":1884}}
+{"slug":"negeri-sembilan","name":"Negeri Sembilan","colour":"#86cb8f","properties":{"from":1775,"to":1894}}
+{"slug":"nepal","name":"Nepal","colour":"#cbc186","properties":{"from":1775,"to":2024}}
+{"slug":"tay-son-dynasty","name":"Tây Sơn dynasty","colour":"#d7d5a4","properties":{"from":1775,"to":1802}}
+{"slug":"united-states-of-america","name":"United States of America","colour":"#a4d1d7","properties":{"from":1776,"to":2024}}
+{"slug":"house-of-khalifa","name":"House of Khalifa","colour":"#a4d1d7","properties":{"from":1783,"to":1894}}
+{"slug":"maine-new-brunswick-disputed-territory","name":"Maine-New Brunswick disputed territory","colour":"#cb8686","properties":{"from":1783,"to":1841}}
+{"slug":"rattanakosin-kingdom","name":"Rattanakosin Kingdom","colour":"#d7d5a4","properties":{"from":1783,"to":1931}}
+{"slug":"emirate-of-bukhara","name":"Emirate of Bukhara","colour":"#86cbcb","properties":{"from":1788,"to":1919}}
+{"slug":"north-west-company","name":"North West Company","parent":"british-empire","colour":"#95d3ab","properties":{"from":1788,"to":1821}}
+{"slug":"qajar-dynasty","name":"Qajar Dynasty","colour":"#ce95d3","properties":{"from":1788,"to":1923}}
+{"slug":"kingdom-of-hawaii","name":"Kingdom of Hawaï'i","colour":"#d7bfa4","properties":{"from":1791,"to":1894}}
+{"slug":"vietnam","name":"Vietnam","colour":"#95c6d3","properties":{"from":1791,"to":1884}}
+{"slug":"french-first-republic","name":"French First Republic","colour":"#86adcb","properties":{"from":1792,"to":1814}}
+{"slug":"haiti","name":"Haiti","colour":"#d7a4b4","properties":{"from":1792,"to":1802}}
+{"slug":"merina-kingdom","name":"Merina Kingdom","colour":"#86adcb","properties":{"from":1792,"to":1897}}
+{"slug":"batavian-republic","name":"Batavian Republic","colour":"#d3a295","properties":{"from":1796,"to":1810}}
+{"slug":"british-cape-colony","name":"British Cape Colony","parent":"british-empire","colour":"#cb86a3","properties":{"from":1796,"to":1884}}
+{"slug":"british-ceylon","name":"British Ceylon","parent":"british-empire","colour":"#d7a4cb","properties":{"from":1796,"to":1814}}
+{"slug":"grand-duchy-of-tuscany","name":"Grand Duchy of Tuscany","colour":"#95d3c6","properties":{"from":1797,"to":1848}}
+{"slug":"helvetic-republic","name":"Helvetic Republic","colour":"#d7bfa4","properties":{"from":1799,"to":1814}}
+{"slug":"sikh-empire","name":"Sikh Empire","colour":"#cea4d7","properties":{"from":1799,"to":1848}}
+{"slug":"cispadane-republic","name":"Cispadane Republic","colour":"#868fcb","properties":{"from":1800,"to":1802}}
+{"slug":"netherlands","name":"Netherlands","colour":"#cb8686","properties":{"from":1811,"to":2024}}
+{"slug":"dutch-east-indies","name":"Dutch East Indies","parent":"netherlands","colour":"#95d3ab","properties":{"from":1800,"to":1949}}
+{"slug":"french-louisiana","name":"French Louisiana","colour":"#b786cb","properties":{"from":1800,"to":1804}}
+{"slug":"septinsular-republic","name":"Septinsular Republic","colour":"#a4a6d7","properties":{"from":1800,"to":1819}}
+{"slug":"electorate-of-hesse","name":"Electorate of Hesse","colour":"#ced395","properties":{"from":1803,"to":1867}}
+{"slug":"kingdom-of-hanover","name":"Kingdom of Hanover","colour":"#95d3c6","properties":{"from":1803,"to":1865}}
+{"slug":"napoleonic-batavia-republic","name":"Napoleonic Batavia Republic","colour":"#86cbcb","properties":{"from":1803,"to":1872}}
+{"slug":"empire-of-haiti","name":"Empire of Haiti","colour":"#95d3c6","properties":{"from":1805,"to":1915}}
+{"slug":"first-french-empire","name":"First French Empire","colour":"#86cb8f","properties":{"from":1805,"to":1847}}
+{"slug":"muhammad-ali-dynasty","name":"Muhammad Ali dynasty","colour":"#95abd3","properties":{"from":1805,"to":1865}}
+{"slug":"serbs","name":"Serbs","colour":"#86cb8f","properties":{"from":1805,"to":1915}}
+{"slug":"sokoto-caliphate","name":"Sokoto Caliphate","colour":"#cb8686","properties":{"from":1805,"to":1904}}
+{"slug":"austrian-empire","name":"Austrian Empire","colour":"#cbc186","properties":{"from":1806,"to":1867}}
+{"slug":"duchy-of-anhalt","name":"Duchy of Anhalt","colour":"#d395a2","properties":{"from":1806,"to":1870}}
+{"slug":"duchy-of-mecklenburg","name":"Duchy of Mecklenburg","colour":"#d3bd95","properties":{"from":1806,"to":1870}}
+{"slug":"duchy-of-nassau","name":"Duchy of Nassau","colour":"#86adcb","properties":{"from":1806,"to":1865}}
+{"slug":"duchy-of-oldenburg","name":"Duchy of Oldenburg","colour":"#cb86a3","properties":{"from":1806,"to":1870}}
+{"slug":"free-city-of-bremen","name":"Free City of Bremen","colour":"#cea4d7","properties":{"from":1806,"to":1870}}
+{"slug":"free-city-of-lubeck","name":"Free City of Lübeck","colour":"#95c6d3","properties":{"from":1806,"to":1870}}
+{"slug":"grand-duchy-of-baden","name":"Grand Duchy of Baden","colour":"#9a86cb","properties":{"from":1806,"to":1870}}
+{"slug":"grand-duchy-of-berg","name":"Grand Duchy of Berg","colour":"#cb8686","properties":{"from":1806,"to":1827}}
+{"slug":"grand-duchy-of-hesse","name":"Grand Duchy of Hesse","colour":"#cb8686","properties":{"from":1806,"to":1870}}
+{"slug":"grand-duchy-of-saxe-weimar-eisenach","name":"Grand Duchy of Saxe-Weimar-Eisenach","colour":"#cb8686","properties":{"from":1806,"to":1870}}
+{"slug":"kingdom-of-bavaria","name":"Kingdom of Bavaria","colour":"#d395bd","properties":{"from":1806,"to":1870}}
+{"slug":"kingdom-of-wurttemberg","name":"Kingdom of Württemberg","colour":"#cbc186","properties":{"from":1806,"to":1870}}
+{"slug":"principality-of-hohenzollern-sigmaringen","name":"Principality of Hohenzollern-Sigmaringen","colour":"#cb8686","properties":{"from":1806,"to":1852}}
+{"slug":"principality-of-lippe","name":"Principality of Lippe","colour":"#cb86a3","properties":{"from":1806,"to":1870}}
+{"slug":"principality-of-reuss-gera","name":"Principality of Reuss-Gera","colour":"#d7d5a4","properties":{"from":1806,"to":1870}}
+{"slug":"principality-of-waldeck-and-pyrmont","name":"Principality of Waldeck and Pyrmont","colour":"#95d3c6","properties":{"from":1806,"to":1870}}
+{"slug":"saxe-altenburg","name":"Saxe-Altenburg","colour":"#86adcb","properties":{"from":1806,"to":1870}}
+{"slug":"duchy-of-warsaw","name":"Duchy of Warsaw","colour":"#95d3c6","properties":{"from":1809,"to":1870}}
+{"slug":"free-city-of-danzig","name":"Free City of Danzig","colour":"#cb8686","properties":{"from":1809,"to":1939}}
+{"slug":"paraguay","name":"Paraguay","colour":"#9a86cb","properties":{"from":1811,"to":2024}}
+{"slug":"rio-de-la-plata","name":"Río de la Plata","colour":"#d3a295","properties":{"from":1811,"to":1833}}
+{"slug":"republic-of-chile","name":"Republic of Chile","colour":"#c3d7a4","properties":{"from":1812,"to":2024}}
+{"slug":"duchy-of-brunswick","name":"Duchy of Brunswick","colour":"#d395a2","properties":{"from":1814,"to":1870}}
+{"slug":"free-city-of-hamburg","name":"Free City of Hamburg","colour":"#d3bd95","properties":{"from":1814,"to":1870}}
+{"slug":"imamate-of-yemen","name":"Imamate of Yemen","colour":"#d7a4b4","properties":{"from":1814,"to":1872}}
+{"slug":"kingdom-of-norway","name":"Kingdom of Norway","colour":"#9995d3","properties":{"from":1814,"to":2024}}
+{"slug":"omani-slave-coast","name":"Omani Slave Coast","colour":"#a4bcd7","properties":{"from":1814,"to":1855}}
+{"slug":"bourbon-kingdom-of-france","name":"Bourbon Kingdom of France","parent":"first-french-empire","colour":"#95abd3","properties":{"from":1815,"to":1847}}
+{"slug":"duchy-of-modena-and-reggio","name":"Duchy of Modena and Reggio","colour":"#b786cb","properties":{"from":1815,"to":1859}}
+{"slug":"duchy-of-parma-and-piacenza","name":"Duchy of Parma and Piacenza","colour":"#95d3c6","properties":{"from":1815,"to":1859}}
+{"slug":"free-city-of-krakow","name":"Free City of Krakow","colour":"#86adcb","properties":{"from":1815,"to":1845}}
+{"slug":"german-confederation","name":"German Confederation","colour":"#86cb8f","properties":{"from":1815,"to":1863}}
+{"slug":"kingdom-of-monaco","name":"Kingdom of Monaco","colour":"#d7aaa4","properties":{"from":1815,"to":1939}}
+{"slug":"kingdom-of-the-two-sicilies","name":"Kingdom of the Two Sicilies","colour":"#95abd3","properties":{"from":1815,"to":1860}}
+{"slug":"netherlands-antilles","name":"Netherlands Antilles","colour":"#86cb8f","properties":{"from":1815,"to":2024}}
+{"slug":"principality-of-andorra","name":"Principality of Andorra","colour":"#cb8686","properties":{"from":1815,"to":2024}}
+{"slug":"united-kingdoms-of-sweden-and-norway","name":"United Kingdoms of Sweden and Norway","colour":"#d395bd","properties":{"from":1815,"to":1904}}
+{"slug":"burma","name":"Burma","colour":"#d395bd","properties":{"from":1820,"to":1989}}
+{"slug":"free-city-of-frankfurt","name":"Free City of Frankfurt","colour":"#a4d1d7","properties":{"from":1820,"to":1865}}
+{"slug":"massina-empire","name":"Massina Empire","colour":"#95d3ab","properties":{"from":1820,"to":1861}}
+{"slug":"principality-of-lichtenberg","name":"Principality of Lichtenberg","colour":"#a4d7c6","properties":{"from":1820,"to":1827}}
+{"slug":"principality-of-schwarzburg-sonderhausen","name":"Principality of Schwarzburg-Sonderhausen","colour":"#d7aaa4","properties":{"from":1820,"to":1870}}
+{"slug":"qatar-dynasty","name":"Qatar Dynasty","colour":"#86cbcb","properties":{"from":1820,"to":1904}}
+{"slug":"riau-lingga-sultanate","name":"Riau-Lingga Sultanate","colour":"#d7bfa4","properties":{"from":1820,"to":1856}}
+{"slug":"saxe-meiningen","name":"Saxe-Meiningen","colour":"#95d3c6","properties":{"from":1820,"to":1870}}
+{"slug":"talpur-dynasty","name":"Talpur Dynasty","colour":"#d3a295","properties":{"from":1820,"to":1894}}
+{"slug":"trucial-states","name":"Trucial States","parent":"british-empire","colour":"#d3bd95","properties":{"from":1820,"to":1894}}
+{"slug":"zululand","name":"Zululand","colour":"#86cbcb","properties":{"from":1820,"to":1897}}
+{"slug":"colonies-of-liberia","name":"Colonies of Liberia","parent":"united-states-of-america","colour":"#cbc186","properties":{"from":1822,"to":1847}}
+{"slug":"empire-of-brazil","name":"Empire of Brazil","colour":"#add7a4","properties":{"from":1822,"to":1889}}
+{"slug":"first-hellenic-republic","name":"First Hellenic Republic","colour":"#95d3c6","properties":{"from":1822,"to":1940}}
+{"slug":"gran-colombia","name":"Gran Colombia","colour":"#cb8686","properties":{"from":1822,"to":1833}}
+{"slug":"republic-of-peru","name":"Republic of Peru","colour":"#cbc186","properties":{"from":1822,"to":2024}}
+{"slug":"emirate-of-nejd","name":"Emirate of Nejd","colour":"#d3bd95","properties":{"from":1824,"to":1925}}
+{"slug":"federated-republic-of-mexico","name":"Federated Republic of Mexico","colour":"#86cb8f","properties":{"from":1824,"to":1865}}
+{"slug":"united-provinces-of-central-america","name":"United Provinces of Central America","colour":"#d7a4cb","properties":{"from":1824,"to":1839}}
+{"slug":"bolivia","name":"Bolivia","colour":"#95abd3","properties":{"from":1825,"to":2024}}
+{"slug":"emirate-of-jabal-shammar","name":"Emirate of Jabal Shammar","colour":"#86adcb","properties":{"from":1825,"to":1921}}
+{"slug":"caucasian-imamate","name":"Caucasian Imamate","colour":"#cb8686","properties":{"from":1828,"to":1858}}
+{"slug":"emirate-of-afghanistan","name":"Emirate of Afghanistan","colour":"#9acb86","properties":{"from":1828,"to":1925}}
+{"slug":"oriental-republic-of-uruguay","name":"Oriental Republic of Uruguay","colour":"#86adcb","properties":{"from":1828,"to":2024}}
+{"slug":"kingdom-of-belgium","name":"Kingdom of Belgium","colour":"#d7aaa4","properties":{"from":1830,"to":2024}}
+{"slug":"argentine-confederation","name":"Argentine Confederation","colour":"#cbc186","properties":{"from":1834,"to":1929}}
+{"slug":"republic-of-ecuador","name":"Republic of Ecuador","colour":"#868fcb","properties":{"from":1834,"to":2024}}
+{"slug":"republic-of-new-granada","name":"Republic of New Granada","colour":"#cb8686","properties":{"from":1834,"to":1858}}
+{"slug":"venezuela","name":"Venezuela","colour":"#868fcb","properties":{"from":1834,"to":2024}}
+{"slug":"guatemala","name":"Guatemala","colour":"#95d3c6","properties":{"from":1840,"to":2024}}
+{"slug":"honduras","name":"Honduras","colour":"#d7a4b4","properties":{"from":1840,"to":2024}}
+{"slug":"natalia-republic","name":"Natalia Republic","colour":"#b7cb86","properties":{"from":1840,"to":1910}}
+{"slug":"ottoman-tripolitania","name":"Ottoman Tripolitania","colour":"#cb86a3","properties":{"from":1840,"to":1911}}
+{"slug":"republic-of-costa-rica","name":"Republic of Costa Rica","colour":"#d3bd95","properties":{"from":1840,"to":2024}}
+{"slug":"republic-of-el-salvador","name":"Republic of El Salvador","colour":"#cb86a3","properties":{"from":1840,"to":2024}}
+{"slug":"republic-of-nicaragua","name":"Republic of Nicaragua","colour":"#9995d3","properties":{"from":1840,"to":2024}}
+{"slug":"kedah-perlis-district","name":"Kedah-Perlis District","colour":"#cbc186","properties":{"from":1842,"to":1910}}
+{"slug":"kingdom-of-sarawak","name":"Kingdom of Sarawak","colour":"#cea4d7","properties":{"from":1842,"to":1946}}
+{"slug":"dominican-republic","name":"Dominican Republic","colour":"#ce95d3","properties":{"from":1846,"to":2024}}
+{"slug":"second-french-empire","name":"Second French Empire","colour":"#95d3c6","properties":{"from":1848,"to":1929}}
+{"slug":"french-africa","name":"French Africa","parent":"second-french-empire","colour":"#95c6d3","properties":{"from":1846,"to":1957}}
+{"slug":"kashmir-and-jammu","name":"Kashmir and Jammu","colour":"#a4a6d7","properties":{"from":1846,"to":1947}}
+{"slug":"duchy-of-holstein","name":"Duchy of Holstein","colour":"#b495d3","properties":{"from":1848,"to":1852}}
+{"slug":"french-second-republic","name":"French Second Republic","parent":"second-french-empire","colour":"#b786cb","properties":{"from":1848,"to":1852}}
+{"slug":"republic-of-liberia","name":"Republic of Liberia","colour":"#86cb8f","properties":{"from":1848,"to":2024}}
+{"slug":"hungarian-nationalists","name":"Hungarian Nationalists","colour":"#cb8686","properties":{"from":1849,"to":1957}}
+{"slug":"republic-of-baden","name":"Republic of Baden","colour":"#d7d5a4","properties":{"from":1849,"to":1852}}
+{"slug":"montenegro","name":"Montenegro","colour":"#a4d7b1","properties":{"from":1853,"to":2024}}
+{"slug":"pahang-sultanate","name":"Pahang Sultanate","colour":"#d3bd95","properties":{"from":1853,"to":1889}}
+{"slug":"free-orange-state","name":"Free Orange State","colour":"#95d3c6","properties":{"from":1856,"to":1899}}
+{"slug":"majeerteen-sultanate","name":"Majeerteen Sultanate","colour":"#d3bd95","properties":{"from":1856,"to":1889}}
+{"slug":"peoples-republic-of-zanzibar","name":"People's Republic of Zanzibar","colour":"#cea4d7","properties":{"from":1856,"to":1889}}
+{"slug":"south-african-republic","name":"South African Republic","colour":"#b495d3","properties":{"from":1856,"to":1899}}
+{"slug":"british-raj","name":"British Raj","parent":"british-empire","colour":"#868fcb","properties":{"from":1859,"to":1947}}
+{"slug":"united-principalities-of-moldavia-and-wallachia","name":"United Principalities of Moldavia and Wallachia","colour":"#ce95d3","properties":{"from":1859,"to":1916}}
+{"slug":"french-indochina","name":"French Indochina","parent":"second-french-empire","colour":"#86cb8f","properties":{"from":1860,"to":1957}}
+{"slug":"khedivate-of-egypt","name":"Khedivate of Egypt","colour":"#d7bfa4","properties":{"from":1866,"to":1884}}
+{"slug":"republic-of-colombia","name":"Republic of Colombia","colour":"#86cbcb","properties":{"from":1866,"to":2024}}
+{"slug":"austria-hungary","name":"Austria-Hungary","colour":"#86adcb","properties":{"from":1868,"to":1918}}
+{"slug":"empire-of-japan","name":"Empire of Japan","colour":"#ce95d3","properties":{"from":1868,"to":1945}}
+{"slug":"mexico","name":"Mexico","colour":"#cb8686","properties":{"from":1868,"to":2024}}
+{"slug":"french-third-republic","name":"French Third Republic","parent":"second-french-empire","colour":"#9995d3","properties":{"from":1870,"to":1939}}
+{"slug":"german-africa","name":"German Africa","colour":"#cb8686","properties":{"from":1871,"to":1918}}
+{"slug":"german-empire","name":"German Empire","colour":"#86cb8f","properties":{"from":1871,"to":1919}}
+{"slug":"kingdom-of-fiji","name":"Kingdom of Fiji","colour":"#95d3c6","properties":{"from":1871,"to":1876}}
+{"slug":"first-spanish-republic","name":"First Spanish Republic","colour":"#add7a4","properties":{"from":1873,"to":1876}}
+{"slug":"principality-of-bulgaria","name":"Principality of Bulgaria","colour":"#cbc186","properties":{"from":1880,"to":1944}}
+{"slug":"british-africa","name":"British Africa","parent":"british-empire","colour":"#b495d3","properties":{"from":1885,"to":1960}}
+{"slug":"swaziland","name":"Swaziland","colour":"#cb86a3","properties":{"from":1885,"to":1907}}
+{"slug":"belgian-congo","name":"Belgian Congo","colour":"#b7cb86","properties":{"from":1890,"to":1962}}
+{"slug":"brazilian-republic","name":"Brazilian Republic","colour":"#cb86a3","properties":{"from":1890,"to":1966}}
+{"slug":"italian-africa","name":"Italian Africa","colour":"#d7bfa4","properties":{"from":1890,"to":1943}}
+{"slug":"luxembourg","name":"Luxembourg","colour":"#cb8686","properties":{"from":1890,"to":2024}}
+{"slug":"new-hebrides","name":"New Hebrides","colour":"#95abd3","properties":{"from":1890,"to":1982}}
+{"slug":"cretan-state","name":"Cretan State","colour":"#d3a295","properties":{"from":1898,"to":1907}}
+{"slug":"korean-empire","name":"Korean Empire","colour":"#9995d3","properties":{"from":1898,"to":1910}}
+{"slug":"sultanate-of-muscat-and-oman","name":"Sultanate of Muscat and Oman","colour":"#a4d7c6","properties":{"from":1900,"to":1946}}
+{"slug":"republic-of-cuba","name":"Republic of Cuba","colour":"#d7bfa4","properties":{"from":1905,"to":1959}}
+{"slug":"republic-of-panama","name":"Republic of Panama","colour":"#b495d3","properties":{"from":1905,"to":2024}}
+{"slug":"portuguese-republic","name":"Portuguese Republic","colour":"#cb86a3","properties":{"from":1911,"to":1925}}
+{"slug":"albania","name":"Albania","colour":"#9995d3","properties":{"from":1912,"to":1945}}
+{"slug":"republic-of-china","name":"Republic of China","colour":"#cb8686","properties":{"from":1912,"to":2024}}
+{"slug":"tangier-international-zone","name":"Tangier International Zone","colour":"#cb86a3","properties":{"from":1912,"to":1957}}
+{"slug":"kingdom-of-hejaz","name":"Kingdom of Hejaz","colour":"#cb8686","properties":{"from":1916,"to":1925}}
+{"slug":"kuomintang","name":"Kuomintang","colour":"#86adcb","properties":{"from":1917,"to":1929}}
+{"slug":"anhui-clique","name":"Anhui clique","parent":"kuomintang","colour":"#cb86a3","properties":{"from":1917,"to":1926}}
+{"slug":"asir","name":"Asir","colour":"#95d3ab","properties":{"from":1917,"to":1923}}
+{"slug":"fengtian-clique","name":"Fengtian Clique","colour":"#868fcb","properties":{"from":1917,"to":1928}}
+{"slug":"ma-clique","name":"Ma Clique","parent":"kuomintang","colour":"#cb8686","properties":{"from":1917,"to":1927}}
+{"slug":"old-guangxi-clique","name":"Old Guangxi Clique","colour":"#cb8686","properties":{"from":1917,"to":1921}}
+{"slug":"shanxi-clique","name":"Shanxi Clique","parent":"kuomintang","colour":"#cbc186","properties":{"from":1917,"to":1927}}
+{"slug":"sichuan-clique","name":"Sichuan Clique","parent":"kuomintang","colour":"#cbc186","properties":{"from":1917,"to":1927}}
+{"slug":"xinjiang-clique","name":"Xinjiang Clique","parent":"kuomintang","colour":"#95c6d3","properties":{"from":1917,"to":1928}}
+{"slug":"yunnan-clique","name":"Yunnan Clique","colour":"#d7d5a4","properties":{"from":1917,"to":1926}}
+{"slug":"zhili-clique","name":"Zhili Clique","parent":"kuomintang","colour":"#a4d7b1","properties":{"from":1917,"to":1927}}
+{"slug":"republic-of-finland","name":"Republic of Finland","colour":"#a4d1d7","properties":{"from":1918,"to":2024}}
+{"slug":"czechoslovakia","name":"Czechoslovakia","colour":"#b786cb","properties":{"from":1919,"to":1991}}
+{"slug":"estonia","name":"Estonia","colour":"#95abd3","properties":{"from":1919,"to":1939}}
+{"slug":"hungarian-republic","name":"Hungarian Republic","colour":"#86adcb","properties":{"from":1919,"to":1943}}
+{"slug":"kingdom-of-lithuania","name":"Kingdom of Lithuania","colour":"#d7bfa4","properties":{"from":1919,"to":1939}}
+{"slug":"kingdom-of-romania","name":"Kingdom of Romania","colour":"#cb8686","properties":{"from":1919,"to":1947}}
+{"slug":"north-yemen","name":"North Yemen","colour":"#d7a4b4","properties":{"from":1919,"to":1989}}
+{"slug":"republic-of-austria","name":"Republic of Austria","colour":"#95d3c6","properties":{"from":1919,"to":1937}}
+{"slug":"second-polish-republic","name":"Second Polish Republic","colour":"#95abd3","properties":{"from":1919,"to":1939}}
+{"slug":"yugoslavia","name":"Yugoslavia","colour":"#86cb8f","properties":{"from":1919,"to":1945}}
+{"slug":"french-mandate-for-syria-and-lebanon","name":"French Mandate for Syria and Lebanon","parent":"french-third-republic","colour":"#95d3ab","properties":{"from":1920,"to":1939}}
+{"slug":"republic-of-latvia","name":"Republic of Latvia","colour":"#cb86a3","properties":{"from":1920,"to":2024}}
+{"slug":"republics-of-the-soviet-union","name":"Republics of the Soviet Union","colour":"#d3bd95","properties":{"from":1920,"to":1921}}
+{"slug":"weimar-republic","name":"Weimar Republic","colour":"#cbc186","properties":{"from":1920,"to":1935}}
+{"slug":"irish-free-state","name":"Irish Free State","colour":"#d7a4b4","properties":{"from":1922,"to":1937}}
+{"slug":"union-of-soviet-socialist-republics","name":"Union of Soviet Socialist Republics","colour":"#99d395","properties":{"from":1922,"to":1991}}
+{"slug":"pahlavi-dynasty","name":"Pahlavi Dynasty","colour":"#cb86a3","properties":{"from":1924,"to":1978}}
+{"slug":"republic-of-turkey","name":"Republic of Turkey","colour":"#d7bfa4","properties":{"from":1924,"to":2024}}
+{"slug":"estado-novo","name":"Estado Novo","colour":"#cb86a3","properties":{"from":1926,"to":1975}}
+{"slug":"kingdom-of-afghanistan","name":"Kingdom of Afghanistan","colour":"#d7a4cb","properties":{"from":1926,"to":1972}}
+{"slug":"kingdom-of-hejaz-and-nejd","name":"Kingdom of Hejaz and Nejd","colour":"#86cbad","properties":{"from":1926,"to":1935}}
+{"slug":"mongolian-peoples-republic","name":"Mongolian People's Republic","colour":"#9a86cb","properties":{"from":1926,"to":1991}}
+{"slug":"chinese-communists","name":"Chinese Communists","colour":"#d7aaa4","properties":{"from":1928,"to":1931}}
+{"slug":"anti-kuomintang-coalition","name":"Anti-Kuomintang Coalition","colour":"#cea4d7","properties":{"from":1930,"to":1931}}
+{"slug":"argentine-republic","name":"Argentine Republic","colour":"#86cb8f","properties":{"from":1930,"to":2024}}
+{"slug":"canada","name":"Canada","colour":"#cb8686","properties":{"from":1932,"to":2024}}
+{"slug":"communist-party-of-china","name":"Communist Party of China","colour":"#c3d7a4","properties":{"from":1932,"to":1949}}
+{"slug":"kingdom-of-iraq","name":"Kingdom of Iraq","colour":"#cbc186","properties":{"from":1932,"to":1957}}
+{"slug":"kingdom-of-thailand","name":"Kingdom of Thailand","colour":"#cb8686","properties":{"from":1932,"to":2024}}
+{"slug":"south-africa","name":"South Africa","colour":"#d7bfa4","properties":{"from":1932,"to":2024}}
+{"slug":"unitary-state-of-brazil","name":"Unitary State of Brazil","colour":"#d395bd","properties":{"from":1932,"to":1945}}
+{"slug":"kingdom-of-egypt","name":"Kingdom of Egypt","colour":"#cb8686","properties":{"from":1936,"to":1952}}
+{"slug":"kingdom-of-saudi-arabia","name":"Kingdom of Saudi Arabia","colour":"#9acb86","properties":{"from":1936,"to":2024}}
+{"slug":"nazi-germany","name":"Nazi Germany","colour":"#cea4d7","properties":{"from":1936,"to":1944}}
+{"slug":"republic-of-haiti","name":"Republic of Haiti","colour":"#cb8686","properties":{"from":1936,"to":2024}}
+{"slug":"eire","name":"Éire","colour":"#cea4d7","properties":{"from":1938,"to":2024}}
+{"slug":"francoist-spain","name":"Francoist Spain","colour":"#86cb8f","properties":{"from":1939,"to":1975}}
+{"slug":"free-french","name":"Free French","colour":"#d7bfa4","properties":{"from":1940,"to":1944}}
+{"slug":"vichy-france","name":"Vichy France","colour":"#95d3c6","properties":{"from":1940,"to":1943}}
+{"slug":"ethiopia","name":"Ethiopia","colour":"#d7bfa4","properties":{"from":1942,"to":2024}}
+{"slug":"commonwealth-of-australia","name":"Commonwealth of Australia","colour":"#a4d7c6","properties":{"from":1943,"to":2024}}
+{"slug":"lebanon","name":"Lebanon","colour":"#cbc186","properties":{"from":1944,"to":2024}}
+{"slug":"denmark","name":"Denmark","colour":"#cb86c1","properties":{"from":1945,"to":2024}}
+{"slug":"french-fourth-republic","name":"French Fourth Republic","colour":"#86adcb","properties":{"from":1945,"to":1957}}
+{"slug":"kingdom-of-greece","name":"Kingdom of Greece","colour":"#ce95d3","properties":{"from":1945,"to":1966}}
+{"slug":"papua-new-guinea","name":"Papua New Guinea","colour":"#95d3c6","properties":{"from":1946,"to":2024}}
+{"slug":"peoples-socialist-republic-of-albania","name":"People's Socialist Republic of Albania","colour":"#868fcb","properties":{"from":1946,"to":1990}}
+{"slug":"republic-of-indonesia","name":"Republic of Indonesia","colour":"#d7a4b4","properties":{"from":1946,"to":2024}}
+{"slug":"republic-of-italy","name":"Republic of Italy","colour":"#b9a4d7","properties":{"from":1946,"to":2024}}
+{"slug":"second-republic-of-austria","name":"Second Republic of Austria","colour":"#d3a295","properties":{"from":1946,"to":2024}}
+{"slug":"second-syrian-republic","name":"Second Syrian Republic","colour":"#9995d3","properties":{"from":1946,"to":1957}}
+{"slug":"socialist-federal-republic-of-yugoslavia","name":"Socialist Federal Republic of Yugoslavia","colour":"#99d395","properties":{"from":1946,"to":1991}}
+{"slug":"hungary","name":"Hungary","colour":"#a4d1d7","properties":{"from":1947,"to":2024}}
+{"slug":"islamic-republic-of-pakistan","name":"Islamic Republic of Pakistan","colour":"#9a86cb","properties":{"from":1947,"to":2024}}
+{"slug":"kingdom-of-jordan","name":"Kingdom of Jordan","colour":"#d7bfa4","properties":{"from":1947,"to":2024}}
+{"slug":"qatar-protectorate","name":"Qatar Protectorate","colour":"#d7bfa4","properties":{"from":1947,"to":1955}}
+{"slug":"republic-of-india","name":"Republic of India","colour":"#d7d5a4","properties":{"from":1947,"to":2024}}
+{"slug":"republic-of-the-philippines","name":"Republic of the Philippines","colour":"#99d395","properties":{"from":1947,"to":2024}}
+{"slug":"democratic-peoples-republic-of-korea","name":"Democratic People's Republic of Korea","colour":"#d7a4cb","properties":{"from":1948,"to":2024}}
+{"slug":"new-zealand","name":"New Zealand","colour":"#9995d3","properties":{"from":1948,"to":2024}}
+{"slug":"peoples-republic-of-bulgaria","name":"People's Republic of Bulgaria","colour":"#86adcb","properties":{"from":1948,"to":1990}}
+{"slug":"republic-of-korea","name":"Republic of Korea","colour":"#cb8686","properties":{"from":1948,"to":2024}}
+{"slug":"socialist-republic-of-romania","name":"Socialist Republic of Romania","colour":"#cba386","properties":{"from":1948,"to":1989}}
+{"slug":"sri-lanka","name":"Sri Lanka","colour":"#ce95d3","properties":{"from":1948,"to":2024}}
+{"slug":"state-of-israel","name":"State of Israel","colour":"#95d3c6","properties":{"from":1948,"to":2024}}
+{"slug":"german-democratic-republic","name":"German Democratic Republic","colour":"#d395a2","properties":{"from":1949,"to":1990}}
+{"slug":"federal-republic-of-germany","name":"Federal Republic of Germany","colour":"#a4d1d7","properties":{"from":1950,"to":1990}}
+{"slug":"hungarian-peoples-republic","name":"Hungarian People's Republic","colour":"#95abd3","properties":{"from":1950,"to":1989}}
+{"slug":"peoples-republic-of-china","name":"People's Republic of China","colour":"#95abd3","properties":{"from":1950,"to":2024}}
+{"slug":"japan","name":"Japan","colour":"#a4bcd7","properties":{"from":1953,"to":2024}}
+{"slug":"kingdom-of-libya","name":"Kingdom of Libya","colour":"#d7bfa4","properties":{"from":1953,"to":1968}}
+{"slug":"republic-of-poland","name":"Republic of Poland","colour":"#86adcb","properties":{"from":1953,"to":2024}}
+{"slug":"democratic-republic-of-vietnam","name":"Democratic Republic of Vietnam","colour":"#9a86cb","properties":{"from":1956,"to":1975}}
+{"slug":"kingdom-of-cambodia","name":"Kingdom of Cambodia","colour":"#b495d3","properties":{"from":1956,"to":2024}}
+{"slug":"kingdom-of-laos","name":"Kingdom of Laos","colour":"#d7d5a4","properties":{"from":1956,"to":1975}}
+{"slug":"republic-of-sudan","name":"Republic of Sudan","colour":"#cb8686","properties":{"from":1956,"to":2024}}
+{"slug":"republic-of-tunisia","name":"Republic of Tunisia","colour":"#cb8686","properties":{"from":1956,"to":2024}}
+{"slug":"republic-of-vietnam","name":"Republic of Vietnam","colour":"#d3a295","properties":{"from":1956,"to":1966}}
+{"slug":"federation-of-malaya","name":"Federation of Malaya","colour":"#86cb8f","properties":{"from":1958,"to":1962}}
+{"slug":"french-fifth-republic","name":"French Fifth Republic","colour":"#868fcb","properties":{"from":1958,"to":2024}}
+{"slug":"ghana","name":"Ghana","colour":"#b7cb86","properties":{"from":1958,"to":2024}}
+{"slug":"united-arab-republic","name":"United Arab Republic","colour":"#ce95d3","properties":{"from":1958,"to":2013}}
+{"slug":"communist-cuba","name":"Communist Cuba","colour":"#9acb86","properties":{"from":1960,"to":2024}}
+{"slug":"federal-republic-of-somalia","name":"Federal Republic of Somalia","colour":"#cb8686","properties":{"from":1960,"to":2024}}
+{"slug":"guinea","name":"Guinea","colour":"#86cbcb","properties":{"from":1960,"to":2024}}
+{"slug":"iragi-republic","name":"Iragi Republic","colour":"#95d3c6","properties":{"from":1960,"to":2005}}
+{"slug":"madagascar","name":"Madagascar","colour":"#86cbcb","properties":{"from":1960,"to":2024}}
+{"slug":"mali-federation","name":"Mali Federation","colour":"#cbc186","properties":{"from":1960,"to":2024}}
+{"slug":"republic-of-cameroon","name":"Republic of Cameroon","colour":"#cb8686","properties":{"from":1960,"to":2024}}
+{"slug":"togo","name":"Togo","colour":"#cb8686","properties":{"from":1960,"to":2024}}
+{"slug":"zaire","name":"Zaire","colour":"#86cbcb","properties":{"from":1960,"to":1995}}
+{"slug":"british-east-africa","name":"British East Africa","parent":"british-empire","colour":"#95d3ab","properties":{"from":1961,"to":1972}}
+{"slug":"burkina-faso","name":"Burkina Faso","colour":"#86cbcb","properties":{"from":1961,"to":2024}}
+{"slug":"central-african-republic","name":"Central African Republic","colour":"#9acb86","properties":{"from":1961,"to":2024}}
+{"slug":"democratic-republic-of-the-congo","name":"Democratic Republic of the Congo","colour":"#ce95d3","properties":{"from":1961,"to":2024}}
+{"slug":"federal-republic-of-nigeria","name":"Federal Republic of Nigeria","colour":"#95abd3","properties":{"from":1961,"to":2024}}
+{"slug":"gabon","name":"Gabon","colour":"#cbc186","properties":{"from":1961,"to":2024}}
+{"slug":"mauritania","name":"Mauritania","colour":"#86adcb","properties":{"from":1961,"to":2024}}
+{"slug":"republic-of-benin","name":"Republic of Benin","colour":"#d395bd","properties":{"from":1961,"to":2024}}
+{"slug":"republic-of-chad","name":"Republic of Chad","colour":"#a4d7b1","properties":{"from":1961,"to":2024}}
+{"slug":"republic-of-cyprus","name":"Republic of Cyprus","colour":"#86adcb","properties":{"from":1961,"to":2024}}
+{"slug":"republic-of-cote-divoire","name":"Republic of Côte d'Ivoire","colour":"#a4bcd7","properties":{"from":1961,"to":2024}}
+{"slug":"republic-of-senegal","name":"Republic of Senegal","colour":"#ce95d3","properties":{"from":1961,"to":2024}}
+{"slug":"republic-of-the-niger","name":"Republic of the Niger","colour":"#cb8686","properties":{"from":1961,"to":2024}}
+{"slug":"sierra-leone","name":"Sierra Leone","colour":"#b495d3","properties":{"from":1961,"to":2024}}
+{"slug":"state-of-kuwait","name":"State of Kuwait","colour":"#86adcb","properties":{"from":1961,"to":1989}}
+{"slug":"tanzania","name":"Tanzania","colour":"#cea4d7","properties":{"from":1961,"to":2024}}
+{"slug":"jamaica","name":"Jamaica","colour":"#ce95d3","properties":{"from":1963,"to":2024}}
+{"slug":"malaysia","name":"Malaysia","colour":"#95d3ab","properties":{"from":1963,"to":2024}}
+{"slug":"peoples-democratic-republic-of-algeria","name":"People's Democratic Republic of Algeria","colour":"#add7a4","properties":{"from":1963,"to":2024}}
+{"slug":"republic-of-burundi","name":"Republic of Burundi","colour":"#cbc186","properties":{"from":1963,"to":2024}}
+{"slug":"republic-of-kenya","name":"Republic of Kenya","colour":"#99d395","properties":{"from":1963,"to":2024}}
+{"slug":"republic-of-rwanda","name":"Republic of Rwanda","colour":"#cb8686","properties":{"from":1963,"to":2024}}
+{"slug":"republic-of-trinidad-and-tobago","name":"Republic of Trinidad and Tobago","colour":"#d7a4cb","properties":{"from":1963,"to":2024}}
+{"slug":"republic-of-uganda","name":"Republic of Uganda","colour":"#868fcb","properties":{"from":1963,"to":2024}}
+{"slug":"sultanate-of-zanzibar","name":"Sultanate of Zanzibar","colour":"#95d3ab","properties":{"from":1963,"to":1975}}
+{"slug":"antigua-and-barbuda","name":"Antigua and Barbuda","colour":"#86adcb","properties":{"from":1967,"to":2024}}
+{"slug":"arab-socialist-baath-party","name":"Arab Socialist Ba'ath Party","colour":"#cb8686","properties":{"from":1967,"to":1972}}
+{"slug":"barbados","name":"Barbados","colour":"#c3d7a4","properties":{"from":1967,"to":2024}}
+{"slug":"federated-republic-of-brazil","name":"Federated Republic of Brazil","colour":"#d395bd","properties":{"from":1967,"to":1986}}
+{"slug":"greek-junta","name":"Greek junta","colour":"#cb8686","properties":{"from":1967,"to":1975}}
+{"slug":"guyana","name":"Guyana","colour":"#95d3c6","properties":{"from":1967,"to":2024}}
+{"slug":"lesotho","name":"Lesotho","colour":"#86cbad","properties":{"from":1967,"to":2024}}
+{"slug":"malawi","name":"Malawi","colour":"#9995d3","properties":{"from":1967,"to":2024}}
+{"slug":"malta","name":"Malta","colour":"#d7a4b4","properties":{"from":1967,"to":2024}}
+{"slug":"republic-of-botswana","name":"Republic of Botswana","colour":"#95d3ab","properties":{"from":1967,"to":2024}}
+{"slug":"republic-of-singapore","name":"Republic of Singapore","colour":"#b786cb","properties":{"from":1967,"to":2024}}
+{"slug":"republic-of-the-gambia","name":"Republic of The Gambia","colour":"#99d395","properties":{"from":1967,"to":2024}}
+{"slug":"rhodesia","name":"Rhodesia","colour":"#86adcb","properties":{"from":1967,"to":1978}}
+{"slug":"saint-kitts","name":"Saint Kitts","colour":"#95d3c6","properties":{"from":1967,"to":2024}}
+{"slug":"zambia","name":"Zambia","colour":"#cbc186","properties":{"from":1967,"to":2024}}
+{"slug":"equatorial-guinea","name":"Equatorial Guinea","colour":"#86cb8f","properties":{"from":1969,"to":2024}}
+{"slug":"eswatini","name":"Eswatini","colour":"#cbc186","properties":{"from":1969,"to":2024}}
+{"slug":"libyan-arab-republic","name":"Libyan Arab Republic","colour":"#86cbcb","properties":{"from":1969,"to":2013}}
+{"slug":"mauritius","name":"Mauritius","colour":"#a4d7b1","properties":{"from":1969,"to":2024}}
+{"slug":"peoples-democratic-republic-of-yemen","name":"People's Democratic Republic of Yemen","colour":"#95d3c6","properties":{"from":1969,"to":1989}}
+{"slug":"saint-vincent","name":"Saint Vincent","colour":"#9acb86","properties":{"from":1969,"to":2024}}
+{"slug":"commonwealth-of-the-bahamas","name":"Commonwealth of The Bahamas","colour":"#cb8686","properties":{"from":1973,"to":2024}}
+{"slug":"kingdom-of-bahrain","name":"Kingdom of Bahrain","colour":"#b7cb86","properties":{"from":1973,"to":2024}}
+{"slug":"peoples-republic-of-bangladesh","name":"People's Republic of Bangladesh","colour":"#99d395","properties":{"from":1973,"to":2024}}
+{"slug":"republic-of-fiji","name":"Republic of Fiji","colour":"#b9a4d7","properties":{"from":1973,"to":2024}}
+{"slug":"republic-of-guinea-bissau","name":"Republic of Guinea-Bissau","colour":"#cb8686","properties":{"from":1973,"to":2024}}
+{"slug":"socialist-republic-of-vietnam","name":"Socialist Republic of Vietnam","colour":"#cb8686","properties":{"from":1973,"to":2024}}
+{"slug":"state-of-qatar","name":"State of Qatar","colour":"#868fcb","properties":{"from":1973,"to":2024}}
+{"slug":"syria","name":"Syria","colour":"#b495d3","properties":{"from":1973,"to":2024}}
+{"slug":"united-arab-emirates","name":"United Arab Emirates","colour":"#d3bd95","properties":{"from":1973,"to":2024}}
+{"slug":"communist-laos","name":"Communist Laos","colour":"#d7d5a4","properties":{"from":1976,"to":2024}}
+{"slug":"grenada","name":"Grenada","colour":"#d7a4b4","properties":{"from":1976,"to":2024}}
+{"slug":"mozambique","name":"Mozambique","colour":"#86cbad","properties":{"from":1976,"to":2024}}
+{"slug":"peoples-republic-of-angola","name":"People's Republic of Angola","colour":"#868fcb","properties":{"from":1976,"to":2024}}
+{"slug":"portugal","name":"Portugal","colour":"#99d395","properties":{"from":1976,"to":2024}}
+{"slug":"republic-of-cabo-verde","name":"Republic of Cabo Verde","colour":"#b4d395","properties":{"from":1976,"to":2024}}
+{"slug":"republic-of-suriname","name":"Republic of Suriname","colour":"#cb8686","properties":{"from":1976,"to":2024}}
+{"slug":"seychelles","name":"Seychelles","colour":"#ce95d3","properties":{"from":1976,"to":2024}}
+{"slug":"sao-tome-and-principe","name":"São Tomé and Príncipe","colour":"#86adcb","properties":{"from":1976,"to":2024}}
+{"slug":"third-hellenic-republic","name":"Third Hellenic Republic","colour":"#cb8686","properties":{"from":1976,"to":2024}}
+{"slug":"turkish-republic-of-northern-cyprus","name":"Turkish Republic of Northern Cyprus","colour":"#d3a295","properties":{"from":1976,"to":2024}}
+{"slug":"afghanistan","name":"Afghanistan","colour":"#d395bd","properties":{"from":1979,"to":2024}}
+{"slug":"commonwealth-of-dominica","name":"Commonwealth of Dominica","colour":"#99d395","properties":{"from":1979,"to":2024}}
+{"slug":"islamic-republic-of-iran","name":"Islamic Republic of Iran","colour":"#cb8686","properties":{"from":1979,"to":2024}}
+{"slug":"peoples-republic-of-kampuchea","name":"People's Republic of Kampuchea","colour":"#ce95d3","properties":{"from":1979,"to":1995}}
+{"slug":"republic-of-djibouti","name":"Republic of Djibouti","colour":"#ce95d3","properties":{"from":1979,"to":2024}}
+{"slug":"saint-lucia","name":"Saint Lucia","colour":"#d7aaa4","properties":{"from":1979,"to":2024}}
+{"slug":"solomon-islands","name":"Solomon Islands","colour":"#d7aaa4","properties":{"from":1979,"to":2024}}
+{"slug":"zimbabwe-rhodesia","name":"Zimbabwe Rhodesia","colour":"#cb8686","properties":{"from":1979,"to":1982}}
+{"slug":"belize","name":"Belize","colour":"#cbc186","properties":{"from":1983,"to":2024}}
+{"slug":"republic-of-zimbabwe","name":"Republic of Zimbabwe","colour":"#b786cb","properties":{"from":1983,"to":2024}}
+{"slug":"vanuatu","name":"Vanuatu","colour":"#86cb8f","properties":{"from":1983,"to":2024}}
+{"slug":"micronesia","name":"Micronesia","colour":"#95d3c6","properties":{"from":1987,"to":2024}}
+{"slug":"mujahideen","name":"Mujahideen","colour":"#d395bd","properties":{"from":1987,"to":2024}}
+{"slug":"republic-of-brazil","name":"Republic of Brazil","colour":"#d7a4cb","properties":{"from":1987,"to":2024}}
+{"slug":"namibia","name":"Namibia","colour":"#ce95d3","properties":{"from":1990,"to":2024}}
+{"slug":"republic-of-lithuania","name":"Republic of Lithuania","colour":"#cb86c1","properties":{"from":1990,"to":2024}}
+{"slug":"republic-of-yemen","name":"Republic of Yemen","colour":"#a4d7c6","properties":{"from":1990,"to":2024}}
+{"slug":"romania","name":"Romania","colour":"#cb86a3","properties":{"from":1990,"to":2024}}
+{"slug":"union-of-myanmar","name":"Union of Myanmar","colour":"#9a86cb","properties":{"from":1990,"to":2024}}
